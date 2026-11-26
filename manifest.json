@@ -1,0 +1,116 @@
+{
+    "format": 1,
+    "generated": "2026-11-26T23:57:46Z",
+    "files": {
+        "byelections/canada.json": {
+            "sha256": "be61962edb893cc503fe825ac1f9e4b9200e5d5989a758b1649f7ab7375da794",
+            "updated": "2026-11-26T23:57:46Z"
+        },
+        "polls/alberta.json": {
+            "sha256": "3a7b5130fce01a27b0a9c6f8ae5a063d548d996738a2d239c07cfe2f1783484d",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 46
+        },
+        "polls/bc.json": {
+            "sha256": "82c97cfe84afd37dd9492381cb5c08a75b5702981bcce413b8f2b5b08d22ee4d",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 66
+        },
+        "polls/canada.json": {
+            "sha256": "6b62497b0ca37ce853dd42b6dc6b2e83937341a6cd7814fa606e241e51f8b7ed",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 260
+        },
+        "polls/frleg.json": {
+            "sha256": "34e6abab7fe4992e0c0f6fdb6988ba9a58c1b4e87c8cabb78413acc3da7df78a",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 24
+        },
+        "polls/frpres.json": {
+            "sha256": "d2581c4bcabf888f15aa5c0cca4b9c2aabe3109d1c247513c6911499ecd6e2ad",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 378
+        },
+        "polls/germany.json": {
+            "sha256": "ed96b492311a30edb6722acb5bea72a8a2ccf34d6aae6a3f55781e2ecf1b55b8",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 184
+        },
+        "polls/newbrunswick.json": {
+            "sha256": "b0d92ff7d1801f6d2185ff9719349d4bd5120c4b6af0aadc7e9bf2f57731a3a6",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 8
+        },
+        "polls/newfoundland.json": {
+            "sha256": "9e6e293b1eb99c9932559b22b396ae798932a119667c0e53369b37a3fb3d16c6",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 3
+        },
+        "polls/novascotia.json": {
+            "sha256": "49dddb2a9b570d605ee37352ab701f0b433721d100d320a8e4a537367d907780",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 13
+        },
+        "polls/ontario.json": {
+            "sha256": "0d1ad233187dbfa8f3c2ba5b44a40eb9ae52a716e35acbf63bdfd8f2fcabef53",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 51
+        },
+        "polls/pei.json": {
+            "sha256": "d38e87d11a02b5dd8614ce1cb5bf2fe085be35867a1156e0c63a9f0ef76127de",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 12
+        },
+        "polls/quebec.json": {
+            "sha256": "d215c9b0f02462cb4a3f1dc605f2ee22d5244fa686efe7c5c9b51c2ae1bb14d9",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 4
+        },
+        "polls/saskatchewan.json": {
+            "sha256": "2677815f1fb201239cb874cc76779a320aee8079c41ad224fef8905f474232d4",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 5
+        },
+        "polls/toronto.json": {
+            "sha256": "c2d5747dd2473fd51b731b55e54d3eeee31ea9d2ee47ecd9f30a59ce36b76820",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 34
+        },
+        "polls/uk.json": {
+            "sha256": "1388b994bf1e44fee4cfa74acd7dfc4f8344f36817a0829b3879ab0f53afacec",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 659
+        },
+        "polls/usdem.json": {
+            "sha256": "7a023371149bb7849beb49bd2e75fbf2cf285fa53f9c78201575777409340340",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 117
+        },
+        "polls/usgop.json": {
+            "sha256": "feb851ef2ea12ff6bb98553d095eff1ce6f980a337cd5978189109bb1c38e4d8",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 110
+        },
+        "polls/usgov.json": {
+            "sha256": "dfe18c19151c4faf3f17b3a128e51cd34049ef97b8c93b0b311fbbc0fbf48997",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 598
+        },
+        "polls/ushouse.json": {
+            "sha256": "c312c846c3b990f63bb4f3f1f3d2f2f0862caf01259a28a32b0c66ea72ce4aa9",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 307
+        },
+        "polls/uspres.json": {
+            "sha256": "0d51d401da7c87d1e744642cf47b3e46375f6be53b09f1b13611701fa8d1f196",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 27
+        },
+        "polls/ussenate.json": {
+            "sha256": "fe3b0140e16b895664e80aa83f871f2c600123e3a822ca920046a7db1d1cc9db",
+            "updated": "2026-11-26T23:57:46Z",
+            "polls": 647
+        }
+    },
+    "errors": {}
+}

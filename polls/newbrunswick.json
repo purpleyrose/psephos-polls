@@ -1,0 +1,122 @@
+[
+    {
+        "Company": "Abacus Data",
+        "respondents": 600,
+        "end_date": "2025-10-30",
+        "margin_of_error": 4,
+        "regions": {
+            "Provincial": {
+                "LIB": 53,
+                "PC": 29,
+                "GRN": 11,
+                "NDP": 3,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Porter O'Brien",
+        "respondents": 813,
+        "end_date": "2025-11-25",
+        "margin_of_error": 3.4,
+        "regions": {
+            "Provincial": {
+                "LIB": 49,
+                "PC": 40,
+                "GRN": 8,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 203,
+        "end_date": "2025-12-01",
+        "margin_of_error": 6,
+        "regions": {
+            "Provincial": {
+                "LIB": 49,
+                "PC": 32,
+                "GRN": 11,
+                "NDP": 4,
+                "OTH": 5
+            }
+        }
+    },
+    {
+        "Company": "Porter O'Brien",
+        "respondents": 802,
+        "end_date": "2026-06-03",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "LIB": 43,
+                "PC": 39,
+                "GRN": 13,
+                "OTH": 5
+            }
+        }
+    },
+    {
+        "Company": "Narrative Research",
+        "respondents": 495,
+        "end_date": "2026-06-17",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Provincial": {
+                "LIB": 41,
+                "PC": 30,
+                "GRN": 13,
+                "NDP": 6,
+                "LBT": 9,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 601,
+        "end_date": "2026-08-07",
+        "margin_of_error": 4,
+        "regions": {
+            "Provincial": {
+                "LIB": 45,
+                "PC": 31,
+                "GRN": 14,
+                "NDP": 4,
+                "OTH": 5
+            }
+        }
+    },
+    {
+        "Company": "Narrative Research",
+        "respondents": 506,
+        "end_date": "2026-09-28",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Provincial": {
+                "LIB": 46,
+                "PC": 30,
+                "GRN": 13,
+                "NDP": 7,
+                "LBT": 3,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 606,
+        "end_date": "2026-11-10",
+        "margin_of_error": 4,
+        "regions": {
+            "Provincial": {
+                "LIB": 44,
+                "PC": 32,
+                "GRN": 16,
+                "NDP": 4,
+                "OTH": 4
+            }
+        }
+    }
+]

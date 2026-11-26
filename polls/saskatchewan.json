@@ -1,0 +1,73 @@
+[
+    {
+        "Company": "Angus Reid",
+        "respondents": 296,
+        "end_date": "2025-09-05",
+        "margin_of_error": 5,
+        "regions": {
+            "Provincial": {
+                "SKP": 54,
+                "NDP": 41,
+                "GRN": 1,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 326,
+        "end_date": "2025-12-01",
+        "margin_of_error": 5,
+        "regions": {
+            "Provincial": {
+                "SKP": 55,
+                "NDP": 39,
+                "GRN": 2,
+                "OTH": 5
+            }
+        }
+    },
+    {
+        "Company": "Insightrix Research",
+        "respondents": 612,
+        "end_date": "2026-04-30",
+        "margin_of_error": 4,
+        "regions": {
+            "Provincial": {
+                "SKP": 45,
+                "NDP": 45,
+                "SUP": 3,
+                "GRN": 2,
+                "BUF": 1,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1000,
+        "end_date": "2026-10-13",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "SKP": 48,
+                "NDP": 46,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 505,
+        "end_date": "2026-10-26",
+        "margin_of_error": 4,
+        "regions": {
+            "Provincial": {
+                "SKP": 51,
+                "NDP": 40,
+                "GRN": 1,
+                "OTH": 8
+            }
+        }
+    }
+]

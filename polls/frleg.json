@@ -1,0 +1,425 @@
+[
+    {
+        "Company": "Ifop",
+        "respondents": 1377,
+        "end_date": "2025-02-06",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "EXG": 1,
+                "LFI": 14,
+                "LEFT": 15,
+                "ENS": 15,
+                "LR": 14,
+                "OTH": 2,
+                "RN": 36,
+                "REC": 3
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1377,
+        "end_date": "2025-02-06",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "EXG": 1.5,
+                "LFI": 8,
+                "LEFT": 21.5,
+                "ENS": 15,
+                "LR": 13,
+                "OTH": 2.5,
+                "RN": 35.5,
+                "REC": 3
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1385,
+        "end_date": "2025-06-04",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "EXG": 0.5,
+                "REC": 2,
+                "RN": 36,
+                "ENS": 18,
+                "LR": 13,
+                "OTH": 2.5,
+                "NFP": 28
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1385,
+        "end_date": "2025-06-04",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "EXG": 1,
+                "LFI": 11,
+                "LEFT": 17,
+                "ENS": 18,
+                "LR": 12.5,
+                "OTH": 3,
+                "RN": 35.5,
+                "REC": 2
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1385,
+        "end_date": "2025-06-04",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "EXG": 0.5,
+                "LFI": 9,
+                "LEFT": 23,
+                "ENS": 16,
+                "LR": 12,
+                "OTH": 2.5,
+                "RN": 34.5,
+                "REC": 2.5
+            }
+        }
+    },
+    {
+        "Company": "Elabe",
+        "respondents": 1496,
+        "end_date": "2025-06-05",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "EXG": 2,
+                "OTH": 6,
+                "REC": 3,
+                "ENS": 15.5,
+                "LR": 13.5,
+                "RN": 32.5,
+                "NFP": 27.5
+            }
+        }
+    },
+    {
+        "Company": "Elabe",
+        "respondents": 1496,
+        "end_date": "2025-06-05",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "EXG": 1.5,
+                "LFI": 10,
+                "LEFT": 19.5,
+                "ENS": 15.5,
+                "LR": 13.5,
+                "RN": 33,
+                "REC": 2.5,
+                "OTH": 4.5
+            }
+        }
+    },
+    {
+        "Company": "Elabe",
+        "respondents": 1563,
+        "end_date": "2025-08-29",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "EXG": 2,
+                "OTH": 4.5,
+                "REC": 5,
+                "ENS": 14,
+                "LR": 13,
+                "RN": 31.5,
+                "NFP": 30
+            }
+        }
+    },
+    {
+        "Company": "Elabe",
+        "respondents": 1563,
+        "end_date": "2025-08-29",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "EXG": 1.5,
+                "LFI": 10,
+                "LEFT": 21.5,
+                "ENS": 13.5,
+                "LR": 13.5,
+                "RN": 31,
+                "REC": 4.5,
+                "OTH": 4.5
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1369,
+        "end_date": "2025-09-01",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "EXG": 1,
+                "REC": 4,
+                "RN": 33,
+                "ENS": 15,
+                "LR": 15,
+                "OTH": 2,
+                "NFP": 30
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1369,
+        "end_date": "2025-09-01",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "EXG": 1,
+                "LFI": 11,
+                "LEFT": 19,
+                "ENS": 15,
+                "LR": 16,
+                "OTH": 2.5,
+                "RN": 32,
+                "REC": 3.5
+            }
+        }
+    },
+    {
+        "Company": "Harris",
+        "respondents": 2017,
+        "end_date": "2025-09-05",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "EXG": 1,
+                "OTH": 3,
+                "REC": 5,
+                "ENS": 16,
+                "LR": 10,
+                "RN": 33,
+                "NFP": 32
+            }
+        }
+    },
+    {
+        "Company": "Harris",
+        "respondents": 2017,
+        "end_date": "2025-09-05",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "EXG": 1,
+                "LFI": 10,
+                "LEFT": 23,
+                "ENS": 16,
+                "LR": 10,
+                "RN": 33,
+                "REC": 5,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Cluster17",
+        "respondents": 1133,
+        "end_date": "2025-09-07",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "EXG": 1,
+                "REC": 4,
+                "RN": 29,
+                "ENS": 15,
+                "LR": 15,
+                "OTH": 5.5,
+                "NFP": 30.5
+            }
+        }
+    },
+    {
+        "Company": "Cluster17",
+        "respondents": 1133,
+        "end_date": "2025-09-07",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "EXG": 1,
+                "LFI": 11,
+                "LEFT": 19,
+                "ENS": 14,
+                "LR": 15,
+                "OTH": 6.5,
+                "RN": 29,
+                "REC": 4.5
+            }
+        }
+    },
+    {
+        "Company": "Cluster17",
+        "respondents": 1133,
+        "end_date": "2025-09-07",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "EXG": 1,
+                "LFI": 14,
+                "LEFT": 17,
+                "ENS": 13.5,
+                "LR": 15,
+                "OTH": 6.5,
+                "RN": 29,
+                "REC": 4
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1089,
+        "end_date": "2025-09-08",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "EXG": 1.5,
+                "REC": 3.5,
+                "RN": 34,
+                "ENS": 14,
+                "LR": 14.5,
+                "OTH": 3.5,
+                "NFP": 29
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1089,
+        "end_date": "2025-09-08",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "EXG": 1,
+                "LFI": 9,
+                "LEFT": 22,
+                "ENS": 14,
+                "LR": 14,
+                "OTH": 3,
+                "RN": 33,
+                "REC": 4
+            }
+        }
+    },
+    {
+        "Company": "OpinionWay",
+        "respondents": 1012,
+        "end_date": "2025-10-07",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "EXG": 2,
+                "OTH": 6,
+                "ENS": 16,
+                "LR": 13,
+                "RN": 34,
+                "REC": 5,
+                "NFP": 24
+            }
+        }
+    },
+    {
+        "Company": "OpinionWay",
+        "respondents": 1012,
+        "end_date": "2025-10-07",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "EXG": 2,
+                "LFI": 13,
+                "LEFT": 13,
+                "ENS": 15,
+                "LR": 13,
+                "RN": 33,
+                "REC": 5,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "OpinionWay",
+        "respondents": 1012,
+        "end_date": "2025-10-07",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "EXG": 2,
+                "LFI": 9,
+                "LEFT": 18,
+                "ENS": 14,
+                "LR": 12,
+                "RN": 33,
+                "REC": 6,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1386,
+        "end_date": "2025-10-08",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "EXG": 1,
+                "REC": 4,
+                "RN": 35,
+                "ENS": 14,
+                "LR": 15,
+                "OTH": 3,
+                "NFP": 28
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1386,
+        "end_date": "2025-10-08",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "EXG": 1,
+                "LFI": 8,
+                "LEFT": 22,
+                "ENS": 13,
+                "LR": 13.5,
+                "OTH": 3,
+                "RN": 36,
+                "REC": 3.5
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1386,
+        "end_date": "2025-10-08",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "EXG": 1,
+                "LFI": 10,
+                "LEFT": 20,
+                "ENS": 13,
+                "LR": 13,
+                "OTH": 3,
+                "RN": 36,
+                "REC": 4
+            }
+        }
+    }
+]

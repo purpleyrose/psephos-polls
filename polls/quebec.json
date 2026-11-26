@@ -1,0 +1,132 @@
+[
+    {
+        "Company": "Léger",
+        "respondents": 1014,
+        "end_date": "2026-10-12",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "PQ": 30,
+                "PLQ": 26,
+                "PCQ": 22,
+                "CAQ": 8,
+                "QS": 12,
+                "OTH": 2
+            },
+            "Montreal CMA": {
+                "CAQ": 8,
+                "PLQ": 31,
+                "QS": 16,
+                "PQ": 27,
+                "PCQ": 17
+            },
+            "Quebec City CMA": {
+                "CAQ": 8,
+                "PLQ": 21,
+                "QS": 7,
+                "PQ": 31,
+                "PCQ": 31
+            },
+            "Rest of Quebec": {
+                "CAQ": 8,
+                "PLQ": 22,
+                "QS": 9,
+                "PQ": 34,
+                "PCQ": 27
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 1094,
+        "end_date": "2026-11-07",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "PQ": 31,
+                "PLQ": 28,
+                "PCQ": 21,
+                "CAQ": 5,
+                "QS": 13,
+                "OTH": 2
+            },
+            "Montreal CMA": {
+                "CAQ": 4,
+                "PLQ": 33,
+                "QS": 15,
+                "PQ": 31,
+                "PCQ": 15
+            },
+            "Quebec City CMA": {
+                "CAQ": 4,
+                "PLQ": 26,
+                "QS": 6,
+                "PQ": 29,
+                "PCQ": 34
+            },
+            "Rest of Quebec": {
+                "CAQ": 6,
+                "PLQ": 21,
+                "QS": 11,
+                "PQ": 33,
+                "PCQ": 28
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Synopsis",
+        "respondents": 1000,
+        "end_date": "2026-11-16",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "PQ": 31,
+                "PLQ": 31,
+                "PCQ": 19,
+                "CAQ": 5,
+                "QS": 12,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1013,
+        "end_date": "2026-11-16",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "PQ": 33,
+                "PLQ": 31,
+                "PCQ": 18,
+                "CAQ": 6,
+                "QS": 11,
+                "OTH": 2
+            },
+            "Montreal CMA": {
+                "CAQ": 6,
+                "PLQ": 40,
+                "QS": 15,
+                "PQ": 26,
+                "PCQ": 11
+            },
+            "Quebec City CMA": {
+                "CAQ": 4,
+                "PLQ": 26,
+                "QS": 11,
+                "PQ": 27,
+                "PCQ": 29
+            },
+            "Rest of Quebec": {
+                "CAQ": 6,
+                "PLQ": 20,
+                "QS": 6,
+                "PQ": 42,
+                "PCQ": 25
+            }
+        },
+        "regional_source": "338Canada"
+    }
+]

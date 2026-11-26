@@ -1,0 +1,3498 @@
+[
+    {
+        "Company": "INSA",
+        "respondents": 2008,
+        "end_date": "2026-01-05",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 14.5,
+                "Grüne": 11,
+                "AfD": 25.5,
+                "Linke": 11,
+                "BSW": 4,
+                "FDP": 3.5,
+                "Other": 5.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "GMS",
+        "respondents": 1027,
+        "end_date": "2026-01-05",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU/CSU": 24,
+                "SPD": 15,
+                "Grüne": 12,
+                "AfD": 27,
+                "Linke": 10,
+                "BSW": 4,
+                "FDP": 3,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1323,
+        "end_date": "2026-01-07",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 28,
+                "SPD": 13,
+                "Grüne": 12,
+                "AfD": 25,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 1000,
+        "end_date": "2026-01-11",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU/CSU": 23,
+                "SPD": 15,
+                "Grüne": 13,
+                "AfD": 26,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1673,
+        "end_date": "2026-01-12",
+        "margin_of_error": 2.4,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 16,
+                "Grüne": 12,
+                "AfD": 25,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2010,
+        "end_date": "2026-01-12",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 24.5,
+                "SPD": 14.5,
+                "Grüne": 12,
+                "AfD": 26,
+                "Linke": 10,
+                "BSW": 4,
+                "FDP": 4,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 3004,
+        "end_date": "2026-01-12",
+        "margin_of_error": 1.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 24,
+                "SPD": 13,
+                "Grüne": 13,
+                "AfD": 26,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1455,
+        "end_date": "2026-01-13",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 15,
+                "Grüne": 13,
+                "AfD": 25,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "pollytix",
+        "respondents": 1573,
+        "end_date": "2026-01-13",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 15,
+                "Grüne": 12,
+                "AfD": 26,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 5,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forschungsgruppe Wahlen",
+        "respondents": 1245,
+        "end_date": "2026-01-15",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 15,
+                "Grüne": 12,
+                "AfD": 25,
+                "Linke": 10,
+                "BSW": 0,
+                "FDP": 0,
+                "Other": 12,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2004,
+        "end_date": "2026-01-19",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 14,
+                "Grüne": 12,
+                "AfD": 26,
+                "Linke": 10.5,
+                "BSW": 4,
+                "FDP": 4,
+                "Other": 4.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2501,
+        "end_date": "2026-01-19",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 14,
+                "Grüne": 12,
+                "AfD": 26,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Allensbach",
+        "respondents": 1077,
+        "end_date": "2026-01-19",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 27,
+                "SPD": 15,
+                "Grüne": 11.5,
+                "AfD": 25,
+                "Linke": 10,
+                "BSW": 0,
+                "FDP": 3.5,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2008,
+        "end_date": "2026-01-26",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 14.5,
+                "Grüne": 11.5,
+                "AfD": 26,
+                "Linke": 10.5,
+                "BSW": 4.5,
+                "FDP": 4,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2501,
+        "end_date": "2026-01-26",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 14,
+                "Grüne": 12,
+                "AfD": 24,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2006,
+        "end_date": "2026-02-02",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 15.5,
+                "Grüne": 11.5,
+                "AfD": 26,
+                "Linke": 10,
+                "BSW": 4,
+                "FDP": 3,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2503,
+        "end_date": "2026-02-02",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 14,
+                "Grüne": 12,
+                "AfD": 24,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1319,
+        "end_date": "2026-02-04",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 15,
+                "Grüne": 12,
+                "AfD": 24,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forschungsgruppe Wahlen",
+        "respondents": 1289,
+        "end_date": "2026-02-05",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 15,
+                "Grüne": 13,
+                "AfD": 24,
+                "Linke": 10,
+                "BSW": 0,
+                "FDP": 0,
+                "Other": 12,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 1000,
+        "end_date": "2026-02-08",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU/CSU": 23,
+                "SPD": 15,
+                "Grüne": 13,
+                "AfD": 26,
+                "Linke": 12,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1657,
+        "end_date": "2026-02-09",
+        "margin_of_error": 2.4,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 16,
+                "Grüne": 11,
+                "AfD": 25,
+                "Linke": 10,
+                "BSW": 4,
+                "FDP": 4,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2004,
+        "end_date": "2026-02-09",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25.5,
+                "SPD": 15.5,
+                "Grüne": 11,
+                "AfD": 26,
+                "Linke": 10,
+                "BSW": 4,
+                "FDP": 3,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2503,
+        "end_date": "2026-02-09",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 14,
+                "Grüne": 13,
+                "AfD": 24,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1472,
+        "end_date": "2026-02-10",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 15,
+                "Grüne": 12,
+                "AfD": 24,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2002,
+        "end_date": "2026-02-16",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25.5,
+                "SPD": 15.5,
+                "Grüne": 11,
+                "AfD": 25.5,
+                "Linke": 10,
+                "BSW": 4,
+                "FDP": 3,
+                "Other": 5.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2504,
+        "end_date": "2026-02-16",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 14,
+                "Grüne": 12,
+                "AfD": 25,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Allensbach",
+        "respondents": 1052,
+        "end_date": "2026-02-19",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 27,
+                "SPD": 16,
+                "Grüne": 12,
+                "AfD": 24,
+                "Linke": 10,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2006,
+        "end_date": "2026-02-23",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 15.5,
+                "Grüne": 11,
+                "AfD": 25,
+                "Linke": 11,
+                "BSW": 3.5,
+                "FDP": 3.5,
+                "Other": 5.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2504,
+        "end_date": "2026-02-23",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 14,
+                "Grüne": 12,
+                "AfD": 24,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forschungsgruppe Wahlen",
+        "respondents": 1262,
+        "end_date": "2026-02-26",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 15,
+                "Grüne": 12,
+                "AfD": 24,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 0,
+                "Other": 12,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 1000,
+        "end_date": "2026-03-01",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 15,
+                "Grüne": 14,
+                "AfD": 24,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2002,
+        "end_date": "2026-03-02",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25.5,
+                "SPD": 16,
+                "Grüne": 11.5,
+                "AfD": 25,
+                "Linke": 10,
+                "BSW": 3.5,
+                "FDP": 3,
+                "Other": 5.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "GMS",
+        "respondents": 1027,
+        "end_date": "2026-03-02",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 16,
+                "Grüne": 12,
+                "AfD": 24,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2503,
+        "end_date": "2026-03-02",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 14,
+                "Grüne": 12,
+                "AfD": 24,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1317,
+        "end_date": "2026-03-04",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 28,
+                "SPD": 14,
+                "Grüne": 13,
+                "AfD": 23,
+                "Linke": 9,
+                "BSW": 4,
+                "FDP": 0,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2003,
+        "end_date": "2026-03-09",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 15.5,
+                "Grüne": 11.5,
+                "AfD": 24.5,
+                "Linke": 10.5,
+                "BSW": 3.5,
+                "FDP": 3.5,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2502,
+        "end_date": "2026-03-09",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 14,
+                "Grüne": 12,
+                "AfD": 24,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1471,
+        "end_date": "2026-03-10",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 15,
+                "Grüne": 13,
+                "AfD": 23,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Allensbach",
+        "respondents": 1045,
+        "end_date": "2026-03-12",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 28,
+                "SPD": 16,
+                "Grüne": 11.5,
+                "AfD": 23,
+                "Linke": 10,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 7.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1201,
+        "end_date": "2026-03-13",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 15,
+                "Grüne": 12,
+                "AfD": 25,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1851,
+        "end_date": "2026-03-16",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 14,
+                "Grüne": 13,
+                "AfD": 26,
+                "Linke": 9,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2002,
+        "end_date": "2026-03-16",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25.5,
+                "SPD": 15,
+                "Grüne": 12,
+                "AfD": 26,
+                "Linke": 10.5,
+                "BSW": 3.5,
+                "FDP": 3,
+                "Other": 4.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2503,
+        "end_date": "2026-03-16",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 27,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 23,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 0,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1205,
+        "end_date": "2026-03-20",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 15,
+                "Grüne": 12,
+                "AfD": 25,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2010,
+        "end_date": "2026-03-23",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 15,
+                "Grüne": 12,
+                "AfD": 26,
+                "Linke": 10,
+                "BSW": 3.5,
+                "FDP": 3,
+                "Other": 4.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2501,
+        "end_date": "2026-03-23",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 25,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 0,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forschungsgruppe Wahlen",
+        "respondents": 1206,
+        "end_date": "2026-03-26",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 13,
+                "Grüne": 15,
+                "AfD": 26,
+                "Linke": 10,
+                "BSW": 0,
+                "FDP": 0,
+                "Other": 10,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 1000,
+        "end_date": "2026-03-29",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU/CSU": 24,
+                "SPD": 14,
+                "Grüne": 14,
+                "AfD": 25,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 5,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2006,
+        "end_date": "2026-03-30",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 14.5,
+                "Grüne": 12,
+                "AfD": 26,
+                "Linke": 10.5,
+                "BSW": 3.5,
+                "FDP": 3,
+                "Other": 4.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2504,
+        "end_date": "2026-03-30",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 25,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 0,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1316,
+        "end_date": "2026-03-31",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 12,
+                "Grüne": 14,
+                "AfD": 25,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 1503,
+        "end_date": "2026-04-02",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 26,
+                "Linke": 10,
+                "BSW": 0,
+                "FDP": 0,
+                "Other": 11,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2002,
+        "end_date": "2026-04-07",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 13,
+                "Grüne": 12,
+                "AfD": 26,
+                "Linke": 10.5,
+                "BSW": 4,
+                "FDP": 3.5,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1460,
+        "end_date": "2026-04-07",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 14,
+                "Grüne": 14,
+                "AfD": 25,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Allensbach",
+        "respondents": 1057,
+        "end_date": "2026-04-09",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 26,
+                "SPD": 14,
+                "Grüne": 13,
+                "AfD": 25,
+                "Linke": 10,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1763,
+        "end_date": "2026-04-13",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 23,
+                "SPD": 13,
+                "Grüne": 14,
+                "AfD": 27,
+                "Linke": 10,
+                "BSW": 4,
+                "FDP": 4,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2006,
+        "end_date": "2026-04-13",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 14,
+                "Grüne": 12.5,
+                "AfD": 26,
+                "Linke": 10,
+                "BSW": 3.5,
+                "FDP": 3.5,
+                "Other": 5.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 1502,
+        "end_date": "2026-04-13",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "CDU/CSU": 24,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 26,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forschungsgruppe Wahlen",
+        "respondents": 1355,
+        "end_date": "2026-04-16",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 12,
+                "Grüne": 14,
+                "AfD": 26,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 3,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2003,
+        "end_date": "2026-04-20",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 24,
+                "SPD": 14,
+                "Grüne": 12.5,
+                "AfD": 26.5,
+                "Linke": 11,
+                "BSW": 3.5,
+                "FDP": 3.5,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2502,
+        "end_date": "2026-04-20",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 24,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 26,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2010,
+        "end_date": "2026-04-27",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 23.5,
+                "SPD": 14,
+                "Grüne": 12.5,
+                "AfD": 28,
+                "Linke": 11,
+                "BSW": 3.5,
+                "FDP": 3.5,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2503,
+        "end_date": "2026-04-27",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 27,
+                "Linke": 12,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Allensbach",
+        "respondents": 1015,
+        "end_date": "2026-04-30",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 12.5,
+                "Grüne": 14,
+                "AfD": 26,
+                "Linke": 10,
+                "BSW": 0,
+                "FDP": 4.5,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2008,
+        "end_date": "2026-05-04",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 24,
+                "SPD": 13.5,
+                "Grüne": 13,
+                "AfD": 27.5,
+                "Linke": 10.5,
+                "BSW": 3.5,
+                "FDP": 4,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2002,
+        "end_date": "2026-05-04",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 16,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1448,
+        "end_date": "2026-05-05",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "CDU/CSU": 24,
+                "SPD": 13,
+                "Grüne": 15,
+                "AfD": 25,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1303,
+        "end_date": "2026-05-06",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 24,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 27,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forschungsgruppe Wahlen",
+        "respondents": 1240,
+        "end_date": "2026-05-07",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 12,
+                "Grüne": 13,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 3,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 1000,
+        "end_date": "2026-05-10",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU/CSU": 23,
+                "SPD": 13,
+                "Grüne": 14,
+                "AfD": 26,
+                "Linke": 12,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1783,
+        "end_date": "2026-05-11",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 13,
+                "Grüne": 13,
+                "AfD": 28,
+                "Linke": 11,
+                "BSW": 4,
+                "FDP": 4,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2006,
+        "end_date": "2026-05-11",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 23,
+                "SPD": 13,
+                "Grüne": 12.5,
+                "AfD": 28,
+                "Linke": 11,
+                "BSW": 3.5,
+                "FDP": 3.5,
+                "Other": 5.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2501,
+        "end_date": "2026-05-11",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1203,
+        "end_date": "2026-05-15",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 14,
+                "AfD": 29,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2005,
+        "end_date": "2026-05-18",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12.5,
+                "Grüne": 14,
+                "AfD": 29,
+                "Linke": 10.5,
+                "BSW": 3.5,
+                "FDP": 3.5,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2000,
+        "end_date": "2026-05-18",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 14,
+                "AfD": 28,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forschungsgruppe Wahlen",
+        "respondents": 1340,
+        "end_date": "2026-05-21",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 24,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 26,
+                "Linke": 12,
+                "BSW": 0,
+                "FDP": 3,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2002,
+        "end_date": "2026-05-22",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2010,
+        "end_date": "2026-05-26",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 14,
+                "AfD": 29,
+                "Linke": 10.5,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 5.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2006,
+        "end_date": "2026-06-01",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 13.5,
+                "AfD": 29,
+                "Linke": 10.5,
+                "BSW": 3.5,
+                "FDP": 3.5,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "GMS",
+        "respondents": 1023,
+        "end_date": "2026-06-01",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU/CSU": 23,
+                "SPD": 11,
+                "Grüne": 16,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 2,
+                "FDP": 5,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2502,
+        "end_date": "2026-06-01",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 5,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1326,
+        "end_date": "2026-06-02",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 23,
+                "SPD": 13,
+                "Grüne": 14,
+                "AfD": 27,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1454,
+        "end_date": "2026-06-02",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "CDU/CSU": 23,
+                "SPD": 13,
+                "Grüne": 15,
+                "AfD": 27,
+                "Linke": 10,
+                "BSW": 2,
+                "FDP": 4,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forschungsgruppe Wahlen",
+        "respondents": 1247,
+        "end_date": "2026-06-03",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 25,
+                "SPD": 12,
+                "Grüne": 14,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 3,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Allensbach",
+        "respondents": 1010,
+        "end_date": "2026-06-05",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU/CSU": 24,
+                "SPD": 13.5,
+                "Grüne": 13,
+                "AfD": 27,
+                "Linke": 9.5,
+                "BSW": 0,
+                "FDP": 5,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2009,
+        "end_date": "2026-06-08",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 12,
+                "Grüne": 14.5,
+                "AfD": 29,
+                "Linke": 10.5,
+                "BSW": 3.5,
+                "FDP": 3.5,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2502,
+        "end_date": "2026-06-08",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 11,
+                "Grüne": 15,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 5,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1793,
+        "end_date": "2026-06-15",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 12,
+                "Grüne": 14,
+                "AfD": 29,
+                "Linke": 12,
+                "BSW": 4,
+                "FDP": 5,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2003,
+        "end_date": "2026-06-15",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 14.5,
+                "AfD": 29,
+                "Linke": 10.5,
+                "BSW": 3.5,
+                "FDP": 3.5,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2500,
+        "end_date": "2026-06-15",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 5,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "pollytix",
+        "respondents": 2040,
+        "end_date": "2026-06-17",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 14,
+                "Grüne": 13,
+                "AfD": 28,
+                "Linke": 11,
+                "BSW": 4,
+                "FDP": 5,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Allensbach",
+        "respondents": 1047,
+        "end_date": "2026-06-17",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 24,
+                "SPD": 12.5,
+                "Grüne": 13,
+                "AfD": 28,
+                "Linke": 10,
+                "BSW": 0,
+                "FDP": 5.5,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forschungsgruppe Wahlen",
+        "respondents": 1190,
+        "end_date": "2026-06-18",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 24,
+                "SPD": 13,
+                "Grüne": 12,
+                "AfD": 28,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2008,
+        "end_date": "2026-06-22",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21.5,
+                "SPD": 12.5,
+                "Grüne": 13,
+                "AfD": 29,
+                "Linke": 10.5,
+                "BSW": 3.5,
+                "FDP": 4,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2504,
+        "end_date": "2026-06-22",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2006,
+        "end_date": "2026-06-29",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 13,
+                "AfD": 29,
+                "Linke": 10.5,
+                "BSW": 3.5,
+                "FDP": 4,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2505,
+        "end_date": "2026-06-29",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 26,
+                "Linke": 12,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1470,
+        "end_date": "2026-06-30",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 13,
+                "Grüne": 15,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1317,
+        "end_date": "2026-07-01",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1205,
+        "end_date": "2026-07-03",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 13,
+                "Grüne": 13,
+                "AfD": 29,
+                "Linke": 10,
+                "BSW": 4,
+                "FDP": 4,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 1000,
+        "end_date": "2026-07-06",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 13,
+                "Grüne": 14,
+                "AfD": 28,
+                "Linke": 13,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 3,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2010,
+        "end_date": "2026-07-06",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12.5,
+                "Grüne": 13,
+                "AfD": 29,
+                "Linke": 10.5,
+                "BSW": 4,
+                "FDP": 4,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2502,
+        "end_date": "2026-07-06",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 26,
+                "Linke": 12,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1204,
+        "end_date": "2026-07-10",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 12,
+                "AfD": 28,
+                "Linke": 11,
+                "BSW": 4,
+                "FDP": 4,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1827,
+        "end_date": "2026-07-13",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 12,
+                "Grüne": 14,
+                "AfD": 27,
+                "Linke": 12,
+                "BSW": 4,
+                "FDP": 5,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2006,
+        "end_date": "2026-07-13",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21.5,
+                "SPD": 12.5,
+                "Grüne": 13,
+                "AfD": 28.5,
+                "Linke": 10.5,
+                "BSW": 4,
+                "FDP": 4,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2503,
+        "end_date": "2026-07-13",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 16,
+                "AfD": 26,
+                "Linke": 12,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forschungsgruppe Wahlen",
+        "respondents": 1284,
+        "end_date": "2026-07-16",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 23,
+                "SPD": 12,
+                "Grüne": 14,
+                "AfD": 27,
+                "Linke": 13,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Allensbach",
+        "respondents": 1040,
+        "end_date": "2026-07-16",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 24,
+                "SPD": 13,
+                "Grüne": 13,
+                "AfD": 26.5,
+                "Linke": 10,
+                "BSW": 0,
+                "FDP": 5.5,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2005,
+        "end_date": "2026-07-20",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20.5,
+                "SPD": 13,
+                "Grüne": 13,
+                "AfD": 29,
+                "Linke": 10.5,
+                "BSW": 3.5,
+                "FDP": 4.5,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "GMS",
+        "respondents": 1005,
+        "end_date": "2026-07-20",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU/CSU": 23,
+                "SPD": 11,
+                "Grüne": 13,
+                "AfD": 28,
+                "Linke": 10,
+                "BSW": 2,
+                "FDP": 5,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2502,
+        "end_date": "2026-07-20",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 16,
+                "AfD": 26,
+                "Linke": 12,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2006,
+        "end_date": "2026-07-27",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 12.5,
+                "Grüne": 13.5,
+                "AfD": 28,
+                "Linke": 11,
+                "BSW": 4,
+                "FDP": 4,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2502,
+        "end_date": "2026-07-27",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 12,
+                "Grüne": 16,
+                "AfD": 27,
+                "Linke": 13,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1456,
+        "end_date": "2026-07-28",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 13,
+                "Grüne": 15,
+                "AfD": 27,
+                "Linke": 12,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forschungsgruppe Wahlen",
+        "respondents": 1405,
+        "end_date": "2026-07-30",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "CDU/CSU": 23,
+                "SPD": 12,
+                "Grüne": 13,
+                "AfD": 28,
+                "Linke": 12,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 1000,
+        "end_date": "2026-08-02",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 28,
+                "Linke": 13,
+                "BSW": 3,
+                "FDP": 5,
+                "Other": 3,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2004,
+        "end_date": "2026-08-03",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 12,
+                "Grüne": 13.5,
+                "AfD": 28,
+                "Linke": 11,
+                "BSW": 4,
+                "FDP": 5,
+                "Other": 5.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2501,
+        "end_date": "2026-08-03",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 12,
+                "Grüne": 16,
+                "AfD": 28,
+                "Linke": 12,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1297,
+        "end_date": "2026-08-05",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 28,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2010,
+        "end_date": "2026-08-10",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20.5,
+                "SPD": 12.5,
+                "Grüne": 13,
+                "AfD": 28.5,
+                "Linke": 11.5,
+                "BSW": 3,
+                "FDP": 4.5,
+                "Other": 6.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2503,
+        "end_date": "2026-08-10",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 12,
+                "Grüne": 16,
+                "AfD": 28,
+                "Linke": 12,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Allensbach",
+        "respondents": 1039,
+        "end_date": "2026-08-13",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22.5,
+                "SPD": 13,
+                "Grüne": 13,
+                "AfD": 27.5,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 6,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1744,
+        "end_date": "2026-08-17",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 28,
+                "Linke": 12,
+                "BSW": 3,
+                "FDP": 5,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2006,
+        "end_date": "2026-08-17",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20.5,
+                "SPD": 12,
+                "Grüne": 13,
+                "AfD": 28.5,
+                "Linke": 12,
+                "BSW": 3,
+                "FDP": 5,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "pollytix",
+        "respondents": 1276,
+        "end_date": "2026-08-17",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 15,
+                "Grüne": 13,
+                "AfD": 28,
+                "Linke": 11,
+                "BSW": 4,
+                "FDP": 5,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2504,
+        "end_date": "2026-08-17",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 12,
+                "Grüne": 16,
+                "AfD": 28,
+                "Linke": 12,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forschungsgruppe Wahlen",
+        "respondents": 1319,
+        "end_date": "2026-08-19",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 12,
+                "Grüne": 14,
+                "AfD": 27,
+                "Linke": 12,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2004,
+        "end_date": "2026-08-24",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20.5,
+                "SPD": 12,
+                "Grüne": 13.5,
+                "AfD": 29,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 4.5,
+                "Other": 6.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2501,
+        "end_date": "2026-08-24",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 12,
+                "Grüne": 16,
+                "AfD": 28,
+                "Linke": 12,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1451,
+        "end_date": "2026-08-25",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 13,
+                "Grüne": 16,
+                "AfD": 28,
+                "Linke": 12,
+                "BSW": 2,
+                "FDP": 4,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2002,
+        "end_date": "2026-08-31",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20.5,
+                "SPD": 12,
+                "Grüne": 13.5,
+                "AfD": 29,
+                "Linke": 10.5,
+                "BSW": 3.5,
+                "FDP": 4.5,
+                "Other": 6.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 2105,
+        "end_date": "2026-08-31",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 27,
+                "Linke": 13,
+                "BSW": 3,
+                "FDP": 5,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2504,
+        "end_date": "2026-08-31",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 12,
+                "Grüne": 16,
+                "AfD": 28,
+                "Linke": 12,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1319,
+        "end_date": "2026-09-02",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 13,
+                "Grüne": 15,
+                "AfD": 27,
+                "Linke": 12,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "pollytix",
+        "respondents": 3023,
+        "end_date": "2026-09-03",
+        "margin_of_error": 1.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 14,
+                "Grüne": 13,
+                "AfD": 29,
+                "Linke": 11,
+                "BSW": 4,
+                "FDP": 5,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1206,
+        "end_date": "2026-09-04",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 13,
+                "Grüne": 13,
+                "AfD": 28,
+                "Linke": 10,
+                "BSW": 4,
+                "FDP": 4,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2010,
+        "end_date": "2026-09-07",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19.5,
+                "SPD": 12.5,
+                "Grüne": 13.5,
+                "AfD": 29,
+                "Linke": 10.5,
+                "BSW": 4,
+                "FDP": 4.5,
+                "Other": 6.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2502,
+        "end_date": "2026-09-07",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 12,
+                "Grüne": 16,
+                "AfD": 28,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1787,
+        "end_date": "2026-09-14",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 18,
+                "SPD": 13,
+                "Grüne": 16,
+                "AfD": 29,
+                "Linke": 10,
+                "BSW": 4,
+                "FDP": 5,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2006,
+        "end_date": "2026-09-14",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19.5,
+                "SPD": 12.5,
+                "Grüne": 14,
+                "AfD": 29,
+                "Linke": 10.5,
+                "BSW": 3.5,
+                "FDP": 4.5,
+                "Other": 6.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "GMS",
+        "respondents": 1009,
+        "end_date": "2026-09-14",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 11,
+                "Grüne": 14,
+                "AfD": 30,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2502,
+        "end_date": "2026-09-14",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 12,
+                "Grüne": 18,
+                "AfD": 27,
+                "Linke": 12,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "pollytix",
+        "respondents": 3113,
+        "end_date": "2026-09-16",
+        "margin_of_error": 1.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19,
+                "SPD": 14,
+                "Grüne": 14,
+                "AfD": 27,
+                "Linke": 12,
+                "BSW": 5,
+                "FDP": 5,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Allensbach",
+        "respondents": 1051,
+        "end_date": "2026-09-16",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 23,
+                "SPD": 13,
+                "Grüne": 14,
+                "AfD": 28,
+                "Linke": 10,
+                "BSW": 0,
+                "FDP": 5,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2004,
+        "end_date": "2026-09-21",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19.5,
+                "SPD": 13.5,
+                "Grüne": 13.5,
+                "AfD": 29.5,
+                "Linke": 10.5,
+                "BSW": 3.5,
+                "FDP": 4.5,
+                "Other": 5.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1464,
+        "end_date": "2026-09-22",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 14,
+                "Grüne": 15,
+                "AfD": 28,
+                "Linke": 12,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2504,
+        "end_date": "2026-09-22",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 12,
+                "Grüne": 17,
+                "AfD": 27,
+                "Linke": 12,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forschungsgruppe Wahlen",
+        "respondents": 1346,
+        "end_date": "2026-09-24",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 13,
+                "Grüne": 14,
+                "AfD": 28,
+                "Linke": 12,
+                "BSW": 0,
+                "FDP": 3,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2001,
+        "end_date": "2026-09-28",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19,
+                "SPD": 14.5,
+                "Grüne": 14.5,
+                "AfD": 29.5,
+                "Linke": 10,
+                "BSW": 3.5,
+                "FDP": 4,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2501,
+        "end_date": "2026-09-28",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19,
+                "SPD": 14,
+                "Grüne": 16,
+                "AfD": 26,
+                "Linke": 12,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1303,
+        "end_date": "2026-09-30",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 13,
+                "Grüne": 16,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 2002,
+        "end_date": "2026-10-04",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 13,
+                "Grüne": 15,
+                "AfD": 28,
+                "Linke": 12,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2002,
+        "end_date": "2026-10-05",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 17.5,
+                "SPD": 14.5,
+                "Grüne": 14.5,
+                "AfD": 30.5,
+                "Linke": 10.5,
+                "BSW": 3.5,
+                "FDP": 4.5,
+                "Other": 4.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2502,
+        "end_date": "2026-10-05",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19,
+                "SPD": 14,
+                "Grüne": 17,
+                "AfD": 26,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forschungsgruppe Wahlen",
+        "respondents": 1311,
+        "end_date": "2026-10-07",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 13,
+                "Grüne": 15,
+                "AfD": 28,
+                "Linke": 12,
+                "BSW": 0,
+                "FDP": 3,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2006,
+        "end_date": "2026-10-12",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 18.5,
+                "SPD": 13.5,
+                "Grüne": 14,
+                "AfD": 30,
+                "Linke": 10,
+                "BSW": 3.5,
+                "FDP": 4.5,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2502,
+        "end_date": "2026-10-12",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19,
+                "SPD": 14,
+                "Grüne": 17,
+                "AfD": 26,
+                "Linke": 12,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1206,
+        "end_date": "2026-10-16",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 18,
+                "SPD": 13,
+                "Grüne": 14,
+                "AfD": 29,
+                "Linke": 11,
+                "BSW": 4,
+                "FDP": 4,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Allensbach",
+        "respondents": 1048,
+        "end_date": "2026-10-16",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 23,
+                "SPD": 14,
+                "Grüne": 14,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "pollytix",
+        "respondents": 1300,
+        "end_date": "2026-10-19",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19,
+                "SPD": 15,
+                "Grüne": 14,
+                "AfD": 29,
+                "Linke": 11,
+                "BSW": 4,
+                "FDP": 5,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1773,
+        "end_date": "2026-10-19",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 18,
+                "SPD": 14,
+                "Grüne": 16,
+                "AfD": 28,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 5,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2002,
+        "end_date": "2026-10-19",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 18,
+                "SPD": 14,
+                "Grüne": 14,
+                "AfD": 30,
+                "Linke": 11,
+                "BSW": 3.5,
+                "FDP": 5,
+                "Other": 4.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "GMS",
+        "respondents": 1012,
+        "end_date": "2026-10-19",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19,
+                "SPD": 12,
+                "Grüne": 15,
+                "AfD": 30,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2502,
+        "end_date": "2026-10-19",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 13,
+                "Grüne": 17,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1470,
+        "end_date": "2026-10-20",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 13,
+                "Grüne": 16,
+                "AfD": 28,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forschungsgruppe Wahlen",
+        "respondents": 1225,
+        "end_date": "2026-10-22",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 23,
+                "SPD": 14,
+                "Grüne": 13,
+                "AfD": 26,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 3,
+                "Other": 10,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2010,
+        "end_date": "2026-10-26",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19,
+                "SPD": 14,
+                "Grüne": 14,
+                "AfD": 29.5,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 5,
+                "Other": 5.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2501,
+        "end_date": "2026-10-26",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 13,
+                "Grüne": 16,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1202,
+        "end_date": "2026-10-30",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 14,
+                "Grüne": 15,
+                "AfD": 29,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 5,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2004,
+        "end_date": "2026-11-02",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 14,
+                "Grüne": 15,
+                "AfD": 28,
+                "Linke": 10,
+                "BSW": 3.5,
+                "FDP": 5,
+                "Other": 4.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2500,
+        "end_date": "2026-11-02",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 14,
+                "Grüne": 17,
+                "AfD": 26,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1297,
+        "end_date": "2026-11-04",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 13,
+                "Grüne": 16,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 3,
+                "FDP": 3,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 2019,
+        "end_date": "2026-11-08",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 14,
+                "Grüne": 16,
+                "AfD": 27,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 5,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2,
+        "end_date": "2026-11-09",
+        "margin_of_error": 69.3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19.5,
+                "SPD": 14,
+                "Grüne": 14.5,
+                "AfD": 28.5,
+                "Linke": 9.5,
+                "BSW": 3.5,
+                "FDP": 5,
+                "Other": 5.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2501,
+        "end_date": "2026-11-09",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 13,
+                "Grüne": 16,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forschungsgruppe Wahlen",
+        "respondents": 1297,
+        "end_date": "2026-11-12",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 13,
+                "Grüne": 15,
+                "AfD": 28,
+                "Linke": 10,
+                "BSW": 0,
+                "FDP": 3,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1790,
+        "end_date": "2026-11-16",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19,
+                "SPD": 15,
+                "Grüne": 15,
+                "AfD": 29,
+                "Linke": 10,
+                "BSW": 2,
+                "FDP": 5,
+                "Other": 5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2,
+        "end_date": "2026-11-16",
+        "margin_of_error": 69.3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19,
+                "SPD": 14,
+                "Grüne": 15,
+                "AfD": 28,
+                "Linke": 9.5,
+                "BSW": 3.5,
+                "FDP": 4.5,
+                "Other": 6.5,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2501,
+        "end_date": "2026-11-16",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 13,
+                "Grüne": 16,
+                "AfD": 26,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1472,
+        "end_date": "2026-11-17",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 14,
+                "Grüne": 15,
+                "AfD": 28,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2,
+        "end_date": "2026-11-23",
+        "margin_of_error": 69.3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19.5,
+                "SPD": 14,
+                "Grüne": 14.5,
+                "AfD": 28,
+                "Linke": 9,
+                "BSW": 4,
+                "FDP": 5,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2500,
+        "end_date": "2026-11-23",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 13,
+                "Grüne": 16,
+                "AfD": 26,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    }
+]

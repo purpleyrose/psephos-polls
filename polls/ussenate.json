@@ -1,0 +1,8182 @@
+[
+    {
+        "Company": "Alaska Survey Research",
+        "respondents": 1261,
+        "end_date": "2023-04-25",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Alaska": {
+                "D": 44,
+                "R": 41
+            }
+        }
+    },
+    {
+        "Company": "WPA Intelligence (R)",
+        "respondents": 500,
+        "end_date": "2025-01-15",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Georgia": {
+                "D": 44,
+                "R": 34
+            }
+        }
+    },
+    {
+        "Company": "Bowling Green State University/YouGov",
+        "respondents": 800,
+        "end_date": "2025-02-21",
+        "margin_of_error": 4,
+        "regions": {
+            "Ohio (special)": {
+                "D": 41,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "SurveyUSA",
+        "respondents": 775,
+        "end_date": "2025-03-04",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Massachusetts": {
+                "D": 45,
+                "R": 26
+            }
+        }
+    },
+    {
+        "Company": "Change Research (D)",
+        "respondents": 524,
+        "end_date": "2025-04-01",
+        "margin_of_error": 4.6,
+        "regions": {
+            "Nebraska": {
+                "R": 46,
+                "I": 45
+            }
+        }
+    },
+    {
+        "Company": "Bowling Green State University/YouGov",
+        "respondents": 800,
+        "end_date": "2025-04-24",
+        "margin_of_error": 4.1,
+        "regions": {
+            "Ohio (special)": {
+                "D": 46,
+                "R": 49,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1426,
+        "end_date": "2025-04-27",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Georgia": {
+                "D": 48,
+                "R": 43,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Glengariff Group",
+        "respondents": 600,
+        "end_date": "2025-05-08",
+        "margin_of_error": 4,
+        "regions": {
+            "Michigan": {
+                "D": 41,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "Cygnal (R)",
+        "respondents": 800,
+        "end_date": "2025-05-17",
+        "margin_of_error": 3.4,
+        "regions": {
+            "Georgia": {
+                "D": 46,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "Impact Research (D)",
+        "respondents": 604,
+        "end_date": "2025-07-11",
+        "margin_of_error": 4,
+        "regions": {
+            "Minnesota": {
+                "D": 48,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Data for Progress (D)",
+        "respondents": 678,
+        "end_date": "2025-07-27",
+        "margin_of_error": 4,
+        "regions": {
+            "Alaska": {
+                "D": 45,
+                "R": 46,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Lake Research Partners (D)",
+        "respondents": 900,
+        "end_date": "2025-07-29",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Nebraska": {
+                "R": 46,
+                "I": 47
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1000,
+        "end_date": "2025-07-30",
+        "margin_of_error": 3,
+        "regions": {
+            "North Carolina": {
+                "D": 47,
+                "R": 41
+            }
+        }
+    },
+    {
+        "Company": "Victory Insights (R)",
+        "respondents": 600,
+        "end_date": "2025-07-30",
+        "margin_of_error": 4,
+        "regions": {
+            "North Carolina": {
+                "D": 43,
+                "R": 40
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (D)",
+        "respondents": 524,
+        "end_date": "2025-07-31",
+        "margin_of_error": 4.1,
+        "regions": {
+            "South Dakota": {
+                "R": 41,
+                "I": 28
+            }
+        }
+    },
+    {
+        "Company": "Alaska Survey Research",
+        "respondents": 1623,
+        "end_date": "2025-08-01",
+        "margin_of_error": 2.5,
+        "regions": {
+            "Alaska": {
+                "D": 42,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "TIPP Insights",
+        "respondents": 2956,
+        "end_date": "2025-08-01",
+        "margin_of_error": 1.8,
+        "regions": {
+            "Georgia": {
+                "D": 45,
+                "R": 44,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Harper Polling (R)",
+        "respondents": 600,
+        "end_date": "2025-08-12",
+        "margin_of_error": 4,
+        "regions": {
+            "North Carolina": {
+                "D": 47,
+                "R": 39,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1000,
+        "end_date": "2025-08-19",
+        "margin_of_error": 3,
+        "regions": {
+            "Ohio (special)": {
+                "D": 44,
+                "R": 50
+            }
+        }
+    },
+    {
+        "Company": "1892 Polling (R)",
+        "respondents": 500,
+        "end_date": "2025-09-04",
+        "margin_of_error": 4.4,
+        "regions": {
+            "New Hampshire": {
+                "D": 45,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "Change Research (D)",
+        "respondents": 855,
+        "end_date": "2025-09-08",
+        "margin_of_error": 3.6,
+        "regions": {
+            "North Carolina": {
+                "D": 48,
+                "R": 41
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 624,
+        "end_date": "2025-09-12",
+        "margin_of_error": 4.3,
+        "regions": {
+            "Georgia": {
+                "D": 38,
+                "R": 38
+            }
+        }
+    },
+    {
+        "Company": "co/efficient (R)",
+        "respondents": 904,
+        "end_date": "2025-09-12",
+        "margin_of_error": 3.3,
+        "regions": {
+            "New Hampshire": {
+                "D": 46,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "Harper Polling (R)",
+        "respondents": 600,
+        "end_date": "2025-09-15",
+        "margin_of_error": 4,
+        "regions": {
+            "North Carolina": {
+                "D": 46,
+                "R": 42,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Hart Research (D)",
+        "respondents": 800,
+        "end_date": "2025-09-22",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Ohio (special)": {
+                "D": 48,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 1235,
+        "end_date": "2025-09-23",
+        "margin_of_error": 2.8,
+        "regions": {
+            "New Hampshire": {
+                "D": 49,
+                "R": 43,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "UT Tyler",
+        "respondents": 1032,
+        "end_date": "2025-09-24",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Texas": {
+                "D": 37,
+                "R": 38,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "University of Houston/ Texas Southern University",
+        "respondents": 1650,
+        "end_date": "2025-10-01",
+        "margin_of_error": 2.4,
+        "regions": {
+            "Texas": {
+                "D": 46,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "co/efficient (R)",
+        "respondents": 1034,
+        "end_date": "2025-10-13",
+        "margin_of_error": 3.1,
+        "regions": {
+            "New Hampshire": {
+                "D": 45,
+                "R": 42
+            }
+        }
+    },
+    {
+        "Company": "Bowling Green State University/YouGov",
+        "respondents": 800,
+        "end_date": "2025-10-14",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Ohio (special)": {
+                "D": 49,
+                "R": 48,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Alaska Survey Research",
+        "respondents": 1708,
+        "end_date": "2025-10-15",
+        "margin_of_error": 2.4,
+        "regions": {
+            "Alaska": {
+                "D": 48,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "Data for Progress (D)",
+        "respondents": 823,
+        "end_date": "2025-10-23",
+        "margin_of_error": 3,
+        "regions": {
+            "Alaska": {
+                "D": 46,
+                "R": 45,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Rosetta Stone Communications (R)",
+        "respondents": 637,
+        "end_date": "2025-10-25",
+        "margin_of_error": 3.9,
+        "regions": {
+            "Michigan": {
+                "D": 31,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Harper Polling (R)",
+        "respondents": 600,
+        "end_date": "2025-11-10",
+        "margin_of_error": 4,
+        "regions": {
+            "North Carolina": {
+                "D": 47,
+                "R": 39,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (D)",
+        "respondents": 814,
+        "end_date": "2025-11-14",
+        "margin_of_error": 3.3,
+        "regions": {
+            "South Dakota": {
+                "R": 44,
+                "I": 31
+            }
+        }
+    },
+    {
+        "Company": "Ragnar Research Partners (R)",
+        "respondents": 1000,
+        "end_date": "2025-11-17",
+        "margin_of_error": 3,
+        "regions": {
+            "Texas": {
+                "D": 44,
+                "R": 44
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 2212,
+        "end_date": "2025-11-19",
+        "margin_of_error": 2.1,
+        "regions": {
+            "New Hampshire": {
+                "D": 44,
+                "R": 41
+            }
+        }
+    },
+    {
+        "Company": "Mitchell Research & Communications",
+        "respondents": 616,
+        "end_date": "2025-11-21",
+        "margin_of_error": 3.7,
+        "regions": {
+            "Michigan": {
+                "D": 38,
+                "R": 41
+            }
+        }
+    },
+    {
+        "Company": "Suffolk University",
+        "respondents": 500,
+        "end_date": "2025-11-23",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Massachusetts": {
+                "D": 54,
+                "R": 31
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 850,
+        "end_date": "2025-12-08",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Ohio (special)": {
+                "D": 46,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "Guidant Polling and Strategy (R)",
+        "respondents": 600,
+        "end_date": "2025-12-11",
+        "margin_of_error": 4,
+        "regions": {
+            "New Hampshire": {
+                "D": 47,
+                "R": 44
+            }
+        }
+    },
+    {
+        "Company": "Lake Research Partners (D)",
+        "respondents": 900,
+        "end_date": "2025-12-17",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Nebraska": {
+                "R": 48,
+                "I": 47
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (D)",
+        "respondents": 650,
+        "end_date": "2025-12-19",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Kentucky": {
+                "D": 38,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "NHJournal/Praecones Analytica",
+        "respondents": 603,
+        "end_date": "2025-12-28",
+        "margin_of_error": 4,
+        "regions": {
+            "New Hampshire": {
+                "D": 42,
+                "R": 36
+            }
+        }
+    },
+    {
+        "Company": "Glengariff Group",
+        "respondents": 600,
+        "end_date": "2026-01-06",
+        "margin_of_error": 4,
+        "regions": {
+            "Michigan": {
+                "D": 47,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "Change Research (D)",
+        "respondents": 1105,
+        "end_date": "2026-01-07",
+        "margin_of_error": 3.5,
+        "regions": {
+            "North Carolina": {
+                "D": 47,
+                "R": 42,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Alaska Survey Research",
+        "respondents": 1988,
+        "end_date": "2026-01-11",
+        "margin_of_error": 2.2,
+        "regions": {
+            "Alaska": {
+                "D": 48,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "Change Research (D)",
+        "respondents": 1108,
+        "end_date": "2026-01-11",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Iowa": {
+                "D": 41,
+                "R": 44,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1165,
+        "end_date": "2026-01-12",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Texas": {
+                "D": 46,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "TIPP Insights (R)",
+        "respondents": 1512,
+        "end_date": "2026-01-15",
+        "margin_of_error": 2.7,
+        "regions": {
+            "North Carolina": {
+                "D": 48,
+                "R": 24
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (D)",
+        "respondents": 611,
+        "end_date": "2026-01-17",
+        "margin_of_error": 4,
+        "regions": {
+            "Alaska": {
+                "D": 49,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 2053,
+        "end_date": "2026-01-19",
+        "margin_of_error": 2.1,
+        "regions": {
+            "New Hampshire": {
+                "D": 50,
+                "R": 45,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Cygnal (R)",
+        "respondents": 800,
+        "end_date": "2026-01-25",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Massachusetts": {
+                "D": 54,
+                "R": 30
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1000,
+        "end_date": "2026-01-25",
+        "margin_of_error": 3,
+        "regions": {
+            "Michigan": {
+                "D": 43,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "Tavern Research (D)",
+        "respondents": 1013,
+        "end_date": "2026-01-28",
+        "margin_of_error": 4,
+        "regions": {
+            "Kansas": {
+                "D": 46,
+                "R": 54
+            }
+        }
+    },
+    {
+        "Company": "yes. every kid.",
+        "respondents": 563,
+        "end_date": "2026-01-29",
+        "margin_of_error": 4.1,
+        "regions": {
+            "New Hampshire": {
+                "D": 45,
+                "R": 41
+            }
+        }
+    },
+    {
+        "Company": "University of Houston/YouGov",
+        "respondents": 1502,
+        "end_date": "2026-01-31",
+        "margin_of_error": 2.5,
+        "regions": {
+            "Texas": {
+                "D": 44,
+                "R": 46,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Change Research (D)",
+        "respondents": 1069,
+        "end_date": "2026-02-04",
+        "margin_of_error": 3.1,
+        "regions": {
+            "North Carolina": {
+                "D": 50,
+                "R": 40,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Impact Research (D)",
+        "respondents": 600,
+        "end_date": "2026-02-05",
+        "margin_of_error": 4,
+        "regions": {
+            "Nebraska": {
+                "R": 48,
+                "I": 47
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1000,
+        "end_date": "2026-02-08",
+        "margin_of_error": 3,
+        "regions": {
+            "Minnesota": {
+                "D": 47,
+                "R": 41,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "GrayHouse (R)",
+        "respondents": 550,
+        "end_date": "2026-02-09",
+        "margin_of_error": 4.2,
+        "regions": {
+            "Arkansas": {
+                "D": 36,
+                "R": 58
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 620,
+        "end_date": "2026-02-16",
+        "margin_of_error": 3.9,
+        "regions": {
+            "Massachusetts": {
+                "D": 56,
+                "R": 27,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (D)",
+        "respondents": 685,
+        "end_date": "2026-02-18",
+        "margin_of_error": 3.7,
+        "regions": {
+            "South Dakota": {
+                "R": 47,
+                "I": 35
+            }
+        }
+    },
+    {
+        "Company": "EMC Research (D)",
+        "respondents": 1343,
+        "end_date": "2026-02-22",
+        "margin_of_error": 2.7,
+        "regions": {
+            "Ohio (special)": {
+                "D": 51,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "University of North Florida",
+        "respondents": 786,
+        "end_date": "2026-03-02",
+        "margin_of_error": 4,
+        "regions": {
+            "Florida (special)": {
+                "D": 38,
+                "R": 46,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1000,
+        "end_date": "2026-03-02",
+        "margin_of_error": 3,
+        "regions": {
+            "Georgia": {
+                "D": 48,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (D)",
+        "respondents": 576,
+        "end_date": "2026-03-05",
+        "margin_of_error": 4.1,
+        "regions": {
+            "Texas": {
+                "D": 47,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "OnMessage Public Strategies (R)",
+        "respondents": 600,
+        "end_date": "2026-03-08",
+        "margin_of_error": 4,
+        "regions": {
+            "Ohio (special)": {
+                "D": 47,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Nexus Strategies/ Strategic Partners Solutions",
+        "respondents": 800,
+        "end_date": "2026-03-09",
+        "margin_of_error": 3.5,
+        "regions": {
+            "North Carolina": {
+                "D": 50,
+                "R": 32,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (D)",
+        "respondents": 556,
+        "end_date": "2026-03-14",
+        "margin_of_error": 4.2,
+        "regions": {
+            "North Carolina": {
+                "D": 47,
+                "R": 44
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 784,
+        "end_date": "2026-03-14",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Ohio (special)": {
+                "D": 44,
+                "R": 46,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "GQR (D)",
+        "respondents": 1200,
+        "end_date": "2026-03-16",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Iowa": {
+                "D": 43,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (I)",
+        "respondents": 639,
+        "end_date": "2026-03-17",
+        "margin_of_error": 3.9,
+        "regions": {
+            "Idaho": {
+                "R": 48,
+                "I": 34
+            }
+        }
+    },
+    {
+        "Company": "Impact Research (D)",
+        "respondents": 900,
+        "end_date": "2026-03-17",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Texas": {
+                "D": 44,
+                "R": 43,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 1491,
+        "end_date": "2026-03-18",
+        "margin_of_error": 2.5,
+        "regions": {
+            "New Hampshire": {
+                "D": 46,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "Catawba College/YouGov",
+        "respondents": 1000,
+        "end_date": "2026-03-18",
+        "margin_of_error": 3.6,
+        "regions": {
+            "North Carolina": {
+                "D": 48,
+                "R": 34,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Alaska Survey Research",
+        "respondents": 951,
+        "end_date": "2026-03-22",
+        "margin_of_error": 2.7,
+        "regions": {
+            "Alaska": {
+                "D": 52,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1000,
+        "end_date": "2026-03-23",
+        "margin_of_error": 2.9,
+        "regions": {
+            "New Hampshire": {
+                "D": 45,
+                "R": 44,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Harper Polling (R)",
+        "respondents": 600,
+        "end_date": "2026-03-23",
+        "margin_of_error": 4,
+        "regions": {
+            "North Carolina": {
+                "D": 49,
+                "R": 41,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1125,
+        "end_date": "2026-03-31",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Florida (special)": {
+                "D": 36,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 987,
+        "end_date": "2026-04-01",
+        "margin_of_error": 3.5,
+        "regions": {
+            "North Carolina": {
+                "D": 49,
+                "R": 44,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "High Point University/YouGov",
+        "respondents": 703,
+        "end_date": "2026-04-06",
+        "margin_of_error": 4.3,
+        "regions": {
+            "North Carolina": {
+                "D": 50,
+                "R": 42,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights (R)",
+        "respondents": 407,
+        "end_date": "2026-04-09",
+        "margin_of_error": 6.5,
+        "regions": {
+            "Georgia": {
+                "D": 51,
+                "R": 44
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights (R)",
+        "respondents": 377,
+        "end_date": "2026-04-09",
+        "margin_of_error": 6.6,
+        "regions": {
+            "Iowa": {
+                "D": 46,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights (R)",
+        "respondents": 413,
+        "end_date": "2026-04-09",
+        "margin_of_error": 5.8,
+        "regions": {
+            "Ohio (special)": {
+                "D": 45,
+                "R": 51
+            }
+        }
+    },
+    {
+        "Company": "Impact Research (D)",
+        "respondents": 500,
+        "end_date": "2026-04-12",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Mississippi": {
+                "D": 39,
+                "R": 42,
+                "I": 6
+            }
+        }
+    },
+    {
+        "Company": "Stetson University",
+        "respondents": 848,
+        "end_date": "2026-04-13",
+        "margin_of_error": 4.1,
+        "regions": {
+            "Florida (special)": {
+                "D": 38,
+                "R": 51
+            }
+        }
+    },
+    {
+        "Company": "Bowling Green State University/YouGov",
+        "respondents": 1000,
+        "end_date": "2026-04-14",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Ohio (special)": {
+                "D": 47,
+                "R": 50,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Alaska Survey Research",
+        "respondents": 1946,
+        "end_date": "2026-04-19",
+        "margin_of_error": 2.5,
+        "regions": {
+            "Alaska": {
+                "D": 50,
+                "R": 44,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 603,
+        "end_date": "2026-04-20",
+        "margin_of_error": 4,
+        "regions": {
+            "Massachusetts": {
+                "D": 55,
+                "R": 32,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 556,
+        "end_date": "2026-04-20",
+        "margin_of_error": 4,
+        "regions": {
+            "Rhode Island": {
+                "D": 52,
+                "R": 34,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Texas Public Opinion Research (D)",
+        "respondents": 1018,
+        "end_date": "2026-04-20",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Texas": {
+                "D": 46,
+                "R": 41
+            }
+        }
+    },
+    {
+        "Company": "University of Texas/Texas Politics Project",
+        "respondents": 1200,
+        "end_date": "2026-04-20",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Texas": {
+                "D": 42,
+                "R": 34,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 1295,
+        "end_date": "2026-04-21",
+        "margin_of_error": 2.7,
+        "regions": {
+            "New Hampshire": {
+                "D": 49,
+                "R": 42,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Opinion Diagnostics (R)",
+        "respondents": 830,
+        "end_date": "2026-04-24",
+        "margin_of_error": 3.5,
+        "regions": {
+            "North Carolina": {
+                "D": 50,
+                "R": 41
+            }
+        }
+    },
+    {
+        "Company": "GBAO (D)",
+        "respondents": 600,
+        "end_date": "2026-04-30",
+        "margin_of_error": 4,
+        "regions": {
+            "Nebraska": {
+                "R": 45,
+                "I": 46
+            }
+        }
+    },
+    {
+        "Company": "Glengariff Group",
+        "respondents": 600,
+        "end_date": "2026-05-01",
+        "margin_of_error": 4,
+        "regions": {
+            "Michigan": {
+                "D": 40,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "The Public Sentiment Institute/ Virginia Project (R)",
+        "respondents": 1047,
+        "end_date": "2026-05-05",
+        "margin_of_error": 3.7,
+        "regions": {
+            "Virginia": {
+                "D": 55,
+                "R": 29,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Texas Southern University",
+        "respondents": 1223,
+        "end_date": "2026-05-06",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Texas": {
+                "D": 45,
+                "R": 45,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Mitchell Research",
+        "respondents": 607,
+        "end_date": "2026-05-07",
+        "margin_of_error": 6,
+        "regions": {
+            "Michigan": {
+                "D": 41,
+                "R": 42
+            }
+        }
+    },
+    {
+        "Company": "Change Research (D)",
+        "respondents": 957,
+        "end_date": "2026-05-08",
+        "margin_of_error": 3.3,
+        "regions": {
+            "North Carolina": {
+                "D": 49,
+                "R": 42
+            }
+        }
+    },
+    {
+        "Company": "Tavern Research (D)",
+        "respondents": 1165,
+        "end_date": "2026-05-11",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Nebraska": {
+                "R": 42,
+                "I": 47
+            }
+        }
+    },
+    {
+        "Company": "Harper Polling (R)",
+        "respondents": 600,
+        "end_date": "2026-05-11",
+        "margin_of_error": 4,
+        "regions": {
+            "North Carolina": {
+                "D": 50,
+                "R": 39
+            }
+        }
+    },
+    {
+        "Company": "Alaska Survey Research",
+        "respondents": 1401,
+        "end_date": "2026-05-17",
+        "margin_of_error": 3,
+        "regions": {
+            "Alaska": {
+                "D": 48,
+                "R": 44,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "TIPP Insights (R)",
+        "respondents": 1163,
+        "end_date": "2026-05-23",
+        "margin_of_error": 3,
+        "regions": {
+            "Michigan": {
+                "D": 43,
+                "R": 42,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (D)",
+        "respondents": 643,
+        "end_date": "2026-05-23",
+        "margin_of_error": 3.9,
+        "regions": {
+            "Texas": {
+                "D": 45,
+                "R": 38,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Impact Research (D)",
+        "respondents": 808,
+        "end_date": "2026-05-28",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Minnesota": {
+                "D": 51,
+                "R": 44
+            }
+        }
+    },
+    {
+        "Company": "Texas Public Opinion Research (D)",
+        "respondents": 1670,
+        "end_date": "2026-05-28",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Texas": {
+                "D": 47,
+                "R": 44,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (D)",
+        "respondents": 726,
+        "end_date": "2026-05-30",
+        "margin_of_error": 3.6,
+        "regions": {
+            "South Dakota": {
+                "R": 44,
+                "I": 40
+            }
+        }
+    },
+    {
+        "Company": "The Bullfinch Group",
+        "respondents": 774,
+        "end_date": "2026-06-01",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Idaho": {
+                "R": 40,
+                "I": 36
+            }
+        }
+    },
+    {
+        "Company": "Beacon Research (D)/ Shaw & Co. Research (R)",
+        "respondents": 1015,
+        "end_date": "2026-06-01",
+        "margin_of_error": 3,
+        "regions": {
+            "Ohio (special)": {
+                "D": 53,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (D)",
+        "respondents": 557,
+        "end_date": "2026-06-04",
+        "margin_of_error": 4.2,
+        "regions": {
+            "Iowa": {
+                "D": 46,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "Tulchin Research (D)",
+        "respondents": 500,
+        "end_date": "2026-06-04",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Michigan": {
+                "D": 46,
+                "R": 41
+            }
+        }
+    },
+    {
+        "Company": "Tulchin Research (D)",
+        "respondents": 600,
+        "end_date": "2026-06-04",
+        "margin_of_error": 4,
+        "regions": {
+            "Ohio (special)": {
+                "D": 46,
+                "R": 42,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights",
+        "respondents": 800,
+        "end_date": "2026-06-04",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Texas": {
+                "D": 43,
+                "R": 45,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Texas A&M University/ReconMR/Siena University",
+        "respondents": 807,
+        "end_date": "2026-06-04",
+        "margin_of_error": 4,
+        "regions": {
+            "Texas": {
+                "D": 46,
+                "R": 46,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Alaska Survey Research",
+        "respondents": 1393,
+        "end_date": "2026-06-07",
+        "margin_of_error": 3,
+        "regions": {
+            "Alaska": {
+                "D": 49,
+                "R": 44,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "Peak Insights (R)",
+        "respondents": 500,
+        "end_date": "2026-06-07",
+        "margin_of_error": 4,
+        "regions": {
+            "Idaho": {
+                "R": 55,
+                "I": 7,
+                "Other": 22
+            }
+        }
+    },
+    {
+        "Company": "Catawba College/YouGov",
+        "respondents": 905,
+        "end_date": "2026-06-10",
+        "margin_of_error": 3.8,
+        "regions": {
+            "North Carolina": {
+                "D": 48,
+                "R": 34
+            }
+        }
+    },
+    {
+        "Company": "Global Strategy Group (D)",
+        "respondents": 1000,
+        "end_date": "2026-06-11",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Iowa": {
+                "D": 47,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Public Opinion Strategies (R)",
+        "respondents": 500,
+        "end_date": "2026-06-11",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Montana": {
+                "D": 25,
+                "R": 44,
+                "I": 20,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Suffolk University",
+        "respondents": 500,
+        "end_date": "2026-06-12",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Massachusetts": {
+                "D": 55,
+                "R": 30,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "University of Texas/Texas Politics Project",
+        "respondents": 1200,
+        "end_date": "2026-06-12",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Texas": {
+                "D": 42,
+                "R": 43,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Mitchell Research & Communications",
+        "respondents": 827,
+        "end_date": "2026-06-13",
+        "margin_of_error": 3.4,
+        "regions": {
+            "Michigan": {
+                "D": 47,
+                "R": 42
+            }
+        }
+    },
+    {
+        "Company": "Zenith Research (D)",
+        "respondents": 602,
+        "end_date": "2026-06-14",
+        "margin_of_error": 4,
+        "regions": {
+            "Michigan": {
+                "D": 45,
+                "R": 42
+            }
+        }
+    },
+    {
+        "Company": "Fabrizio Ward (R)/ Impact Research (D)",
+        "respondents": 800,
+        "end_date": "2026-06-16",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Ohio (special)": {
+                "D": 48,
+                "R": 45,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "The Public Sentiment Institute",
+        "respondents": 996,
+        "end_date": "2026-06-16",
+        "margin_of_error": 3.7,
+        "regions": {
+            "Virginia": {
+                "D": 51,
+                "R": 33,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Cygnal (R)",
+        "respondents": 600,
+        "end_date": "2026-06-19",
+        "margin_of_error": 4,
+        "regions": {
+            "Iowa": {
+                "D": 44,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "Tavern Research (D)",
+        "respondents": 400,
+        "end_date": "2026-06-19",
+        "margin_of_error": 6.1,
+        "regions": {
+            "Montana": {
+                "D": 26,
+                "R": 49,
+                "I": 24,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "SoCal Strategies (R)",
+        "respondents": 800,
+        "end_date": "2026-06-21",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Texas": {
+                "D": 47,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "Data for Progress (D)",
+        "respondents": 709,
+        "end_date": "2026-06-22",
+        "margin_of_error": 4,
+        "regions": {
+            "Michigan": {
+                "D": 47,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 623,
+        "end_date": "2026-06-23",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Massachusetts": {
+                "D": 50,
+                "R": 34
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 2232,
+        "end_date": "2026-06-23",
+        "margin_of_error": 2.1,
+        "regions": {
+            "New Hampshire": {
+                "D": 47,
+                "R": 44,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 664,
+        "end_date": "2026-06-23",
+        "margin_of_error": 3.9,
+        "regions": {
+            "Rhode Island": {
+                "D": 52,
+                "R": 35,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "GrayHouse (R)",
+        "respondents": 500,
+        "end_date": "2026-06-24",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Montana": {
+                "D": 25,
+                "R": 41,
+                "I": 17,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Hart Research (D)",
+        "respondents": 800,
+        "end_date": "2026-06-24",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Montana": {
+                "D": 22,
+                "R": 47,
+                "I": 25
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 1614,
+        "end_date": "2026-06-25",
+        "margin_of_error": 2.4,
+        "regions": {
+            "New Hampshire": {
+                "D": 47,
+                "R": 41
+            }
+        }
+    },
+    {
+        "Company": "Beacon Research (D)/ Shaw & Co. Research (R)",
+        "respondents": 1002,
+        "end_date": "2026-06-27",
+        "margin_of_error": 3,
+        "regions": {
+            "Georgia": {
+                "D": 56,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "Beacon Research (D)/ Shaw & Co. Research (R)",
+        "respondents": 1003,
+        "end_date": "2026-06-27",
+        "margin_of_error": 3,
+        "regions": {
+            "Iowa": {
+                "D": 50,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 600,
+        "end_date": "2026-06-27",
+        "margin_of_error": 4.7,
+        "regions": {
+            "Iowa": {
+                "D": 46,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "Peak Insights (R)",
+        "respondents": 500,
+        "end_date": "2026-06-27",
+        "margin_of_error": 4,
+        "regions": {
+            "New Hampshire": {
+                "D": 43,
+                "R": 42
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 601,
+        "end_date": "2026-06-27",
+        "margin_of_error": 4.7,
+        "regions": {
+            "North Carolina": {
+                "D": 50,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 656,
+        "end_date": "2026-06-27",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Texas": {
+                "D": 47,
+                "R": 47,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 601,
+        "end_date": "2026-06-28",
+        "margin_of_error": 4.7,
+        "regions": {
+            "Ohio (special)": {
+                "D": 47,
+                "R": 50
+            }
+        }
+    },
+    {
+        "Company": "A2 Insights",
+        "respondents": 618,
+        "end_date": "2026-06-28",
+        "margin_of_error": 5.3,
+        "regions": {
+            "Texas": {
+                "D": 48,
+                "R": 46,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 593,
+        "end_date": "2026-06-29",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Alaska": {
+                "D": 45,
+                "R": 47,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Wick",
+        "respondents": 1175,
+        "end_date": "2026-06-30",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Georgia": {
+                "D": 47,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 947,
+        "end_date": "2026-06-30",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Michigan": {
+                "D": 45,
+                "R": 44,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (D)",
+        "respondents": 785,
+        "end_date": "2026-07-07",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Maine": {
+                "D": 49,
+                "R": 44
+            }
+        }
+    },
+    {
+        "Company": "Z to A Research (D)",
+        "respondents": 988,
+        "end_date": "2026-07-08",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Maine": {
+                "D": 47,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "Public Opinion Strategies (R)",
+        "respondents": 500,
+        "end_date": "2026-07-09",
+        "margin_of_error": 4.4,
+        "regions": {
+            "South Dakota": {
+                "R": 56,
+                "I": 33
+            }
+        }
+    },
+    {
+        "Company": "yes. every kid.",
+        "respondents": 601,
+        "end_date": "2026-07-11",
+        "margin_of_error": 4,
+        "regions": {
+            "Alabama": {
+                "D": 32,
+                "R": 47,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (D)",
+        "respondents": 759,
+        "end_date": "2026-07-11",
+        "margin_of_error": 3.6,
+        "regions": {
+            "North Carolina": {
+                "D": 48,
+                "R": 44
+            }
+        }
+    },
+    {
+        "Company": "GBAO (D)",
+        "respondents": 600,
+        "end_date": "2026-07-13",
+        "margin_of_error": 4,
+        "regions": {
+            "Kansas": {
+                "D": 43,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "Fabrizio Ward (R)/Impact Research (D)",
+        "respondents": 1060,
+        "end_date": "2026-07-16",
+        "margin_of_error": 3,
+        "regions": {
+            "Georgia": {
+                "D": 52,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "Bullfinch Group (R)",
+        "respondents": 793,
+        "end_date": "2026-07-16",
+        "margin_of_error": 3.48,
+        "regions": {
+            "Montana": {
+                "D": 22,
+                "R": 36,
+                "I": 24
+            }
+        }
+    },
+    {
+        "Company": "University of North Florida",
+        "respondents": 848,
+        "end_date": "2026-07-17",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Florida (special)": {
+                "D": 42,
+                "R": 50,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Texas Public Opinion Research (D)",
+        "respondents": 1048,
+        "end_date": "2026-07-17",
+        "margin_of_error": 3.4,
+        "regions": {
+            "Texas": {
+                "D": 45,
+                "R": 40,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 1178,
+        "end_date": "2026-07-20",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Maine": {
+                "D": 49,
+                "R": 46,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (D)",
+        "respondents": 518,
+        "end_date": "2026-07-22",
+        "margin_of_error": 4.3,
+        "regions": {
+            "Louisiana": {
+                "D": 37,
+                "R": 41
+            }
+        }
+    },
+    {
+        "Company": "Glengariff Group",
+        "respondents": 600,
+        "end_date": "2026-07-24",
+        "margin_of_error": 4,
+        "regions": {
+            "Michigan": {
+                "D": 39,
+                "R": 49,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "2040 Strategy Group (D)",
+        "respondents": 586,
+        "end_date": "2026-07-25",
+        "margin_of_error": 4,
+        "regions": {
+            "Arkansas": {
+                "D": 43,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "GQR (D)",
+        "respondents": 500,
+        "end_date": "2026-07-26",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Montana": {
+                "D": 22,
+                "R": 41,
+                "I": 27,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Tavern Research (D)",
+        "respondents": 517,
+        "end_date": "2026-07-27",
+        "margin_of_error": 5,
+        "regions": {
+            "Montana": {
+                "D": 24,
+                "R": 49,
+                "I": 25,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Beacon Research (D)/ Shaw & Co. Research (R)",
+        "respondents": 1005,
+        "end_date": "2026-07-27",
+        "margin_of_error": 3,
+        "regions": {
+            "North Carolina": {
+                "D": 53,
+                "R": 44
+            }
+        }
+    },
+    {
+        "Company": "Beacon Research (D)/ Shaw & Co. Research (R)",
+        "respondents": 1005,
+        "end_date": "2026-07-27",
+        "margin_of_error": 3,
+        "regions": {
+            "Texas": {
+                "D": 51,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "Mitchell Research & Communications",
+        "respondents": 672,
+        "end_date": "2026-07-29",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Michigan": {
+                "D": 45,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Change Research (D)",
+        "respondents": 1213,
+        "end_date": "2026-07-30",
+        "margin_of_error": 3,
+        "regions": {
+            "Idaho": {
+                "R": 45,
+                "I": 21,
+                "Other": 11
+            }
+        }
+    },
+    {
+        "Company": "SoCal Strategies (R)",
+        "respondents": 640,
+        "end_date": "2026-07-30",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Michigan": {
+                "D": 41,
+                "R": 42
+            }
+        }
+    },
+    {
+        "Company": "Texas A&M University/ReconMR/Siena University",
+        "respondents": 619,
+        "end_date": "2026-07-30",
+        "margin_of_error": 4.7,
+        "regions": {
+            "Texas": {
+                "D": 47,
+                "R": 43,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Texas Southern University",
+        "respondents": 1200,
+        "end_date": "2026-07-30",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Texas": {
+                "D": 47,
+                "R": 45,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "EPIC-MRA",
+        "respondents": 600,
+        "end_date": "2026-07-31",
+        "margin_of_error": 4,
+        "regions": {
+            "Michigan": {
+                "D": 43,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "GBAO (D)",
+        "respondents": 600,
+        "end_date": "2026-07-31",
+        "margin_of_error": 4,
+        "regions": {
+            "Nebraska": {
+                "R": 47,
+                "I": 47
+            }
+        }
+    },
+    {
+        "Company": "Elon University/YouGov",
+        "respondents": 466,
+        "end_date": "2026-07-31",
+        "margin_of_error": 5.6,
+        "regions": {
+            "North Carolina": {
+                "D": 53,
+                "R": 42,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "YouGov Blue (D)",
+        "respondents": 1001,
+        "end_date": "2026-07-31",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Texas": {
+                "D": 48,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Hart Research (D)",
+        "respondents": 802,
+        "end_date": "2026-08-01",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Maine": {
+                "D": 49,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Change Research (D)",
+        "respondents": 967,
+        "end_date": "2026-08-01",
+        "margin_of_error": 3.4,
+        "regions": {
+            "North Carolina": {
+                "D": 50,
+                "R": 41
+            }
+        }
+    },
+    {
+        "Company": "Data for Progress (D)",
+        "respondents": 578,
+        "end_date": "2026-08-04",
+        "margin_of_error": 4,
+        "regions": {
+            "Alaska": {
+                "D": 52,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 712,
+        "end_date": "2026-08-04",
+        "margin_of_error": 3.7,
+        "regions": {
+            "Iowa": {
+                "D": 45,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "Hart Research (D)",
+        "respondents": 800,
+        "end_date": "2026-08-04",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Montana": {
+                "D": 15,
+                "R": 45,
+                "I": 30,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Tulchin Research (D)",
+        "respondents": 600,
+        "end_date": "2026-08-04",
+        "margin_of_error": 4,
+        "regions": {
+            "Ohio (special)": {
+                "D": 47,
+                "R": 43,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Alaska Survey Research",
+        "respondents": 1371,
+        "end_date": "2026-08-05",
+        "margin_of_error": 3,
+        "regions": {
+            "Alaska": {
+                "D": 51,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "Change Research (D)",
+        "respondents": 915,
+        "end_date": "2026-08-06",
+        "margin_of_error": 3.5,
+        "regions": {
+            "North Carolina": {
+                "D": 50,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "CHS & Associates",
+        "respondents": 500,
+        "end_date": "2026-08-06",
+        "margin_of_error": 4.3,
+        "regions": {
+            "Oklahoma": {
+                "D": 25,
+                "R": 49,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "The Bullfinch Group",
+        "respondents": 608,
+        "end_date": "2026-08-07",
+        "margin_of_error": 3.9,
+        "regions": {
+            "Idaho": {
+                "R": 33,
+                "I": 38
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (D)",
+        "respondents": 569,
+        "end_date": "2026-08-08",
+        "margin_of_error": 4.1,
+        "regions": {
+            "Kansas": {
+                "D": 45,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "Beacon Research (D)/ Shaw & Co. Research (R)",
+        "respondents": 1000,
+        "end_date": "2026-08-10",
+        "margin_of_error": 3,
+        "regions": {
+            "Maine": {
+                "D": 48,
+                "R": 46,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "TIPP Insights (R)",
+        "respondents": 1215,
+        "end_date": "2026-08-10",
+        "margin_of_error": 2.7,
+        "regions": {
+            "Michigan": {
+                "D": 45,
+                "R": 42,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "GBAO (D)",
+        "respondents": 800,
+        "end_date": "2026-08-10",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Michigan": {
+                "D": 50,
+                "R": 44
+            }
+        }
+    },
+    {
+        "Company": "Beacon Research (D)/ Shaw & Co. Research (R)",
+        "respondents": 1006,
+        "end_date": "2026-08-10",
+        "margin_of_error": 3,
+        "regions": {
+            "Michigan": {
+                "D": 47,
+                "R": 51
+            }
+        }
+    },
+    {
+        "Company": "Harper Polling (R)",
+        "respondents": 600,
+        "end_date": "2026-08-10",
+        "margin_of_error": 4,
+        "regions": {
+            "North Carolina": {
+                "D": 52,
+                "R": 39,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Beacon Research (D)/ Shaw & Co. Research (R)",
+        "respondents": 1008,
+        "end_date": "2026-08-10",
+        "margin_of_error": 3,
+        "regions": {
+            "Ohio (special)": {
+                "D": 53,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1000,
+        "end_date": "2026-08-10",
+        "margin_of_error": 3,
+        "regions": {
+            "Texas": {
+                "D": 46,
+                "R": 47,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Fabrizio Ward (R)/ Impact Research (D)",
+        "respondents": 877,
+        "end_date": "2026-08-11",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Michigan": {
+                "D": 48,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "Hendrix College",
+        "respondents": 1217,
+        "end_date": "2026-08-12",
+        "margin_of_error": 4.7,
+        "regions": {
+            "Arkansas": {
+                "D": 47,
+                "R": 44,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "UMass Amherst/YouGov",
+        "respondents": 800,
+        "end_date": "2026-08-12",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Massachusetts": {
+                "D": 51,
+                "R": 30,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "High Point University/YouGov",
+        "respondents": 660,
+        "end_date": "2026-08-12",
+        "margin_of_error": 3.8,
+        "regions": {
+            "North Carolina": {
+                "D": 50,
+                "R": 45,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Peak Insights (R)",
+        "respondents": 500,
+        "end_date": "2026-08-13",
+        "margin_of_error": 4,
+        "regions": {
+            "Idaho": {
+                "R": 52,
+                "I": 18,
+                "Other": 12
+            }
+        }
+    },
+    {
+        "Company": "Impact Research (D)",
+        "respondents": 600,
+        "end_date": "2026-08-13",
+        "margin_of_error": 4,
+        "regions": {
+            "Nebraska": {
+                "R": 47,
+                "I": 47
+            }
+        }
+    },
+    {
+        "Company": "University of Texas/Texas Politics Project",
+        "respondents": 1200,
+        "end_date": "2026-08-13",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Texas": {
+                "D": 42,
+                "R": 39,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Data for Progress (D)",
+        "respondents": 1018,
+        "end_date": "2026-08-15",
+        "margin_of_error": 3,
+        "regions": {
+            "Mississippi": {
+                "D": 38,
+                "R": 44,
+                "I": 7
+            }
+        }
+    },
+    {
+        "Company": "Global Strategy Group (D)",
+        "respondents": 800,
+        "end_date": "2026-08-16",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Kansas": {
+                "D": 44,
+                "R": 43,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 800,
+        "end_date": "2026-08-17",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Georgia": {
+                "D": 50,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "Susquehanna Polling & Research (R)",
+        "respondents": 800,
+        "end_date": "2026-08-17",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Michigan": {
+                "D": 46,
+                "R": 39,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "KTSP/SurveyUSA",
+        "respondents": 661,
+        "end_date": "2026-08-17",
+        "margin_of_error": 4.3,
+        "regions": {
+            "Minnesota": {
+                "D": 46,
+                "R": 41,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Impact Research (D)",
+        "respondents": 500,
+        "end_date": "2026-08-17",
+        "margin_of_error": 4.4,
+        "regions": {
+            "South Dakota": {
+                "R": 44,
+                "I": 44
+            }
+        }
+    },
+    {
+        "Company": "J.L. Partners",
+        "respondents": 803,
+        "end_date": "2026-08-18",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Arkansas": {
+                "D": 35,
+                "R": 51,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Deep Root Analytics (R)",
+        "respondents": 597,
+        "end_date": "2026-08-18",
+        "margin_of_error": 4,
+        "regions": {
+            "Minnesota": {
+                "D": 50,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 1411,
+        "end_date": "2026-08-18",
+        "margin_of_error": 2.6,
+        "regions": {
+            "New Hampshire": {
+                "D": 48,
+                "R": 41
+            }
+        }
+    },
+    {
+        "Company": "Michigan State University/YouGov",
+        "respondents": 779,
+        "end_date": "2026-08-20",
+        "margin_of_error": 3.4,
+        "regions": {
+            "Michigan": {
+                "D": 50,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Impact Research (D)",
+        "respondents": 900,
+        "end_date": "2026-08-22",
+        "margin_of_error": 3.3,
+        "regions": {
+            "South Carolina": {
+                "D": 42,
+                "R": 39,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Alaska Survey Research",
+        "respondents": 1495,
+        "end_date": "2026-08-23",
+        "margin_of_error": 3,
+        "regions": {
+            "Alaska": {
+                "D": 51,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "Suffolk University",
+        "respondents": 500,
+        "end_date": "2026-08-23",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Iowa": {
+                "D": 41,
+                "R": 45,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 881,
+        "end_date": "2026-08-24",
+        "margin_of_error": 2.2,
+        "regions": {
+            "Massachusetts": {
+                "D": 49,
+                "R": 30,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 1878,
+        "end_date": "2026-08-24",
+        "margin_of_error": 2.3,
+        "regions": {
+            "New Hampshire": {
+                "D": 43,
+                "R": 45,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 750,
+        "end_date": "2026-08-24",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Rhode Island": {
+                "D": 51,
+                "R": 31,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Impact Research (D)",
+        "respondents": 700,
+        "end_date": "2026-08-24",
+        "margin_of_error": 3.7,
+        "regions": {
+            "South Carolina": {
+                "D": 41,
+                "R": 41,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Texas Public Opinion Research (D)",
+        "respondents": 1000,
+        "end_date": "2026-08-24",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Texas": {
+                "D": 48,
+                "R": 42,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Peak Insights (R)",
+        "respondents": 600,
+        "end_date": "2026-08-25",
+        "margin_of_error": 4,
+        "regions": {
+            "Montana": {
+                "D": 19,
+                "R": 44,
+                "I": 22,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Targoz Market Research",
+        "respondents": 1157,
+        "end_date": "2026-08-26",
+        "margin_of_error": 2.77,
+        "regions": {
+            "Tennessee": {
+                "D": 31,
+                "R": 51,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Overton Insights (R)",
+        "respondents": 1167,
+        "end_date": "2026-08-26",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Texas": {
+                "D": 50,
+                "R": 50
+            }
+        }
+    },
+    {
+        "Company": "Global Strategy Group (D)",
+        "respondents": 600,
+        "end_date": "2026-08-27",
+        "margin_of_error": 4,
+        "regions": {
+            "Kentucky": {
+                "D": 40,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 323,
+        "end_date": "2026-08-28",
+        "margin_of_error": 5.5,
+        "regions": {
+            "Iowa": {
+                "D": 54,
+                "R": 45,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 327,
+        "end_date": "2026-08-28",
+        "margin_of_error": 5.4,
+        "regions": {
+            "Maine": {
+                "D": 52,
+                "R": 43,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 332,
+        "end_date": "2026-08-28",
+        "margin_of_error": 5.4,
+        "regions": {
+            "Michigan": {
+                "D": 49,
+                "R": 45,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "EPIC-MRA",
+        "respondents": 600,
+        "end_date": "2026-08-28",
+        "margin_of_error": 4,
+        "regions": {
+            "Michigan": {
+                "D": 50,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Research & Polling Inc.",
+        "respondents": 516,
+        "end_date": "2026-08-28",
+        "margin_of_error": 4.3,
+        "regions": {
+            "New Mexico": {
+                "D": 53,
+                "R": 38
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 306,
+        "end_date": "2026-08-28",
+        "margin_of_error": 5.6,
+        "regions": {
+            "Ohio (special)": {
+                "D": 52,
+                "R": 46,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 306,
+        "end_date": "2026-08-28",
+        "margin_of_error": 5.6,
+        "regions": {
+            "South Carolina": {
+                "D": 42,
+                "R": 55,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Fabrizio, Lee, & Associates (R)",
+        "respondents": 600,
+        "end_date": "2026-08-30",
+        "margin_of_error": 4,
+        "regions": {
+            "New Hampshire": {
+                "D": 36,
+                "R": 37,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Lake Research Partners (D)",
+        "respondents": 500,
+        "end_date": "2026-08-30",
+        "margin_of_error": 4.4,
+        "regions": {
+            "South Dakota": {
+                "R": 44,
+                "I": 51
+            }
+        }
+    },
+    {
+        "Company": "Global Strategy Group (D)",
+        "respondents": 800,
+        "end_date": "2026-08-31",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Iowa": {
+                "D": 46,
+                "R": 42,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Elon University/YouGov",
+        "respondents": 565,
+        "end_date": "2026-08-31",
+        "margin_of_error": 5.6,
+        "regions": {
+            "North Carolina": {
+                "D": 49,
+                "R": 38,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Concord Public Opinion Partners (D)",
+        "respondents": 504,
+        "end_date": "2026-08-31",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Ohio (special)": {
+                "D": 50,
+                "R": 40,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 750,
+        "end_date": "2026-09-01",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Iowa": {
+                "D": 45,
+                "R": 50,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Fabrizio Ward (R)/ Impact Research (D)",
+        "respondents": 895,
+        "end_date": "2026-09-01",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Texas": {
+                "D": 48,
+                "R": 44
+            }
+        }
+    },
+    {
+        "Company": "TIPP Insights (R)",
+        "respondents": 1201,
+        "end_date": "2026-09-02",
+        "margin_of_error": 3,
+        "regions": {
+            "Minnesota": {
+                "D": 44,
+                "R": 42,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Glengariff Group",
+        "respondents": 600,
+        "end_date": "2026-09-03",
+        "margin_of_error": 4,
+        "regions": {
+            "Michigan": {
+                "D": 44,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "East Carolina University",
+        "respondents": 675,
+        "end_date": "2026-09-03",
+        "margin_of_error": 4.4,
+        "regions": {
+            "North Carolina": {
+                "D": 46,
+                "R": 39,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Univision/YouGov",
+        "respondents": 1000,
+        "end_date": "2026-09-04",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Texas": {
+                "D": 48,
+                "R": 43,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "SSRS",
+        "respondents": 880,
+        "end_date": "2026-09-06",
+        "margin_of_error": 3.7,
+        "regions": {
+            "Maine": {
+                "D": 48,
+                "R": 45,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "SSRS",
+        "respondents": 843,
+        "end_date": "2026-09-06",
+        "margin_of_error": 4.1,
+        "regions": {
+            "Michigan": {
+                "D": 47,
+                "R": 44,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "Rutgers-Eagleton",
+        "respondents": 845,
+        "end_date": "2026-09-07",
+        "margin_of_error": 4.2,
+        "regions": {
+            "Montana": {
+                "D": 16,
+                "R": 38,
+                "I": 30,
+                "Other": 16
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 2041,
+        "end_date": "2026-09-08",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Iowa": {
+                "D": 47,
+                "R": 43,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1335,
+        "end_date": "2026-09-08",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Maine": {
+                "D": 48,
+                "R": 44,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "GBAO (D)",
+        "respondents": 800,
+        "end_date": "2026-09-08",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Nebraska": {
+                "R": 46,
+                "I": 47
+            }
+        }
+    },
+    {
+        "Company": "Change Research (D)",
+        "respondents": 1107,
+        "end_date": "2026-09-09",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Florida (special)": {
+                "D": 47,
+                "R": 47,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1079,
+        "end_date": "2026-09-09",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Michigan": {
+                "D": 46,
+                "R": 45,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-09-09",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Ohio (special)": {
+                "D": 47,
+                "R": 42,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-09-09",
+        "margin_of_error": 2.8,
+        "regions": {
+            "South Carolina": {
+                "D": 43,
+                "R": 45,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (D)",
+        "respondents": 629,
+        "end_date": "2026-09-09",
+        "margin_of_error": 3.6,
+        "regions": {
+            "South Dakota": {
+                "R": 45,
+                "I": 42
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage",
+        "respondents": 1200,
+        "end_date": "2026-09-09",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Texas": {
+                "D": 47,
+                "R": 46,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 733,
+        "end_date": "2026-09-10",
+        "margin_of_error": 4.1,
+        "regions": {
+            "Florida (special)": {
+                "D": 43,
+                "R": 50,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 1031,
+        "end_date": "2026-09-10",
+        "margin_of_error": 3,
+        "regions": {
+            "Iowa": {
+                "D": 45,
+                "R": 40,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "co/efficient (R)",
+        "respondents": 915,
+        "end_date": "2026-09-10",
+        "margin_of_error": 3.22,
+        "regions": {
+            "Kansas": {
+                "D": 44,
+                "R": 49,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 1033,
+        "end_date": "2026-09-10",
+        "margin_of_error": 3,
+        "regions": {
+            "Maine": {
+                "D": 46,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 720,
+        "end_date": "2026-09-10",
+        "margin_of_error": 4.2,
+        "regions": {
+            "Minnesota": {
+                "D": 48,
+                "R": 44
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 1000,
+        "end_date": "2026-09-10",
+        "margin_of_error": 2,
+        "regions": {
+            "New Hampshire": {
+                "D": 45,
+                "R": 34,
+                "Other": 13
+            }
+        }
+    },
+    {
+        "Company": "The Trafalgar Group (R)",
+        "respondents": 1084,
+        "end_date": "2026-09-10",
+        "margin_of_error": 2.9,
+        "regions": {
+            "North Carolina": {
+                "D": 48,
+                "R": 42,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Bowling Green State University/YouGov",
+        "respondents": 1000,
+        "end_date": "2026-09-10",
+        "margin_of_error": 4,
+        "regions": {
+            "Ohio (special)": {
+                "D": 48,
+                "R": 45,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "Mason-Dixon",
+        "respondents": 625,
+        "end_date": "2026-09-10",
+        "margin_of_error": 4,
+        "regions": {
+            "Texas": {
+                "D": 46,
+                "R": 43,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Fabrizio Ward (R)/ Impact Research (D)",
+        "respondents": 800,
+        "end_date": "2026-09-11",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Alaska": {
+                "D": 53,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "Cygnal (R)",
+        "respondents": 500,
+        "end_date": "2026-09-11",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Iowa": {
+                "D": 43,
+                "R": 43,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "co/efficient (R)",
+        "respondents": 958,
+        "end_date": "2026-09-11",
+        "margin_of_error": 3.2,
+        "regions": {
+            "New Hampshire": {
+                "D": 46,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "ReconMR/Siena University",
+        "respondents": 614,
+        "end_date": "2026-09-11",
+        "margin_of_error": 4.3,
+        "regions": {
+            "Texas": {
+                "D": 49,
+                "R": 43,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Alaska Survey Research",
+        "respondents": 1352,
+        "end_date": "2026-09-12",
+        "margin_of_error": 3,
+        "regions": {
+            "Alaska": {
+                "D": 52,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1091,
+        "end_date": "2026-09-12",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Georgia": {
+                "D": 49,
+                "R": 43,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "SurveyUSA",
+        "respondents": 503,
+        "end_date": "2026-09-13",
+        "margin_of_error": 6.4,
+        "regions": {
+            "Nebraska": {
+                "R": 42,
+                "I": 46,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "SoCal Strategies",
+        "respondents": 649,
+        "end_date": "2026-09-13",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Texas": {
+                "D": 50,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 1188,
+        "end_date": "2026-09-14",
+        "margin_of_error": 3,
+        "regions": {
+            "Alaska": {
+                "D": 39,
+                "R": 39,
+                "Other": 13
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 1019,
+        "end_date": "2026-09-14",
+        "margin_of_error": 3,
+        "regions": {
+            "Georgia": {
+                "D": 51,
+                "R": 42
+            }
+        }
+    },
+    {
+        "Company": "University of Massachusetts/YouGov",
+        "respondents": 650,
+        "end_date": "2026-09-14",
+        "margin_of_error": 4.7,
+        "regions": {
+            "Maine": {
+                "D": 48,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1000,
+        "end_date": "2026-09-14",
+        "margin_of_error": 3,
+        "regions": {
+            "Michigan": {
+                "D": 48,
+                "R": 46,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "The Washington Post/SSPG",
+        "respondents": 803,
+        "end_date": "2026-09-14",
+        "margin_of_error": 3.9,
+        "regions": {
+            "Michigan": {
+                "D": 48,
+                "R": 45,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "KSTP/SurveyUSA",
+        "respondents": 654,
+        "end_date": "2026-09-14",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Minnesota": {
+                "D": 42,
+                "R": 42,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 1006,
+        "end_date": "2026-09-14",
+        "margin_of_error": 3,
+        "regions": {
+            "South Carolina": {
+                "D": 43,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1000,
+        "end_date": "2026-09-14",
+        "margin_of_error": 3,
+        "regions": {
+            "Texas": {
+                "D": 47,
+                "R": 46,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 621,
+        "end_date": "2026-09-15",
+        "margin_of_error": 4.3,
+        "regions": {
+            "Maine": {
+                "D": 47,
+                "R": 48,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "co/efficient (R)",
+        "respondents": 833,
+        "end_date": "2026-09-15",
+        "margin_of_error": 3.4,
+        "regions": {
+            "Minnesota": {
+                "D": 43,
+                "R": 42,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 625,
+        "end_date": "2026-09-15",
+        "margin_of_error": 4.3,
+        "regions": {
+            "Montana": {
+                "D": 23,
+                "R": 44,
+                "I": 24,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Aspect Strategic",
+        "respondents": 715,
+        "end_date": "2026-09-15",
+        "margin_of_error": 3.7,
+        "regions": {
+            "Montana": {
+                "D": 14,
+                "R": 44,
+                "I": 32,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Harper Polling (R)",
+        "respondents": 608,
+        "end_date": "2026-09-15",
+        "margin_of_error": 4,
+        "regions": {
+            "North Carolina": {
+                "D": 49,
+                "R": 34,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Catawba College/YouGov",
+        "respondents": 885,
+        "end_date": "2026-09-15",
+        "margin_of_error": 3.3,
+        "regions": {
+            "North Carolina": {
+                "D": 47,
+                "R": 35,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 645,
+        "end_date": "2026-09-16",
+        "margin_of_error": 4.3,
+        "regions": {
+            "Georgia": {
+                "D": 48,
+                "R": 44,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Advanced Targeting Research",
+        "respondents": 700,
+        "end_date": "2026-09-16",
+        "margin_of_error": 3.7,
+        "regions": {
+            "Idaho": {
+                "R": 39,
+                "I": 50
+            }
+        }
+    },
+    {
+        "Company": "co/efficient (R)",
+        "respondents": 831,
+        "end_date": "2026-09-16",
+        "margin_of_error": 3.4,
+        "regions": {
+            "Iowa": {
+                "D": 42,
+                "R": 46,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 750,
+        "end_date": "2026-09-16",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Kansas": {
+                "D": 45,
+                "R": 43,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Global Strategy Group (D)",
+        "respondents": 800,
+        "end_date": "2026-09-16",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Kansas": {
+                "D": 49,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "High Point University",
+        "respondents": 706,
+        "end_date": "2026-09-16",
+        "margin_of_error": 3.9,
+        "regions": {
+            "North Carolina": {
+                "D": 50,
+                "R": 42,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1085,
+        "end_date": "2026-09-16",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Ohio (special)": {
+                "D": 45,
+                "R": 42,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "co/efficient (R)",
+        "respondents": 799,
+        "end_date": "2026-09-17",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Alaska": {
+                "D": 46,
+                "R": 48,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "St. Pete Polls",
+        "respondents": 913,
+        "end_date": "2026-09-17",
+        "margin_of_error": 3.2,
+        "regions": {
+            "Florida (special)": {
+                "D": 45,
+                "R": 45,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-09-17",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Michigan": {
+                "D": 47,
+                "R": 45,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-09-17",
+        "margin_of_error": 2.8,
+        "regions": {
+            "New Hampshire": {
+                "D": 48,
+                "R": 40,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-09-17",
+        "margin_of_error": 4,
+        "regions": {
+            "North Carolina": {
+                "D": 48,
+                "R": 43,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1079,
+        "end_date": "2026-09-17",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Texas": {
+                "D": 46,
+                "R": 45,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 3301,
+        "end_date": "2026-09-18",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Georgia": {
+                "D": 52,
+                "R": 42,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1089,
+        "end_date": "2026-09-18",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Iowa": {
+                "D": 42,
+                "R": 44,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 3742,
+        "end_date": "2026-09-18",
+        "margin_of_error": 2.6,
+        "regions": {
+            "North Carolina": {
+                "D": 53,
+                "R": 41,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Hart Research Associates (D)",
+        "respondents": 500,
+        "end_date": "2026-09-19",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Louisiana": {
+                "D": 44,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "Torchlight Strategies (R)",
+        "respondents": 643,
+        "end_date": "2026-09-19",
+        "margin_of_error": 4.7,
+        "regions": {
+            "Michigan": {
+                "D": 43,
+                "R": 44,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Texas Southern University",
+        "respondents": 1800,
+        "end_date": "2026-09-19",
+        "margin_of_error": 2.3,
+        "regions": {
+            "Texas": {
+                "D": 47,
+                "R": 46,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Marist University",
+        "respondents": 1050,
+        "end_date": "2026-09-20",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Iowa": {
+                "D": 50,
+                "R": 42,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Suffolk University",
+        "respondents": 500,
+        "end_date": "2026-09-20",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Michigan": {
+                "D": 47,
+                "R": 40,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Fabrizio Ward (R)/ Impact Research (D)",
+        "respondents": 1806,
+        "end_date": "2026-09-20",
+        "margin_of_error": 2.9,
+        "regions": {
+            "North Carolina": {
+                "D": 53,
+                "R": 42
+            }
+        }
+    },
+    {
+        "Company": "Opinion Diagnostics",
+        "respondents": 857,
+        "end_date": "2026-09-20",
+        "margin_of_error": 3.3,
+        "regions": {
+            "North Carolina": {
+                "D": 51,
+                "R": 41,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Marist University",
+        "respondents": 1139,
+        "end_date": "2026-09-20",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Texas": {
+                "D": 50,
+                "R": 44,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Stetson University",
+        "respondents": 830,
+        "end_date": "2026-09-21",
+        "margin_of_error": 4.3,
+        "regions": {
+            "Florida (special)": {
+                "D": 40,
+                "R": 51,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 600,
+        "end_date": "2026-09-21",
+        "margin_of_error": 4,
+        "regions": {
+            "Florida (special)": {
+                "D": 42,
+                "R": 49,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 1312,
+        "end_date": "2026-09-21",
+        "margin_of_error": 2.7,
+        "regions": {
+            "Maine": {
+                "D": 51,
+                "R": 47,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 564,
+        "end_date": "2026-09-21",
+        "margin_of_error": 4.1,
+        "regions": {
+            "Massachusetts": {
+                "D": 53,
+                "R": 30,
+                "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "Cygnal (R)/Beacon Research (D)",
+        "respondents": 600,
+        "end_date": "2026-09-21",
+        "margin_of_error": 4,
+        "regions": {
+            "Michigan": {
+                "D": 45,
+                "R": 40,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 1418,
+        "end_date": "2026-09-21",
+        "margin_of_error": 2.6,
+        "regions": {
+            "New Hampshire": {
+                "D": 50,
+                "R": 42,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 595,
+        "end_date": "2026-09-21",
+        "margin_of_error": 4,
+        "regions": {
+            "Rhode Island": {
+                "D": 53,
+                "R": 33,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Fabrizio Ward (R)/ Impact Research (D)",
+        "respondents": 982,
+        "end_date": "2026-09-22",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Maine": {
+                "D": 50,
+                "R": 47,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 619,
+        "end_date": "2026-09-22",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Maine": {
+                "D": 46,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "MassINC Polling Group",
+        "respondents": 800,
+        "end_date": "2026-09-22",
+        "margin_of_error": 4,
+        "regions": {
+            "Massachusetts": {
+                "D": 54,
+                "R": 28,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "GBAO (D)",
+        "respondents": 800,
+        "end_date": "2026-09-22",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Michigan": {
+                "D": 48,
+                "R": 44
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 605,
+        "end_date": "2026-09-22",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Michigan": {
+                "D": 49,
+                "R": 44
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 613,
+        "end_date": "2026-09-22",
+        "margin_of_error": 4.9,
+        "regions": {
+            "New Hampshire": {
+                "D": 50,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 686,
+        "end_date": "2026-09-22",
+        "margin_of_error": 4.2,
+        "regions": {
+            "North Carolina": {
+                "D": 48,
+                "R": 43,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Texas Public Opinion Research (D)",
+        "respondents": 1007,
+        "end_date": "2026-09-22",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Texas": {
+                "D": 49,
+                "R": 44,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-09-23",
+        "margin_of_error": 4,
+        "regions": {
+            "Georgia": {
+                "D": 50,
+                "R": 42
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll (R)",
+        "respondents": 678,
+        "end_date": "2026-09-23",
+        "margin_of_error": 4,
+        "regions": {
+            "Georgia": {
+                "D": 52,
+                "R": 41
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-09-23",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Iowa": {
+                "D": 47,
+                "R": 46,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-09-23",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Maine": {
+                "D": 46,
+                "R": 46,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "co/efficient (R)",
+        "respondents": 843,
+        "end_date": "2026-09-23",
+        "margin_of_error": 3.4,
+        "regions": {
+            "Michigan": {
+                "D": 45,
+                "R": 45,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 1115,
+        "end_date": "2026-09-23",
+        "margin_of_error": 3,
+        "regions": {
+            "Ohio (special)": {
+                "D": 46,
+                "R": 43,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 695,
+        "end_date": "2026-09-23",
+        "margin_of_error": 4.2,
+        "regions": {
+            "Ohio (special)": {
+                "D": 47,
+                "R": 47,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1079,
+        "end_date": "2026-09-24",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Alaska": {
+                "D": 46,
+                "R": 47,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll (R)",
+        "respondents": 678,
+        "end_date": "2026-09-24",
+        "margin_of_error": 4,
+        "regions": {
+            "Michigan": {
+                "D": 47,
+                "R": 42
+            }
+        }
+    },
+    {
+        "Company": "American Pulse Research",
+        "respondents": 604,
+        "end_date": "2026-09-24",
+        "margin_of_error": 4,
+        "regions": {
+            "Montana": {
+                "D": 19,
+                "R": 45,
+                "I": 26,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Stratus Intelligence (R)",
+        "respondents": 856,
+        "end_date": "2026-09-24",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Texas": {
+                "D": 48,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "RMG Research (R)",
+        "respondents": 800,
+        "end_date": "2026-09-25",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Alabama": {
+                "D": 33,
+                "R": 54
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1087,
+        "end_date": "2026-09-25",
+        "margin_of_error": 2.9,
+        "regions": {
+            "South Carolina": {
+                "D": 42,
+                "R": 43,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 698,
+        "end_date": "2026-09-26",
+        "margin_of_error": 4,
+        "regions": {
+            "Texas": {
+                "D": 47,
+                "R": 45,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "Change Research (D)",
+        "respondents": 1063,
+        "end_date": "2026-09-27",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Florida (special)": {
+                "D": 47,
+                "R": 48,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "The Tyson Group (R)",
+        "respondents": 600,
+        "end_date": "2026-09-27",
+        "margin_of_error": 4,
+        "regions": {
+            "Michigan": {
+                "D": 44,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "Marist University",
+        "respondents": 1235,
+        "end_date": "2026-09-27",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Michigan": {
+                "D": 51,
+                "R": 44,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Guidant Polling & Strategy",
+        "respondents": 800,
+        "end_date": "2026-09-27",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Michigan": {
+                "D": 48,
+                "R": 43,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1082,
+        "end_date": "2026-09-27",
+        "margin_of_error": 2.9,
+        "regions": {
+            "New Hampshire": {
+                "D": 47,
+                "R": 41,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll (R)",
+        "respondents": 680,
+        "end_date": "2026-09-27",
+        "margin_of_error": 4,
+        "regions": {
+            "Ohio (special)": {
+                "D": 46,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "Marist University",
+        "respondents": 1298,
+        "end_date": "2026-09-27",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Ohio (special)": {
+                "D": 51,
+                "R": 43,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Suffolk University",
+        "respondents": 500,
+        "end_date": "2026-09-27",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Ohio (special)": {
+                "D": 47,
+                "R": 44,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Zenith Research",
+        "respondents": 500,
+        "end_date": "2026-09-27",
+        "margin_of_error": 4.4,
+        "regions": {
+            "South Dakota": {
+                "R": 53,
+                "I": 47
+            }
+        }
+    },
+    {
+        "Company": "Pulse Decision Science (R)",
+        "respondents": 800,
+        "end_date": "2026-09-27",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Texas": {
+                "D": 45,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "Beacon Research (D)/ Shaw & Co. Research (R)",
+        "respondents": 1008,
+        "end_date": "2026-09-28",
+        "margin_of_error": 3,
+        "regions": {
+            "Iowa": {
+                "D": 49,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "Beacon Research (D)/ Shaw & Co. Research (R)",
+        "respondents": 1028,
+        "end_date": "2026-09-28",
+        "margin_of_error": 3,
+        "regions": {
+            "Michigan": {
+                "D": 50,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "Beacon Research (D)/ Shaw & Co. Research (R)",
+        "respondents": 881,
+        "end_date": "2026-09-28",
+        "margin_of_error": 3,
+        "regions": {
+            "Texas": {
+                "D": 51,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "Guidant Polling & Strategy (R)",
+        "respondents": 800,
+        "end_date": "2026-09-28",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Texas": {
+                "D": 47,
+                "R": 44,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "UMass Lowell/YouGov",
+        "respondents": 850,
+        "end_date": "2026-09-28",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Texas": {
+                "D": 45,
+                "R": 45,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 738,
+        "end_date": "2026-09-29",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Iowa": {
+                "D": 46,
+                "R": 47,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Maine People's Resource Center",
+        "respondents": 684,
+        "end_date": "2026-09-29",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Maine": {
+                "D": 49,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-09-29",
+        "margin_of_error": 3,
+        "regions": {
+            "Minnesota": {
+                "D": 46,
+                "R": 45,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 1042,
+        "end_date": "2026-09-29",
+        "margin_of_error": 3,
+        "regions": {
+            "New Hampshire": {
+                "D": 51,
+                "R": 44,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 642,
+        "end_date": "2026-09-29",
+        "margin_of_error": 4,
+        "regions": {
+            "North Carolina": {
+                "D": 47,
+                "R": 35,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-09-29",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Ohio (special)": {
+                "D": 44,
+                "R": 43,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-09-29",
+        "margin_of_error": 2.8,
+        "regions": {
+            "South Carolina": {
+                "D": 45,
+                "R": 46,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports",
+        "respondents": 1128,
+        "end_date": "2026-09-29",
+        "margin_of_error": 3,
+        "regions": {
+            "Texas": {
+                "D": 46,
+                "R": 45,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 758,
+        "end_date": "2026-09-30",
+        "margin_of_error": 4,
+        "regions": {
+            "Alaska": {
+                "D": 46,
+                "R": 46,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Lake Research Partners (D)",
+        "respondents": 600,
+        "end_date": "2026-09-30",
+        "margin_of_error": 4,
+        "regions": {
+            "Colorado": {
+                "D": 52,
+                "R": 38,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Peak Insights (R)",
+        "respondents": 500,
+        "end_date": "2026-09-30",
+        "margin_of_error": 4,
+        "regions": {
+            "Idaho": {
+                "R": 49,
+                "I": 24,
+                "Other": 11
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 1048,
+        "end_date": "2026-09-30",
+        "margin_of_error": 3,
+        "regions": {
+            "Iowa": {
+                "D": 47,
+                "R": 43,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 605,
+        "end_date": "2026-09-30",
+        "margin_of_error": 4.6,
+        "regions": {
+            "Kansas": {
+                "D": 45,
+                "R": 45,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "co/efficient (R)",
+        "respondents": 1240,
+        "end_date": "2026-09-30",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Maine": {
+                "D": 46,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1085,
+        "end_date": "2026-09-30",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Michigan": {
+                "D": 47,
+                "R": 45,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll (R)",
+        "respondents": 622,
+        "end_date": "2026-09-30",
+        "margin_of_error": 4,
+        "regions": {
+            "Minnesota": {
+                "D": 46,
+                "R": 44,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "co/efficient (R)",
+        "respondents": 1113,
+        "end_date": "2026-09-30",
+        "margin_of_error": 2.92,
+        "regions": {
+            "Nebraska": {
+                "R": 45,
+                "I": 40,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "SurveyUSA",
+        "respondents": 567,
+        "end_date": "2026-09-30",
+        "margin_of_error": 5.1,
+        "regions": {
+            "New Mexico": {
+                "D": 54,
+                "R": 36
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 3780,
+        "end_date": "2026-09-30",
+        "margin_of_error": 2.5,
+        "regions": {
+            "Ohio (special)": {
+                "D": 49,
+                "R": 45,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 615,
+        "end_date": "2026-09-30",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Texas": {
+                "D": 51,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 504,
+        "end_date": "2026-10-01",
+        "margin_of_error": 5.1,
+        "regions": {
+            "Alaska": {
+                "D": 50,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "Mason-Dixon",
+        "respondents": 625,
+        "end_date": "2026-10-01",
+        "margin_of_error": 4,
+        "regions": {
+            "Florida (special)": {
+                "D": 40,
+                "R": 50,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (D)",
+        "respondents": 569,
+        "end_date": "2026-10-01",
+        "margin_of_error": 4.1,
+        "regions": {
+            "Illinois": {
+                "D": 49,
+                "R": 36
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 606,
+        "end_date": "2026-10-01",
+        "margin_of_error": 4.6,
+        "regions": {
+            "Iowa": {
+                "D": 47,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1095,
+        "end_date": "2026-10-01",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Kansas": {
+                "D": 44,
+                "R": 44,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1091,
+        "end_date": "2026-10-01",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Maine": {
+                "D": 46,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "CBS News/YouGov",
+        "respondents": 1136,
+        "end_date": "2026-10-01",
+        "margin_of_error": 4.7,
+        "regions": {
+            "Maine": {
+                "D": 50,
+                "R": 50
+            }
+        }
+    },
+    {
+        "Company": "Mitchell Research & Communications",
+        "respondents": 682,
+        "end_date": "2026-10-01",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Michigan": {
+                "D": 46,
+                "R": 41,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "Z to A Research (D)",
+        "respondents": 483,
+        "end_date": "2026-10-01",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Michigan": {
+                "D": 49,
+                "R": 42,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 616,
+        "end_date": "2026-10-01",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Ohio (special)": {
+                "D": 49,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "Alaska Survey Research",
+        "respondents": 1512,
+        "end_date": "2026-10-03",
+        "margin_of_error": 3,
+        "regions": {
+            "Alaska": {
+                "D": 51,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1809,
+        "end_date": "2026-10-03",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Nebraska": {
+                "R": 47,
+                "I": 48
+            }
+        }
+    },
+    {
+        "Company": "East Carolina University",
+        "respondents": 810,
+        "end_date": "2026-10-03",
+        "margin_of_error": 4,
+        "regions": {
+            "North Carolina": {
+                "D": 50,
+                "R": 43,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "GrayHouse (R)",
+        "respondents": 550,
+        "end_date": "2026-10-04",
+        "margin_of_error": 4.2,
+        "regions": {
+            "Arkansas": {
+                "D": 40,
+                "R": 51,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Targoz Market Research",
+        "respondents": 847,
+        "end_date": "2026-10-04",
+        "margin_of_error": 3.4,
+        "regions": {
+            "Florida (special)": {
+                "D": 42,
+                "R": 52,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Suffolk University",
+        "respondents": 500,
+        "end_date": "2026-10-04",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Iowa": {
+                "D": 48,
+                "R": 44,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "GBAO (D)",
+        "respondents": 600,
+        "end_date": "2026-10-04",
+        "margin_of_error": 4,
+        "regions": {
+            "Kansas": {
+                "D": 46,
+                "R": 41,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 2255,
+        "end_date": "2026-10-04",
+        "margin_of_error": 3.2,
+        "regions": {
+            "Kansas": {
+                "D": 48,
+                "R": 45,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Marist University",
+        "respondents": 1505,
+        "end_date": "2026-10-04",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Maine": {
+                "D": 51,
+                "R": 47,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 3949,
+        "end_date": "2026-10-04",
+        "margin_of_error": 2.5,
+        "regions": {
+            "Michigan": {
+                "D": 49,
+                "R": 48,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "GQR (D)",
+        "respondents": 800,
+        "end_date": "2026-10-04",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Minnesota": {
+                "D": 53,
+                "R": 44
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 979,
+        "end_date": "2026-10-04",
+        "margin_of_error": 3,
+        "regions": {
+            "New Hampshire": {
+                "D": 49,
+                "R": 44,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 3813,
+        "end_date": "2026-10-05",
+        "margin_of_error": 2.7,
+        "regions": {
+            "Florida (special)": {
+                "D": 44,
+                "R": 49,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "SSRS",
+        "respondents": 801,
+        "end_date": "2026-10-05",
+        "margin_of_error": 4.2,
+        "regions": {
+            "Iowa": {
+                "D": 43,
+                "R": 45,
+                "Other": 11
+            }
+        }
+    },
+    {
+        "Company": "The Washington Post/SSPG",
+        "respondents": 800,
+        "end_date": "2026-10-05",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Maine": {
+                "D": 50,
+                "R": 46,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "National Public Affairs (R)",
+        "respondents": 800,
+        "end_date": "2026-10-05",
+        "margin_of_error": 4,
+        "regions": {
+            "Nebraska": {
+                "R": 46,
+                "I": 43,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1520,
+        "end_date": "2026-10-05",
+        "margin_of_error": 3.9,
+        "regions": {
+            "New Hampshire": {
+                "D": 51,
+                "R": 43,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "SSRS",
+        "respondents": 760,
+        "end_date": "2026-10-05",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Ohio (special)": {
+                "D": 49,
+                "R": 43,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 3625,
+        "end_date": "2026-10-05",
+        "margin_of_error": 3,
+        "regions": {
+            "Texas": {
+                "D": 50,
+                "R": 44,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "University of Texas/Texas Politics Project",
+        "respondents": 861,
+        "end_date": "2026-10-05",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Texas": {
+                "D": 50,
+                "R": 47,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 650,
+        "end_date": "2026-10-06",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Iowa": {
+                "D": 45,
+                "R": 47,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 762,
+        "end_date": "2026-10-06",
+        "margin_of_error": 3.9,
+        "regions": {
+            "Michigan": {
+                "D": 48,
+                "R": 47,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "co/efficient (R)",
+        "respondents": 925,
+        "end_date": "2026-10-06",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Ohio (special)": {
+                "D": 45,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "St. Pete Polls",
+        "respondents": 836,
+        "end_date": "2026-10-07",
+        "margin_of_error": 3.4,
+        "regions": {
+            "Florida (special)": {
+                "D": 45,
+                "R": 47,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Mason-Dixon Polling & Strategy",
+        "respondents": 800,
+        "end_date": "2026-10-07",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Minnesota": {
+                "D": 47,
+                "R": 43,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 856,
+        "end_date": "2026-10-07",
+        "margin_of_error": 3,
+        "regions": {
+            "Minnesota": {
+                "D": 48,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Morning Consult",
+        "respondents": 1000,
+        "end_date": "2026-10-07",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Minnesota": {
+                "D": 45,
+                "R": 41,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Change Research (D)",
+        "respondents": 829,
+        "end_date": "2026-10-07",
+        "margin_of_error": 3.7,
+        "regions": {
+            "North Carolina": {
+                "D": 50,
+                "R": 40
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 804,
+        "end_date": "2026-10-08",
+        "margin_of_error": 3,
+        "regions": {
+            "Maine": {
+                "D": 49,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "The Tyson Group (R)",
+        "respondents": 600,
+        "end_date": "2026-10-08",
+        "margin_of_error": 4,
+        "regions": {
+            "Michigan": {
+                "D": 44,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "Concord Public Opinion Partners (D)",
+        "respondents": 405,
+        "end_date": "2026-10-08",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Montana": {
+                "D": 13,
+                "R": 35,
+                "I": 37,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Elon University/YouGov",
+        "respondents": 561,
+        "end_date": "2026-10-08",
+        "margin_of_error": 4.9,
+        "regions": {
+            "North Carolina": {
+                "D": 52,
+                "R": 39,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Embold Research",
+        "respondents": 815,
+        "end_date": "2026-10-08",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Rhode Island": {
+                "D": 55,
+                "R": 32,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 837,
+        "end_date": "2026-10-08",
+        "margin_of_error": 3,
+        "regions": {
+            "South Carolina": {
+                "D": 45,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "Concord Public Opinion Partners (D)",
+        "respondents": 400,
+        "end_date": "2026-10-08",
+        "margin_of_error": 4.9,
+        "regions": {
+            "South Dakota": {
+                "R": 42,
+                "I": 43,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1086,
+        "end_date": "2026-10-08",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Texas": {
+                "D": 47,
+                "R": 44,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "ReconMR/Siena University",
+        "respondents": 617,
+        "end_date": "2026-10-08",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Texas": {
+                "D": 48,
+                "R": 44,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Stetson University",
+        "respondents": 716,
+        "end_date": "2026-10-09",
+        "margin_of_error": 4.2,
+        "regions": {
+            "Florida (special)": {
+                "D": 41,
+                "R": 52,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1101,
+        "end_date": "2026-10-09",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Georgia": {
+                "D": 51,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "Research & Polling Inc.",
+        "respondents": 1125,
+        "end_date": "2026-10-09",
+        "margin_of_error": 2.9,
+        "regions": {
+            "New Mexico": {
+                "D": 53,
+                "R": 37
+            }
+        }
+    },
+    {
+        "Company": "Bowling Green State University/YouGov",
+        "respondents": 1000,
+        "end_date": "2026-10-09",
+        "margin_of_error": 4,
+        "regions": {
+            "Ohio (special)": {
+                "D": 48,
+                "R": 42,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-10-10",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Alaska": {
+                "D": 50,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "MDW Communications",
+        "respondents": 2351,
+        "end_date": "2026-10-10",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Florida (special)": {
+                "D": 42,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-10-10",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Kansas": {
+                "D": 48,
+                "R": 47,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-10-10",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Michigan": {
+                "D": 48,
+                "R": 46,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1091,
+        "end_date": "2026-10-10",
+        "margin_of_error": 2.9,
+        "regions": {
+            "North Carolina": {
+                "D": 49,
+                "R": 41,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Marist University",
+        "respondents": 600,
+        "end_date": "2026-10-11",
+        "margin_of_error": 6.6,
+        "regions": {
+            "Iowa": {
+                "D": 48,
+                "R": 45,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Suffolk University",
+        "respondents": 500,
+        "end_date": "2026-10-11",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Maine": {
+                "D": 49,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "SurveyUSA",
+        "respondents": 643,
+        "end_date": "2026-10-11",
+        "margin_of_error": 5,
+        "regions": {
+            "North Carolina": {
+                "D": 54,
+                "R": 40,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Emerson College/WPRI-TV",
+        "respondents": 800,
+        "end_date": "2026-10-11",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Rhode Island": {
+                "D": 59,
+                "R": 25,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights",
+        "respondents": 854,
+        "end_date": "2026-10-11",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Texas": {
+                "D": 47,
+                "R": 47,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Marist University",
+        "respondents": 600,
+        "end_date": "2026-10-11",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Texas": {
+                "D": 47,
+                "R": 45,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "NPA Polling",
+        "respondents": 678,
+        "end_date": "2026-10-12",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Iowa": {
+                "D": 44,
+                "R": 47,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 2245,
+        "end_date": "2026-10-12",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Iowa": {
+                "D": 47,
+                "R": 46,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "UMass Amherst/YouGov",
+        "respondents": 800,
+        "end_date": "2026-10-12",
+        "margin_of_error": 4.2,
+        "regions": {
+            "Massachusetts": {
+                "D": 56,
+                "R": 29,
+                "Other": 11
+            }
+        }
+    },
+    {
+        "Company": "KSTP/SurveyUSA",
+        "respondents": 718,
+        "end_date": "2026-10-12",
+        "margin_of_error": 4.2,
+        "regions": {
+            "Minnesota": {
+                "D": 45,
+                "R": 42,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Peak Insights (R)",
+        "respondents": 500,
+        "end_date": "2026-10-12",
+        "margin_of_error": 4,
+        "regions": {
+            "Montana": {
+                "D": 12,
+                "R": 44,
+                "I": 29,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "National Public Affairs (R)",
+        "respondents": 600,
+        "end_date": "2026-10-12",
+        "margin_of_error": 4,
+        "regions": {
+            "New Hampshire": {
+                "D": 50,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Hendrix College",
+        "respondents": 709,
+        "end_date": "2026-10-13",
+        "margin_of_error": 5,
+        "regions": {
+            "Arkansas": {
+                "D": 41,
+                "R": 50,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "GS Strategy Group (R)/ New River Strategies (D)",
+        "respondents": 602,
+        "end_date": "2026-10-13",
+        "margin_of_error": 4,
+        "regions": {
+            "Iowa": {
+                "D": 46,
+                "R": 44,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "GS Strategy Group (R)/ New River Strategies (D)",
+        "respondents": 959,
+        "end_date": "2026-10-13",
+        "margin_of_error": 3.2,
+        "regions": {
+            "Ohio (special)": {
+                "D": 49,
+                "R": 43,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "GS Strategy Group (R)/ New River Strategies (D)",
+        "respondents": 934,
+        "end_date": "2026-10-13",
+        "margin_of_error": 3.2,
+        "regions": {
+            "Texas": {
+                "D": 49,
+                "R": 44,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-10-14",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Kansas": {
+                "D": 47,
+                "R": 48,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-10-14",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Maine": {
+                "D": 49,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 798,
+        "end_date": "2026-10-14",
+        "margin_of_error": 3,
+        "regions": {
+            "Michigan": {
+                "D": 46,
+                "R": 44,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 901,
+        "end_date": "2026-10-14",
+        "margin_of_error": 3,
+        "regions": {
+            "Ohio (special)": {
+                "D": 47,
+                "R": 49,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Mason-Dixon Polling & Strategy",
+        "respondents": 500,
+        "end_date": "2026-10-14",
+        "margin_of_error": 4.5,
+        "regions": {
+            "South Dakota": {
+                "R": 56,
+                "I": 37
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage",
+        "respondents": 1200,
+        "end_date": "2026-10-14",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Texas": {
+                "D": 48,
+                "R": 49,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "University of Houston",
+        "respondents": 2000,
+        "end_date": "2026-10-14",
+        "margin_of_error": 2.2,
+        "regions": {
+            "Texas": {
+                "D": 48,
+                "R": 46,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "ActiVote",
+        "respondents": 400,
+        "end_date": "2026-10-14",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Texas": {
+                "D": 52,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "Public Policy Polling (D)",
+        "respondents": 578,
+        "end_date": "2026-10-15",
+        "margin_of_error": 4.1,
+        "regions": {
+            "Alaska": {
+                "D": 48,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 775,
+        "end_date": "2026-10-15",
+        "margin_of_error": 3,
+        "regions": {
+            "Alaska": {
+                "D": 44,
+                "R": 42,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "Univision/YouGov",
+        "respondents": 825,
+        "end_date": "2026-10-15",
+        "margin_of_error": 4,
+        "regions": {
+            "Florida (special)": {
+                "D": 42,
+                "R": 51
+            }
+        }
+    },
+    {
+        "Company": "ActiVote",
+        "respondents": 400,
+        "end_date": "2026-10-15",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Florida (special)": {
+                "D": 47,
+                "R": 53
+            }
+        }
+    },
+    {
+        "Company": "University of Georgia",
+        "respondents": 1000,
+        "end_date": "2026-10-15",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Georgia": {
+                "D": 48,
+                "R": 40
+            }
+        }
+    },
+    {
+        "Company": "Peak Insights (R)",
+        "respondents": 500,
+        "end_date": "2026-10-15",
+        "margin_of_error": 4,
+        "regions": {
+            "Idaho": {
+                "R": 54,
+                "I": 27,
+                "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1094,
+        "end_date": "2026-10-15",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Iowa": {
+                "D": 44,
+                "R": 46,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1079,
+        "end_date": "2026-10-15",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Minnesota": {
+                "D": 48,
+                "R": 45,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Cor Strategies (R)",
+        "respondents": 1409,
+        "end_date": "2026-10-15",
+        "margin_of_error": 2.6,
+        "regions": {
+            "Texas": {
+                "D": 44,
+                "R": 40
+            }
+        }
+    },
+    {
+        "Company": "The Alabama Poll",
+        "respondents": 600,
+        "end_date": "2026-10-16",
+        "margin_of_error": 4,
+        "regions": {
+            "Alabama": {
+                "D": 35,
+                "R": 56
+            }
+        }
+    },
+    {
+        "Company": "Data for Progress (D)",
+        "respondents": 660,
+        "end_date": "2026-10-16",
+        "margin_of_error": 4,
+        "regions": {
+            "Alaska": {
+                "D": 50,
+                "R": 50
+            }
+        }
+    },
+    {
+        "Company": "Public Opinon Strategies (R)",
+        "respondents": 500,
+        "end_date": "2026-10-16",
+        "margin_of_error": 4.4,
+        "regions": {
+            "South Dakota": {
+                "R": 54,
+                "I": 37,
+                "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "CBS News/YouGov",
+        "respondents": 1492,
+        "end_date": "2026-10-16",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Texas": {
+                "D": 51,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "Cygnal (R)",
+        "respondents": 500,
+        "end_date": "2026-10-17",
+        "margin_of_error": 4.38,
+        "regions": {
+            "Alabama": {
+                "D": 35,
+                "R": 50
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 755,
+        "end_date": "2026-10-17",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Georgia": {
+                "D": 52,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Suffolk University",
+        "respondents": 500,
+        "end_date": "2026-10-18",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Massachusetts": {
+                "D": 60,
+                "R": 32,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "UMass Lowell",
+        "respondents": 850,
+        "end_date": "2026-10-18",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Massachusetts": {
+                "D": 55,
+                "R": 26,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Marist University",
+        "respondents": 600,
+        "end_date": "2026-10-18",
+        "margin_of_error": 4.3,
+        "regions": {
+            "Michigan": {
+                "D": 50,
+                "R": 48,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 667,
+        "end_date": "2026-10-18",
+        "margin_of_error": 4,
+        "regions": {
+            "Montana": {
+                "D": 21,
+                "R": 46,
+                "I": 29,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Concord Public Opinion Partners (D)",
+        "respondents": 500,
+        "end_date": "2026-10-18",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Nebraska": {
+                "R": 41,
+                "I": 48,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "National Public Affairs (R)",
+        "respondents": 598,
+        "end_date": "2026-10-18",
+        "margin_of_error": 4,
+        "regions": {
+            "Nebraska": {
+                "R": 46,
+                "I": 43,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Marist University",
+        "respondents": 600,
+        "end_date": "2026-10-18",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Ohio (special)": {
+                "D": 48,
+                "R": 44,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "ActiVote",
+        "respondents": 400,
+        "end_date": "2026-10-18",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Ohio (special)": {
+                "D": 50,
+                "R": 50
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1095,
+        "end_date": "2026-10-18",
+        "margin_of_error": 2.9,
+        "regions": {
+            "South Carolina": {
+                "D": 46,
+                "R": 49,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Texas Public Opinion Research (D)",
+        "respondents": 969,
+        "end_date": "2026-10-18",
+        "margin_of_error": 3.9,
+        "regions": {
+            "Texas": {
+                "D": 51,
+                "R": 47,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Pollfinity Research",
+        "respondents": 278,
+        "end_date": "2026-10-18",
+        "margin_of_error": 6.5,
+        "regions": {
+            "Texas": {
+                "D": 48,
+                "R": 43,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "University of North Florida",
+        "respondents": 1471,
+        "end_date": "2026-10-19",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Florida (special)": {
+                "D": 45,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "co/efficient (R)",
+        "respondents": 863,
+        "end_date": "2026-10-19",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Iowa": {
+                "D": 45,
+                "R": 48,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Michigan State University/YouGov",
+        "respondents": 836,
+        "end_date": "2026-10-19",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Michigan": {
+                "D": 48,
+                "R": 46,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "UMass Lowell/YouGov",
+        "respondents": 600,
+        "end_date": "2026-10-19",
+        "margin_of_error": 5,
+        "regions": {
+            "New Hampshire": {
+                "D": 48,
+                "R": 41,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Beacon Research (D)/ Shaw & Co. Research (R)",
+        "respondents": 1592,
+        "end_date": "2026-10-19",
+        "margin_of_error": 2,
+        "regions": {
+            "Ohio (special)": {
+                "D": 52,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 633,
+        "end_date": "2026-10-19",
+        "margin_of_error": 4.1,
+        "regions": {
+            "South Dakota": {
+                "R": 59,
+                "I": 37,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1000,
+        "end_date": "2026-10-19",
+        "margin_of_error": 3,
+        "regions": {
+            "Texas": {
+                "D": 49,
+                "R": 48,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Beacon Research (D)/ Shaw & Co. Research (R)",
+        "respondents": 1398,
+        "end_date": "2026-10-19",
+        "margin_of_error": 2.5,
+        "regions": {
+            "Texas": {
+                "D": 49,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "CU Boulder/YouGov",
+        "respondents": 710,
+        "end_date": "2026-10-20",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Colorado": {
+                "D": 57,
+                "R": 39,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "co/efficient (R)",
+        "respondents": 1014,
+        "end_date": "2026-10-20",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Florida (special)": {
+                "D": 40,
+                "R": 48,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "ActiVote",
+        "respondents": 400,
+        "end_date": "2026-10-20",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Georgia": {
+                "D": 54,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "ActiVote",
+        "respondents": 400,
+        "end_date": "2026-10-20",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Illinois": {
+                "D": 59,
+                "R": 42
+            }
+        }
+    },
+    {
+        "Company": "Beacon Research (D)/ Shaw & Co. Research (R)",
+        "respondents": 1514,
+        "end_date": "2026-10-20",
+        "margin_of_error": 2.5,
+        "regions": {
+            "Maine": {
+                "D": 49,
+                "R": 49,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Impact Research (D)",
+        "respondents": 600,
+        "end_date": "2026-10-20",
+        "margin_of_error": 4,
+        "regions": {
+            "Nebraska": {
+                "R": 49,
+                "I": 47,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 1672,
+        "end_date": "2026-10-20",
+        "margin_of_error": 2.4,
+        "regions": {
+            "New Hampshire": {
+                "D": 50,
+                "R": 43,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Harper Polling (R)",
+        "respondents": 600,
+        "end_date": "2026-10-20",
+        "margin_of_error": 4,
+        "regions": {
+            "North Carolina": {
+                "D": 49,
+                "R": 39,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "ActiVote",
+        "respondents": 400,
+        "end_date": "2026-10-20",
+        "margin_of_error": 4.9,
+        "regions": {
+            "North Carolina": {
+                "D": 57,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "High Point University/YouGov",
+        "respondents": 620,
+        "end_date": "2026-10-20",
+        "margin_of_error": 4.7,
+        "regions": {
+            "North Carolina": {
+                "D": 54,
+                "R": 40,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Verasight/VoteHub",
+        "respondents": 531,
+        "end_date": "2026-10-20",
+        "margin_of_error": 4.2,
+        "regions": {
+            "Ohio (special)": {
+                "D": 48,
+                "R": 44,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 803,
+        "end_date": "2026-10-20",
+        "margin_of_error": 3.5,
+        "regions": {
+            "South Dakota": {
+                "R": 50,
+                "I": 42
+            }
+        }
+    },
+    {
+        "Company": "Verasight/VoteHub",
+        "respondents": 509,
+        "end_date": "2026-10-20",
+        "margin_of_error": 4.3,
+        "regions": {
+            "Texas": {
+                "D": 48,
+                "R": 45,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 1182,
+        "end_date": "2026-10-21",
+        "margin_of_error": 3,
+        "regions": {
+            "Minnesota": {
+                "D": 48,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Montana State University Billings",
+        "respondents": 720,
+        "end_date": "2026-10-21",
+        "margin_of_error": 3.7,
+        "regions": {
+            "Montana": {
+                "D": 21,
+                "R": 30,
+                "I": 26,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Impact Research (D)",
+        "respondents": 800,
+        "end_date": "2026-10-21",
+        "margin_of_error": 3.5,
+        "regions": {
+            "South Carolina": {
+                "D": 45,
+                "R": 44,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports",
+        "respondents": 965,
+        "end_date": "2026-10-21",
+        "margin_of_error": 3,
+        "regions": {
+            "Texas": {
+                "D": 45,
+                "R": 45,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "ActiVote",
+        "respondents": 400,
+        "end_date": "2026-10-21",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Texas": {
+                "D": 51,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "Univision/YouGov",
+        "respondents": 1000,
+        "end_date": "2026-10-21",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Texas": {
+                "D": 50,
+                "R": 45,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Workbench Strategy (D)",
+        "respondents": 800,
+        "end_date": "2026-10-22",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Florida (special)": {
+                "D": 47,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "VoteNexus Research",
+        "respondents": 700,
+        "end_date": "2026-10-22",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Idaho": {
+                "R": 49,
+                "I": 43
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-10-22",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Iowa": {
+                "D": 45,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-10-22",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Michigan": {
+                "D": 47,
+                "R": 46,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Glengariff Group",
+        "respondents": 600,
+        "end_date": "2026-10-22",
+        "margin_of_error": 4,
+        "regions": {
+            "Michigan": {
+                "D": 51,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Victory Insights (R)",
+        "respondents": 1194,
+        "end_date": "2026-10-22",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Minnesota": {
+                "D": 48,
+                "R": 44,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Change Research (D)",
+        "respondents": 842,
+        "end_date": "2026-10-22",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Mississippi": {
+                "D": 40,
+                "R": 43,
+                "I": 6
+            }
+        }
+    },
+    {
+        "Company": "GBAO (D)",
+        "respondents": 800,
+        "end_date": "2026-10-22",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Nebraska": {
+                "R": 45,
+                "I": 46
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-10-22",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Ohio (special)": {
+                "D": 47,
+                "R": 44,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "RedBox Research (D)",
+        "respondents": 4832,
+        "end_date": "2026-10-23",
+        "margin_of_error": 2.5,
+        "regions": {
+            "Florida (special)": {
+                "D": 43,
+                "R": 50,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights (R)",
+        "respondents": 515,
+        "end_date": "2026-10-23",
+        "margin_of_error": 5,
+        "regions": {
+            "Florida (special)": {
+                "D": 43,
+                "R": 51,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights (R)",
+        "respondents": 508,
+        "end_date": "2026-10-23",
+        "margin_of_error": 5.2,
+        "regions": {
+            "Georgia": {
+                "D": 55,
+                "R": 40,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights (R)",
+        "respondents": 403,
+        "end_date": "2026-10-23",
+        "margin_of_error": 6.5,
+        "regions": {
+            "Iowa": {
+                "D": 45,
+                "R": 43,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "RedBox Research (D)",
+        "respondents": 1301,
+        "end_date": "2026-10-23",
+        "margin_of_error": 3.2,
+        "regions": {
+            "Kansas": {
+                "D": 45,
+                "R": 46,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1077,
+        "end_date": "2026-10-23",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Maine": {
+                "D": 47,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights (R)",
+        "respondents": 413,
+        "end_date": "2026-10-23",
+        "margin_of_error": 6.3,
+        "regions": {
+            "Maine": {
+                "D": 51,
+                "R": 44,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "RedBox Research (D)",
+        "respondents": 2696,
+        "end_date": "2026-10-23",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Michigan": {
+                "D": 49,
+                "R": 44,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Michigan State University/Verasight",
+        "respondents": 1383,
+        "end_date": "2026-10-23",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Michigan": {
+                "D": 51,
+                "R": 43,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "Concord Public Opinion Partners (D)",
+        "respondents": 410,
+        "end_date": "2026-10-23",
+        "margin_of_error": 4.8,
+        "regions": {
+            "Montana": {
+                "D": 10,
+                "R": 38,
+                "I": 39,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights (R)",
+        "respondents": 407,
+        "end_date": "2026-10-23",
+        "margin_of_error": 6.3,
+        "regions": {
+            "Nebraska": {
+                "R": 47,
+                "I": 46,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 970,
+        "end_date": "2026-10-23",
+        "margin_of_error": 3,
+        "regions": {
+            "New Hampshire": {
+                "D": 50,
+                "R": 44,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "RedBox Research (D)",
+        "respondents": 3292,
+        "end_date": "2026-10-23",
+        "margin_of_error": 3.7,
+        "regions": {
+            "North Carolina": {
+                "D": 50,
+                "R": 43,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "RedBox Research (D)",
+        "respondents": 2998,
+        "end_date": "2026-10-23",
+        "margin_of_error": 4.6,
+        "regions": {
+            "Ohio (special)": {
+                "D": 47,
+                "R": 44,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights (R)",
+        "respondents": 508,
+        "end_date": "2026-10-23",
+        "margin_of_error": 5.2,
+        "regions": {
+            "Ohio (special)": {
+                "D": 47,
+                "R": 47,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Blueprint Polling (D)",
+        "respondents": 695,
+        "end_date": "2026-10-24",
+        "margin_of_error": 3.7,
+        "regions": {
+            "Alabama": {
+                "D": 40,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "Concord Public Opinion Partners (D)",
+        "respondents": 496,
+        "end_date": "2026-10-24",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Ohio (special)": {
+                "D": 46,
+                "R": 42,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "East Carolina University",
+        "respondents": 955,
+        "end_date": "2026-10-24",
+        "margin_of_error": 3.7,
+        "regions": {
+            "South Carolina": {
+                "D": 47,
+                "R": 51,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 813,
+        "end_date": "2026-10-25",
+        "margin_of_error": 3.9,
+        "regions": {
+            "Florida (special)": {
+                "D": 44,
+                "R": 50
+            }
+        }
+    },
+    {
+        "Company": "Marist University",
+        "respondents": 600,
+        "end_date": "2026-10-25",
+        "margin_of_error": 6.6,
+        "regions": {
+            "Maine": {
+                "D": 49,
+                "R": 47,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Data for Progress (D)",
+        "respondents": 622,
+        "end_date": "2026-10-25",
+        "margin_of_error": 4,
+        "regions": {
+            "Michigan": {
+                "D": 50,
+                "R": 46,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights (R)",
+        "respondents": 722,
+        "end_date": "2026-10-25",
+        "margin_of_error": 4,
+        "regions": {
+            "North Carolina": {
+                "D": 51,
+                "R": 43,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Targoz Media Research",
+        "respondents": 895,
+        "end_date": "2026-10-25",
+        "margin_of_error": 2.8,
+        "regions": {
+            "South Carolina": {
+                "D": 46,
+                "R": 47,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "The Citadel",
+        "respondents": 890,
+        "end_date": "2026-10-25",
+        "margin_of_error": 3.4,
+        "regions": {
+            "South Carolina": {
+                "D": 39,
+                "R": 43,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Texas Southern University",
+        "respondents": 2000,
+        "end_date": "2026-10-25",
+        "margin_of_error": 2.2,
+        "regions": {
+            "Texas": {
+                "D": 49,
+                "R": 47,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "The Washington Post/SSPG",
+        "respondents": 801,
+        "end_date": "2026-10-26",
+        "margin_of_error": 3.9,
+        "regions": {
+            "Kansas": {
+                "D": 52,
+                "R": 43,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "SSRS",
+        "respondents": 838,
+        "end_date": "2026-10-26",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Kansas": {
+                "D": 49,
+                "R": 45,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "SSRS",
+        "respondents": 783,
+        "end_date": "2026-10-26",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Maine": {
+                "D": 49,
+                "R": 45,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 752,
+        "end_date": "2026-10-26",
+        "margin_of_error": 4.1,
+        "regions": {
+            "Minnesota": {
+                "D": 54,
+                "R": 40
+            }
+        }
+    },
+    {
+        "Company": "Suffolk University",
+        "respondents": 500,
+        "end_date": "2026-10-26",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Ohio (special)": {
+                "D": 47,
+                "R": 44,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 707,
+        "end_date": "2026-10-26",
+        "margin_of_error": 4.3,
+        "regions": {
+            "South Carolina": {
+                "D": 48,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "Concord Public Opinion Partners (D)",
+        "respondents": 448,
+        "end_date": "2026-10-26",
+        "margin_of_error": 3.5,
+        "regions": {
+            "South Dakota": {
+                "R": 41,
+                "I": 43,
+                "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "Data for Progress (D)",
+        "respondents": 712,
+        "end_date": "2026-10-26",
+        "margin_of_error": 4,
+        "regions": {
+            "Texas": {
+                "D": 49,
+                "R": 45,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "YouGov Blue (D)",
+        "respondents": 1000,
+        "end_date": "2026-10-26",
+        "margin_of_error": 4.6,
+        "regions": {
+            "Texas": {
+                "D": 51,
+                "R": 43,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "St. Pete Polls",
+        "respondents": 916,
+        "end_date": "2026-10-27",
+        "margin_of_error": 3.2,
+        "regions": {
+            "Florida (special)": {
+                "D": 45,
+                "R": 49,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "ActiVote",
+        "respondents": 400,
+        "end_date": "2026-10-27",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Florida (special)": {
+                "D": 47,
+                "R": 53
+            }
+        }
+    },
+    {
+        "Company": "Data for Progress (D)",
+        "respondents": 652,
+        "end_date": "2026-10-27",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Maine": {
+                "D": 50,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Mitchell Research & Communications",
+        "respondents": 636,
+        "end_date": "2026-10-27",
+        "margin_of_error": 3.9,
+        "regions": {
+            "Michigan": {
+                "D": 51,
+                "R": 44,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "SSRS",
+        "respondents": 768,
+        "end_date": "2026-10-27",
+        "margin_of_error": 4.7,
+        "regions": {
+            "Michigan": {
+                "D": 49,
+                "R": 42,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "A2 Insights",
+        "respondents": 631,
+        "end_date": "2026-10-27",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Texas": {
+                "D": 50,
+                "R": 47,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "SSRS",
+        "respondents": 923,
+        "end_date": "2026-10-27",
+        "margin_of_error": 4.2,
+        "regions": {
+            "Texas": {
+                "D": 49,
+                "R": 43,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "GrayHouse (R)",
+        "respondents": 509,
+        "end_date": "2026-10-28",
+        "margin_of_error": 4.3,
+        "regions": {
+            "Arkansas": {
+                "D": 39,
+                "R": 55,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Political Matrix/The Listener Group",
+        "respondents": 500,
+        "end_date": "2026-10-28",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Florida (special)": {
+                "D": 36,
+                "R": 42
+            }
+        }
+    },
+    {
+        "Company": "co/efficient (R)",
+        "respondents": 1020,
+        "end_date": "2026-10-28",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Iowa": {
+                "D": 46,
+                "R": 48,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 800,
+        "end_date": "2026-10-28",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Kansas": {
+                "D": 50,
+                "R": 47,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Upswing Research (D)",
+        "respondents": 505,
+        "end_date": "2026-10-28",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Michigan": {
+                "D": 50,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "KSTP/SurveyUSA",
+        "respondents": 714,
+        "end_date": "2026-10-28",
+        "margin_of_error": 4.2,
+        "regions": {
+            "Minnesota": {
+                "D": 48,
+                "R": 41,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights",
+        "respondents": 1221,
+        "end_date": "2026-10-28",
+        "margin_of_error": 3.2,
+        "regions": {
+            "Texas": {
+                "D": 48,
+                "R": 49,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "ActiVote",
+        "respondents": 400,
+        "end_date": "2026-10-28",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Texas": {
+                "D": 52,
+                "R": 48
+            }
+        }
+    },
+    {
+        "Company": "Alaska Survey Research",
+        "respondents": 1326,
+        "end_date": "2026-10-29",
+        "margin_of_error": 3,
+        "regions": {
+            "Alaska": {
+                "D": 51,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-10-29",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Florida (special)": {
+                "D": 43,
+                "R": 49,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Targoz Market Research",
+        "respondents": 1013,
+        "end_date": "2026-10-29",
+        "margin_of_error": 3,
+        "regions": {
+            "Florida (special)": {
+                "D": 43,
+                "R": 52,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 2020,
+        "end_date": "2026-10-29",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Iowa": {
+                "D": 50,
+                "R": 49,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 2092,
+        "end_date": "2026-10-29",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Kansas": {
+                "D": 50,
+                "R": 49,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Hart Research Associates (D)",
+        "respondents": 502,
+        "end_date": "2026-10-29",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Louisiana": {
+                "D": 45,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1503,
+        "end_date": "2026-10-29",
+        "margin_of_error": 4,
+        "regions": {
+            "Maine": {
+                "D": 52,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 745,
+        "end_date": "2026-10-29",
+        "margin_of_error": 3,
+        "regions": {
+            "Michigan": {
+                "D": 49,
+                "R": 44,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 2093,
+        "end_date": "2026-10-29",
+        "margin_of_error": 3,
+        "regions": {
+            "Michigan": {
+                "D": 51,
+                "R": 47,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1979,
+        "end_date": "2026-10-29",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Nebraska": {
+                "R": 49,
+                "I": 49,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "National Public Affairs (R)",
+        "respondents": 800,
+        "end_date": "2026-10-29",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Nebraska": {
+                "R": 48,
+                "I": 45,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 809,
+        "end_date": "2026-10-29",
+        "margin_of_error": 4,
+        "regions": {
+            "Nebraska": {
+                "R": 49,
+                "I": 43
+            }
+        }
+    },
+    {
+        "Company": "National Public Affairs (R)",
+        "respondents": 800,
+        "end_date": "2026-10-29",
+        "margin_of_error": 3.5,
+        "regions": {
+            "New Hampshire": {
+                "D": 51,
+                "R": 45,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "East Carolina University",
+        "respondents": 1041,
+        "end_date": "2026-10-29",
+        "margin_of_error": 3.5,
+        "regions": {
+            "North Carolina": {
+                "D": 54,
+                "R": 45,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 2130,
+        "end_date": "2026-10-29",
+        "margin_of_error": 2.9,
+        "regions": {
+            "North Carolina": {
+                "D": 55,
+                "R": 44,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 2090,
+        "end_date": "2026-10-29",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Ohio (special)": {
+                "D": 50,
+                "R": 48,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Patinkin Research Strategies (D)",
+        "respondents": 500,
+        "end_date": "2026-10-29",
+        "margin_of_error": 4.4,
+        "regions": {
+            "South Carolina": {
+                "D": 48,
+                "R": 43,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 2141,
+        "end_date": "2026-10-29",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Texas": {
+                "D": 51,
+                "R": 47,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 610,
+        "end_date": "2026-10-30",
+        "margin_of_error": 5,
+        "regions": {
+            "Alaska": {
+                "D": 48,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 1067,
+        "end_date": "2026-10-30",
+        "margin_of_error": 3,
+        "regions": {
+            "Florida (special)": {
+                "D": 45,
+                "R": 52,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Stetson University",
+        "respondents": 852,
+        "end_date": "2026-10-30",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Florida (special)": {
+                "D": 45,
+                "R": 49,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "ActiVote",
+        "respondents": 400,
+        "end_date": "2026-10-30",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Illinois": {
+                "D": 56,
+                "R": 44
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-10-30",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Minnesota": {
+                "D": 49,
+                "R": 46,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-10-30",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Ohio (special)": {
+                "D": 49,
+                "R": 47,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Resonance Media Services (R)",
+        "respondents": 600,
+        "end_date": "2026-10-30",
+        "margin_of_error": 4,
+        "regions": {
+            "South Carolina": {
+                "D": 46,
+                "R": 45,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Kreate Strategies",
+        "respondents": 900,
+        "end_date": "2026-10-30",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Texas": {
+                "D": 48,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "RedBox Research (D)",
+        "respondents": 2898,
+        "end_date": "2026-10-31",
+        "margin_of_error": 2.1,
+        "regions": {
+            "Florida (special)": {
+                "D": 45,
+                "R": 47,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "GrayHouse (R)",
+        "respondents": 601,
+        "end_date": "2026-10-31",
+        "margin_of_error": 4,
+        "regions": {
+            "Iowa": {
+                "D": 46,
+                "R": 48,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 901,
+        "end_date": "2026-10-31",
+        "margin_of_error": 3,
+        "regions": {
+            "Iowa": {
+                "D": 46,
+                "R": 47,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Lincoln Park Strategies (D)",
+        "respondents": 600,
+        "end_date": "2026-10-31",
+        "margin_of_error": 4,
+        "regions": {
+            "Louisiana": {
+                "D": 47,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 1654,
+        "end_date": "2026-10-31",
+        "margin_of_error": 2.4,
+        "regions": {
+            "Maine": {
+                "D": 54,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 905,
+        "end_date": "2026-10-31",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Massachusetts": {
+                "D": 53,
+                "R": 32,
+                "Other": 12
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 2040,
+        "end_date": "2026-10-31",
+        "margin_of_error": 2.2,
+        "regions": {
+            "New Hampshire": {
+                "D": 54,
+                "R": 42,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 1119,
+        "end_date": "2026-10-31",
+        "margin_of_error": 3,
+        "regions": {
+            "Ohio (special)": {
+                "D": 46,
+                "R": 46,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "ActiVote",
+        "respondents": 400,
+        "end_date": "2026-10-31",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Ohio (special)": {
+                "D": 50,
+                "R": 50
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 753,
+        "end_date": "2026-10-31",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Rhode Island": {
+                "D": 63,
+                "R": 32,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 1028,
+        "end_date": "2026-10-31",
+        "margin_of_error": 3,
+        "regions": {
+            "South Carolina": {
+                "D": 47,
+                "R": 50
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 1200,
+        "end_date": "2026-11-01",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Alaska": {
+                "D": 48,
+                "R": 48,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "AtlasIntel",
+        "respondents": 522,
+        "end_date": "2026-11-01",
+        "margin_of_error": 4,
+        "regions": {
+            "Alaska": {
+                "D": 50,
+                "R": 45,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "AtlasIntel",
+        "respondents": 1219,
+        "end_date": "2026-11-01",
+        "margin_of_error": 3,
+        "regions": {
+            "Iowa": {
+                "D": 51,
+                "R": 46,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 705,
+        "end_date": "2026-11-01",
+        "margin_of_error": 4.7,
+        "regions": {
+            "Iowa": {
+                "D": 48,
+                "R": 47
+            }
+        }
+    },
+    {
+        "Company": "AtlasIntel",
+        "respondents": 2038,
+        "end_date": "2026-11-01",
+        "margin_of_error": 2,
+        "regions": {
+            "Kansas": {
+                "D": 52,
+                "R": 45,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Survey 160",
+        "respondents": 1267,
+        "end_date": "2026-11-01",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Kansas": {
+                "D": 50,
+                "R": 44,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 736,
+        "end_date": "2026-11-01",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Kansas": {
+                "D": 49,
+                "R": 44,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 600,
+        "end_date": "2026-11-01",
+        "margin_of_error": 4,
+        "regions": {
+            "Maine": {
+                "D": 49,
+                "R": 51
+            }
+        }
+    },
+    {
+        "Company": "AtlasIntel",
+        "respondents": 967,
+        "end_date": "2026-11-01",
+        "margin_of_error": 3,
+        "regions": {
+            "Maine": {
+                "D": 53,
+                "R": 44,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Survey 160",
+        "respondents": 1323,
+        "end_date": "2026-11-01",
+        "margin_of_error": 4.1,
+        "regions": {
+            "Maine": {
+                "D": 50,
+                "R": 47,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 714,
+        "end_date": "2026-11-01",
+        "margin_of_error": 4.7,
+        "regions": {
+            "Maine": {
+                "D": 51,
+                "R": 45
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 500,
+        "end_date": "2026-11-01",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Michigan": {
+                "D": 51,
+                "R": 45,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1087,
+        "end_date": "2026-11-01",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Michigan": {
+                "D": 47,
+                "R": 46,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Concord Public Opinion Partners (D)",
+        "respondents": 510,
+        "end_date": "2026-11-01",
+        "margin_of_error": 4.3,
+        "regions": {
+            "Michigan": {
+                "D": 51,
+                "R": 41,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "HarrisX",
+        "respondents": 663,
+        "end_date": "2026-11-01",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Michigan": {
+                "D": 48,
+                "R": 45,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Research Co.",
+        "respondents": 450,
+        "end_date": "2026-11-01",
+        "margin_of_error": 4.6,
+        "regions": {
+            "Michigan": {
+                "D": 48,
+                "R": 46,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "AtlasIntel",
+        "respondents": 1316,
+        "end_date": "2026-11-01",
+        "margin_of_error": 3,
+        "regions": {
+            "Michigan": {
+                "D": 54,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 1011,
+        "end_date": "2026-11-01",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Michigan": {
+                "D": 53,
+                "R": 42
+            }
+        }
+    },
+    {
+        "Company": "Research Co.",
+        "respondents": 450,
+        "end_date": "2026-11-01",
+        "margin_of_error": 4.6,
+        "regions": {
+            "Minnesota": {
+                "D": 48,
+                "R": 43,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "AtlasIntel",
+        "respondents": 2133,
+        "end_date": "2026-11-01",
+        "margin_of_error": 2,
+        "regions": {
+            "Minnesota": {
+                "D": 48,
+                "R": 46,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Survey 160",
+        "respondents": 1365,
+        "end_date": "2026-11-01",
+        "margin_of_error": 3.7,
+        "regions": {
+            "Minnesota": {
+                "D": 52,
+                "R": 43,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "GrayHouse (R)",
+        "respondents": 534,
+        "end_date": "2026-11-01",
+        "margin_of_error": 4.2,
+        "regions": {
+            "Nebraska": {
+                "R": 50,
+                "I": 44,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "AtlasIntel",
+        "respondents": 1057,
+        "end_date": "2026-11-01",
+        "margin_of_error": 3,
+        "regions": {
+            "New Hampshire": {
+                "D": 52,
+                "R": 44,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "AtlasIntel",
+        "respondents": 1459,
+        "end_date": "2026-11-01",
+        "margin_of_error": 3,
+        "regions": {
+            "North Carolina": {
+                "D": 56,
+                "R": 42,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 930,
+        "end_date": "2026-11-01",
+        "margin_of_error": 3.2,
+        "regions": {
+            "Ohio (special)": {
+                "D": 46,
+                "R": 48,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1092,
+        "end_date": "2026-11-01",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Ohio (special)": {
+                "D": 47,
+                "R": 45,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "HarrisX",
+        "respondents": 496,
+        "end_date": "2026-11-01",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Ohio (special)": {
+                "D": 47,
+                "R": 45,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Research Co.",
+        "respondents": 450,
+        "end_date": "2026-11-01",
+        "margin_of_error": 4.6,
+        "regions": {
+            "Ohio (special)": {
+                "D": 45,
+                "R": 44,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "AtlasIntel",
+        "respondents": 1801,
+        "end_date": "2026-11-01",
+        "margin_of_error": 2,
+        "regions": {
+            "Ohio (special)": {
+                "D": 51,
+                "R": 44,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Survey 160",
+        "respondents": 1122,
+        "end_date": "2026-11-01",
+        "margin_of_error": 5.4,
+        "regions": {
+            "Ohio (special)": {
+                "D": 50,
+                "R": 46,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 717,
+        "end_date": "2026-11-01",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Ohio (special)": {
+                "D": 49,
+                "R": 44
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1091,
+        "end_date": "2026-11-01",
+        "margin_of_error": 2.9,
+        "regions": {
+            "South Carolina": {
+                "D": 46,
+                "R": 48,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Trafalgar Group (R)",
+        "respondents": 1089,
+        "end_date": "2026-11-01",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Texas": {
+                "D": 48,
+                "R": 48,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 500,
+        "end_date": "2026-11-01",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Texas": {
+                "D": 50,
+                "R": 48,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "HarrisX",
+        "respondents": 512,
+        "end_date": "2026-11-01",
+        "margin_of_error": 4.3,
+        "regions": {
+            "Texas": {
+                "D": 50,
+                "R": 44,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "AtlasIntel",
+        "respondents": 1678,
+        "end_date": "2026-11-01",
+        "margin_of_error": 2,
+        "regions": {
+            "Texas": {
+                "D": 51,
+                "R": 45,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "New York Times/Siena University",
+        "respondents": 1215,
+        "end_date": "2026-11-01",
+        "margin_of_error": 3.4,
+        "regions": {
+            "Texas": {
+                "D": 50,
+                "R": 43
+            }
+        }
+    },
+    {
+        "Company": "Keating Research (D)",
+        "respondents": 400,
+        "end_date": "2026-11-02",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Colorado": {
+                "D": 58,
+                "R": 37,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Research Co.",
+        "respondents": 450,
+        "end_date": "2026-11-02",
+        "margin_of_error": 4.6,
+        "regions": {
+            "Colorado": {
+                "D": 57,
+                "R": 35,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Research Co.",
+        "respondents": 450,
+        "end_date": "2026-11-02",
+        "margin_of_error": 4.6,
+        "regions": {
+            "Florida (special)": {
+                "D": 44,
+                "R": 51,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Research Co.",
+        "respondents": 450,
+        "end_date": "2026-11-02",
+        "margin_of_error": 4.6,
+        "regions": {
+            "Georgia": {
+                "D": 52,
+                "R": 42
+            }
+        }
+    },
+    {
+        "Company": "InsiderAdvantage (R)",
+        "respondents": 2500,
+        "end_date": "2026-11-02",
+        "margin_of_error": 2,
+        "regions": {
+            "Georgia": {
+                "D": 53,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "Research Co.",
+        "respondents": 450,
+        "end_date": "2026-11-02",
+        "margin_of_error": 4.6,
+        "regions": {
+            "Illinois": {
+                "D": 53,
+                "R": 41,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports (R)",
+        "respondents": 896,
+        "end_date": "2026-11-02",
+        "margin_of_error": 3,
+        "regions": {
+            "Maine": {
+                "D": 49,
+                "R": 46
+            }
+        }
+    },
+    {
+        "Company": "John Zogby Strategies",
+        "respondents": 1001,
+        "end_date": "2026-11-02",
+        "margin_of_error": 3.2,
+        "regions": {
+            "Michigan": {
+                "D": 51,
+                "R": 49
+            }
+        }
+    },
+    {
+        "Company": "Research Co.",
+        "respondents": 450,
+        "end_date": "2026-11-02",
+        "margin_of_error": 4.6,
+        "regions": {
+            "New Mexico": {
+                "D": 56,
+                "R": 37
+            }
+        }
+    },
+    {
+        "Company": "Targoz Market Research",
+        "respondents": 718,
+        "end_date": "2026-11-02",
+        "margin_of_error": 3.58,
+        "regions": {
+            "Tennessee": {
+                "D": 37,
+                "R": 57,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Research Co.",
+        "respondents": 450,
+        "end_date": "2026-11-02",
+        "margin_of_error": 4.6,
+        "regions": {
+            "Texas": {
+                "D": 49,
+                "R": 46,
+                "Other": 1
+            }
+        }
+    }
+]

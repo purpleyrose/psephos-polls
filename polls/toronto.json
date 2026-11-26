@@ -1,0 +1,444 @@
+[
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-05-11",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Toronto": {
+                "Chow": 50,
+                "Bradford": 37,
+                "Other": 13
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 1157,
+        "end_date": "2026-06-18",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Toronto": {
+                "Chow": 44,
+                "Bradford": 38,
+                "Other": 19
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-06-30",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Toronto": {
+                "Chow": 49,
+                "Bradford": 40,
+                "Other": 11
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-07-26",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Toronto": {
+                "Chow": 49,
+                "Bradford": 41,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "Forum Research",
+        "respondents": 1011,
+        "end_date": "2026-07-29",
+        "margin_of_error": 4,
+        "regions": {
+            "Toronto": {
+                "Chow": 47,
+                "Bradford": 32,
+                "Other": 21
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-08-05",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Toronto": {
+                "Chow": 47,
+                "Bradford": 40,
+                "Other": 13
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-08-16",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Toronto": {
+                "Chow": 49,
+                "Bradford": 38,
+                "Other": 14
+            }
+        }
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 808,
+        "end_date": "2026-08-21",
+        "margin_of_error": 3.4,
+        "regions": {
+            "Toronto": {
+                "Chow": 50,
+                "Bradford": 39,
+                "Other": 11
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-09-05",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Toronto": {
+                "Chow": 50,
+                "Bradford": 39,
+                "Other": 12
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 1006,
+        "end_date": "2026-09-08",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Toronto": {
+                "Chow": 54,
+                "Bradford": 31,
+                "Other": 13
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 836,
+        "end_date": "2026-09-17",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Toronto": {
+                "Chow": 46,
+                "Bradford": 38,
+                "Other": 17
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-09-20",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Toronto": {
+                "Chow": 47,
+                "Bradford": 40,
+                "Other": 13
+            }
+        }
+    },
+    {
+        "Company": "Forum Research",
+        "respondents": 1014,
+        "end_date": "2026-09-23",
+        "margin_of_error": 4,
+        "regions": {
+            "Toronto": {
+                "Chow": 46,
+                "Bradford": 35,
+                "Other": 19
+            }
+        }
+    },
+    {
+        "Company": "Canada Pulse Insights",
+        "respondents": 510,
+        "end_date": "2026-09-24",
+        "margin_of_error": 4.3,
+        "regions": {
+            "Toronto": {
+                "Chow": 51,
+                "Bradford": 34,
+                "Other": 15
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-09-27",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Toronto": {
+                "Chow": 48,
+                "Bradford": 39,
+                "Other": 13
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 850,
+        "end_date": "2026-09-29",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Toronto": {
+                "Chow": 45,
+                "Bradford": 38,
+                "Other": 17
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-10-04",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Toronto": {
+                "Chow": 48,
+                "Bradford": 40,
+                "Other": 12
+            }
+        }
+    },
+    {
+        "Company": "Nanos Research",
+        "respondents": 755,
+        "end_date": "2026-10-04",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Toronto": {
+                "Chow": 52,
+                "Bradford": 43,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Scope Research",
+        "respondents": 3100,
+        "end_date": "2026-10-06",
+        "margin_of_error": 2,
+        "regions": {
+            "Toronto": {
+                "Chow": 51,
+                "Bradford": 47,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Forum Research",
+        "respondents": 1604,
+        "end_date": "2026-10-06",
+        "margin_of_error": 2.5,
+        "regions": {
+            "Toronto": {
+                "Chow": 46,
+                "Bradford": 42,
+                "Other": 12
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 1000,
+        "end_date": "2026-10-07",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Toronto": {
+                "Chow": 47,
+                "Bradford": 44,
+                "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-10-09",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Toronto": {
+                "Chow": 51,
+                "Bradford": 46,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Nanos Research",
+        "respondents": 757,
+        "end_date": "2026-10-10",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Toronto": {
+                "Chow": 51,
+                "Bradford": 47,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 732,
+        "end_date": "2026-10-14",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Toronto": {
+                "Chow": 52,
+                "Bradford": 46,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 1000,
+        "end_date": "2026-10-18",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Toronto": {
+                "Chow": 48,
+                "Bradford": 49,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Nanos Research",
+        "respondents": 762,
+        "end_date": "2026-10-18",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Toronto": {
+                "Chow": 50,
+                "Bradford": 47,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-10-19",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Toronto": {
+                "Chow": 47,
+                "Bradford": 49,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Pollara Strategic Insights",
+        "respondents": 1099,
+        "end_date": "2026-10-19",
+        "margin_of_error": 3,
+        "regions": {
+            "Toronto": {
+                "Chow": 53,
+                "Bradford": 46,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Canada Pulse Insights",
+        "respondents": 737,
+        "end_date": "2026-10-21",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Toronto": {
+                "Chow": 51,
+                "Bradford": 46,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 608,
+        "end_date": "2026-10-24",
+        "margin_of_error": 4,
+        "regions": {
+            "Toronto": {
+                "Chow": 53,
+                "Bradford": 43,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 993,
+        "end_date": "2026-10-24",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Toronto": {
+                "Chow": 51,
+                "Bradford": 45,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Pollara Strategic Insights",
+        "respondents": 1505,
+        "end_date": "2026-10-24",
+        "margin_of_error": 2.5,
+        "regions": {
+            "Toronto": {
+                "Chow": 54,
+                "Bradford": 45,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Forum Research",
+        "respondents": 1006,
+        "end_date": "2026-10-25",
+        "margin_of_error": 4,
+        "regions": {
+            "Toronto": {
+                "Chow": 53,
+                "Bradford": 43,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 750,
+        "end_date": "2026-10-25",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Toronto": {
+                "Chow": 52,
+                "Bradford": 44,
+                "Other": 4
+            }
+        }
+    }
+]

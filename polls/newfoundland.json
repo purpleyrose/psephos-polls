@@ -1,0 +1,44 @@
+[
+    {
+        "Company": "Angus Reid",
+        "respondents": 179,
+        "end_date": "2025-12-01",
+        "margin_of_error": 7,
+        "regions": {
+            "Provincial": {
+                "PC": 43,
+                "LIB": 44,
+                "NDP": 12,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Narrative Research",
+        "respondents": 237,
+        "end_date": "2026-06-17",
+        "margin_of_error": 6.4,
+        "regions": {
+            "Provincial": {
+                "PC": 38,
+                "LIB": 37,
+                "NDP": 25,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Narrative Research",
+        "respondents": 238,
+        "end_date": "2026-09-28",
+        "margin_of_error": 6.4,
+        "regions": {
+            "Provincial": {
+                "PC": 30,
+                "LIB": 42,
+                "NDP": 25,
+                "OTH": 3
+            }
+        }
+    }
+]

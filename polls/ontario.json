@@ -1,0 +1,1680 @@
+[
+    {
+        "Company": "Campaign Research",
+        "respondents": 1672,
+        "end_date": "2025-03-26",
+        "margin_of_error": 2.2,
+        "regions": {
+            "Provincial": {
+                "PC": 46,
+                "ONDP": 18,
+                "OLP": 24,
+                "GPO": 8,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2025-05-09",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 46,
+                "ONDP": 13,
+                "OLP": 36,
+                "GPO": 2,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1025,
+        "end_date": "2025-05-25",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 45,
+                "ONDP": 15,
+                "OLP": 32,
+                "GPO": 5,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1000,
+        "end_date": "2025-06-05",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 49,
+                "ONDP": 14,
+                "OLP": 28,
+                "GPO": 5,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 923,
+        "end_date": "2025-06-26",
+        "margin_of_error": 3.2,
+        "regions": {
+            "Provincial": {
+                "PC": 41,
+                "ONDP": 17,
+                "OLP": 32,
+                "GPO": 3,
+                "OTH": 7
+            }
+        }
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 1080,
+        "end_date": "2025-06-29",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "PC": 43,
+                "ONDP": 21,
+                "OLP": 29,
+                "GPO": 6,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1000,
+        "end_date": "2025-07-15",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 50,
+                "ONDP": 13,
+                "OLP": 28,
+                "GPO": 6,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 800,
+        "end_date": "2025-08-14",
+        "margin_of_error": 3.4,
+        "regions": {
+            "Provincial": {
+                "PC": 44,
+                "ONDP": 15,
+                "OLP": 35,
+                "GPO": 3,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1037,
+        "end_date": "2025-08-19",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "PC": 53,
+                "ONDP": 12,
+                "OLP": 27,
+                "GPO": 5,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 1026,
+        "end_date": "2025-09-04",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 45,
+                "ONDP": 17,
+                "OLP": 26,
+                "GPO": 7,
+                "OTH": 5
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 935,
+        "end_date": "2025-09-05",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "PC": 45,
+                "ONDP": 22,
+                "OLP": 25,
+                "GPO": 4,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1021,
+        "end_date": "2025-09-17",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 52,
+                "ONDP": 12,
+                "OLP": 24,
+                "GPO": 6,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 958,
+        "end_date": "2025-09-18",
+        "margin_of_error": 3.2,
+        "regions": {
+            "Provincial": {
+                "PC": 48,
+                "ONDP": 14,
+                "OLP": 29,
+                "GPO": 3,
+                "OTH": 5
+            }
+        }
+    },
+    {
+        "Company": "Relay Strategies",
+        "respondents": 1268,
+        "end_date": "2025-10-13",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Provincial": {
+                "PC": 44,
+                "ONDP": 17,
+                "OLP": 29,
+                "GPO": 6,
+                "OTH": 5
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 800,
+        "end_date": "2025-10-15",
+        "margin_of_error": 3.4,
+        "regions": {
+            "Provincial": {
+                "PC": 47,
+                "ONDP": 15,
+                "OLP": 33,
+                "GPO": 3,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1000,
+        "end_date": "2025-10-15",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 51,
+                "ONDP": 15,
+                "OLP": 25,
+                "GPO": 5,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1052,
+        "end_date": "2025-10-20",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 44,
+                "ONDP": 13,
+                "OLP": 32,
+                "GPO": 7,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1000,
+        "end_date": "2025-11-06",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 51,
+                "ONDP": 19,
+                "OLP": 23,
+                "GPO": 3,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "North Poll",
+        "respondents": 742,
+        "end_date": "2025-11-07",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Provincial": {
+                "PC": 46,
+                "ONDP": 17,
+                "OLP": 29,
+                "GPO": 4,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 1077,
+        "end_date": "2025-11-15",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "PC": 45,
+                "ONDP": 18,
+                "OLP": 28,
+                "GPO": 6,
+                "OTH": 3
+            },
+            "Toronto": {
+                "PC": 40,
+                "OLP": 38,
+                "ONDP": 15,
+                "GPO": 5
+            },
+            "GTHA": {
+                "PC": 45,
+                "OLP": 30,
+                "ONDP": 12,
+                "GPO": 9
+            },
+            "Central": {
+                "PC": 40,
+                "OLP": 30,
+                "ONDP": 26,
+                "GPO": 3
+            },
+            "Southwestern": {
+                "PC": 48,
+                "ONDP": 22,
+                "OLP": 18,
+                "GPO": 7
+            },
+            "Eastern": {
+                "PC": 46,
+                "OLP": 25,
+                "ONDP": 22,
+                "GPO": 5
+            },
+            "Northern": {
+                "PC": 52,
+                "OLP": 25,
+                "ONDP": 17,
+                "GPO": 6
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 723,
+        "end_date": "2025-12-01",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "PC": 41,
+                "ONDP": 23,
+                "OLP": 28,
+                "GPO": 4,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2025-12-07",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 44,
+                "ONDP": 16,
+                "OLP": 35,
+                "GPO": 3,
+                "OTH": 2
+            },
+            "Toronto": {
+                "OLP": 45,
+                "PC": 40,
+                "ONDP": 11,
+                "GPO": 4
+            },
+            "GTHA": {
+                "OLP": 44,
+                "PC": 38,
+                "ONDP": 14,
+                "GPO": 2
+            },
+            "Central": {
+                "PC": 48,
+                "ONDP": 23,
+                "OLP": 23,
+                "GPO": 4
+            },
+            "Southwestern": {
+                "PC": 52,
+                "OLP": 28,
+                "ONDP": 17,
+                "GPO": 1
+            },
+            "Eastern": {
+                "PC": 54,
+                "OLP": 23,
+                "ONDP": 18,
+                "GPO": 3
+            },
+            "Northern": {
+                "OLP": 40,
+                "PC": 30,
+                "ONDP": 19,
+                "GPO": 6
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1006,
+        "end_date": "2026-01-13",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 48,
+                "ONDP": 19,
+                "OLP": 22,
+                "GPO": 6,
+                "OTH": 5
+            },
+            "Toronto": {
+                "PC": 47,
+                "OLP": 28,
+                "ONDP": 16,
+                "GPO": 4
+            },
+            "GTHA": {
+                "PC": 49,
+                "OLP": 23,
+                "ONDP": 19,
+                "GPO": 5
+            },
+            "Southwestern": {
+                "PC": 48,
+                "OLP": 19,
+                "ONDP": 18,
+                "GPO": 8
+            },
+            "Eastern": {
+                "PC": 48,
+                "ONDP": 22,
+                "OLP": 19,
+                "GPO": 7
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-01-21",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 42,
+                "ONDP": 17,
+                "OLP": 35,
+                "GPO": 3,
+                "OTH": 2
+            },
+            "Toronto": {
+                "OLP": 46,
+                "PC": 38,
+                "ONDP": 13,
+                "GPO": 3
+            },
+            "GTHA": {
+                "OLP": 42,
+                "PC": 41,
+                "ONDP": 13,
+                "GPO": 2
+            },
+            "Central": {
+                "PC": 40,
+                "ONDP": 34,
+                "OLP": 23,
+                "GPO": 2
+            },
+            "Southwestern": {
+                "PC": 42,
+                "OLP": 31,
+                "ONDP": 17,
+                "GPO": 8
+            },
+            "Eastern": {
+                "PC": 55,
+                "OLP": 23,
+                "ONDP": 18,
+                "GPO": 2
+            },
+            "Northern": {
+                "OLP": 41,
+                "PC": 32,
+                "ONDP": 20,
+                "GPO": 2
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 1015,
+        "end_date": "2026-01-24",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 43,
+                "ONDP": 18,
+                "OLP": 30,
+                "GPO": 5,
+                "OTH": 4
+            },
+            "Toronto": {
+                "PC": 39,
+                "OLP": 34,
+                "ONDP": 23,
+                "GPO": 2
+            },
+            "GTHA": {
+                "PC": 47,
+                "OLP": 31,
+                "ONDP": 13,
+                "GPO": 4
+            },
+            "Central": {
+                "PC": 40,
+                "OLP": 32,
+                "ONDP": 22,
+                "GPO": 3
+            },
+            "Southwestern": {
+                "PC": 40,
+                "OLP": 28,
+                "ONDP": 18,
+                "GPO": 10
+            },
+            "Eastern": {
+                "PC": 38,
+                "OLP": 32,
+                "ONDP": 20,
+                "GPO": 7
+            },
+            "Northern": {
+                "PC": 52,
+                "ONDP": 19,
+                "OLP": 18,
+                "GPO": 6
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1001,
+        "end_date": "2026-02-10",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 44,
+                "ONDP": 16,
+                "OLP": 30,
+                "GPO": 6,
+                "OTH": 4
+            },
+            "Toronto": {
+                "OLP": 42,
+                "PC": 33,
+                "ONDP": 15,
+                "GPO": 7
+            },
+            "GTHA": {
+                "PC": 54,
+                "OLP": 26,
+                "ONDP": 13,
+                "GPO": 4
+            },
+            "Southwestern": {
+                "PC": 39,
+                "OLP": 31,
+                "ONDP": 18,
+                "GPO": 9
+            },
+            "Eastern": {
+                "PC": 43,
+                "OLP": 29,
+                "ONDP": 21,
+                "GPO": 3
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-02-22",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 40,
+                "ONDP": 17,
+                "OLP": 36,
+                "GPO": 5,
+                "OTH": 3
+            },
+            "Toronto": {
+                "OLP": 46,
+                "PC": 36,
+                "ONDP": 14,
+                "GPO": 1
+            },
+            "GTHA": {
+                "OLP": 43,
+                "PC": 40,
+                "ONDP": 12,
+                "GPO": 4
+            },
+            "Central": {
+                "PC": 38,
+                "ONDP": 32,
+                "OLP": 23,
+                "GPO": 4
+            },
+            "Southwestern": {
+                "PC": 42,
+                "OLP": 28,
+                "ONDP": 18,
+                "GPO": 10
+            },
+            "Eastern": {
+                "PC": 48,
+                "OLP": 28,
+                "ONDP": 17,
+                "GPO": 4
+            },
+            "Northern": {
+                "OLP": 38,
+                "PC": 29,
+                "ONDP": 21,
+                "GPO": 3
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 801,
+        "end_date": "2026-03-11",
+        "margin_of_error": 4.2,
+        "regions": {
+            "Provincial": {
+                "PC": 42,
+                "ONDP": 18,
+                "OLP": 35,
+                "GPO": 3,
+                "OTH": 5
+            },
+            "Toronto": {
+                "OLP": 40,
+                "PC": 40,
+                "ONDP": 16
+            },
+            "GTHA": {
+                "OLP": 44,
+                "PC": 39,
+                "ONDP": 13,
+                "GPO": 2
+            },
+            "Central": {
+                "PC": 62,
+                "OLP": 18,
+                "ONDP": 15,
+                "GPO": 3
+            },
+            "Southwestern": {
+                "PC": 38,
+                "OLP": 28,
+                "ONDP": 26,
+                "GPO": 4
+            },
+            "Eastern": {
+                "PC": 43,
+                "OLP": 37,
+                "ONDP": 16,
+                "GPO": 1
+            },
+            "Northern": {
+                "PC": 46,
+                "OLP": 26,
+                "ONDP": 16,
+                "GPO": 2
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1000,
+        "end_date": "2026-03-11",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 44,
+                "ONDP": 16,
+                "OLP": 32,
+                "GPO": 5,
+                "OTH": 3
+            },
+            "Toronto": {
+                "PC": 41,
+                "OLP": 32,
+                "ONDP": 18,
+                "GPO": 6
+            },
+            "GTHA": {
+                "PC": 46,
+                "OLP": 35,
+                "ONDP": 15,
+                "GPO": 3
+            },
+            "Southwestern": {
+                "PC": 40,
+                "OLP": 33,
+                "ONDP": 17,
+                "GPO": 6
+            },
+            "Eastern": {
+                "PC": 50,
+                "OLP": 26,
+                "ONDP": 15,
+                "GPO": 4
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-03-29",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 39,
+                "ONDP": 18,
+                "OLP": 36,
+                "GPO": 5,
+                "OTH": 3
+            },
+            "Toronto": {
+                "OLP": 44,
+                "PC": 34,
+                "ONDP": 16,
+                "GPO": 3
+            },
+            "GTHA": {
+                "OLP": 40,
+                "PC": 38,
+                "ONDP": 13,
+                "GPO": 6
+            },
+            "Central": {
+                "PC": 36,
+                "ONDP": 35,
+                "OLP": 25,
+                "GPO": 3
+            },
+            "Southwestern": {
+                "PC": 40,
+                "OLP": 30,
+                "ONDP": 18,
+                "GPO": 8
+            },
+            "Eastern": {
+                "PC": 46,
+                "OLP": 30,
+                "ONDP": 17,
+                "GPO": 1
+            },
+            "Northern": {
+                "PC": 38,
+                "OLP": 33,
+                "ONDP": 21,
+                "GPO": 8
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 2185,
+        "end_date": "2026-04-06",
+        "margin_of_error": 2.1,
+        "regions": {
+            "Provincial": {
+                "PC": 39,
+                "ONDP": 21,
+                "OLP": 31,
+                "GPO": 5,
+                "OTH": 5
+            },
+            "Toronto": {
+                "PC": 37,
+                "OLP": 35,
+                "ONDP": 20,
+                "GPO": 5
+            },
+            "GTHA": {
+                "PC": 40,
+                "OLP": 32,
+                "ONDP": 19,
+                "GPO": 5
+            },
+            "Southwestern": {
+                "PC": 36,
+                "OLP": 28,
+                "ONDP": 22,
+                "GPO": 7
+            },
+            "Eastern": {
+                "PC": 43,
+                "OLP": 28,
+                "ONDP": 22,
+                "GPO": 2
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 1084,
+        "end_date": "2026-04-08",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "PC": 40,
+                "ONDP": 22,
+                "OLP": 31,
+                "GPO": 6,
+                "OTH": 2
+            },
+            "Toronto": {
+                "OLP": 34,
+                "PC": 34,
+                "ONDP": 26,
+                "GPO": 4
+            },
+            "GTHA": {
+                "PC": 38,
+                "OLP": 34,
+                "ONDP": 17,
+                "GPO": 5
+            },
+            "Central": {
+                "PC": 38,
+                "OLP": 29,
+                "ONDP": 22,
+                "GPO": 10
+            },
+            "Southwestern": {
+                "PC": 34,
+                "OLP": 27,
+                "ONDP": 23,
+                "GPO": 6
+            },
+            "Eastern": {
+                "PC": 41,
+                "OLP": 32,
+                "ONDP": 27,
+                "GPO": 5
+            },
+            "Northern": {
+                "PC": 59,
+                "ONDP": 19,
+                "OLP": 14,
+                "GPO": 6
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1000,
+        "end_date": "2026-04-21",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 37,
+                "ONDP": 17,
+                "OLP": 36,
+                "GPO": 5,
+                "OTH": 6
+            },
+            "Toronto": {
+                "OLP": 43,
+                "PC": 36,
+                "ONDP": 14,
+                "GPO": 4
+            },
+            "GTHA": {
+                "OLP": 37,
+                "PC": 35,
+                "ONDP": 19,
+                "GPO": 4
+            },
+            "Southwestern": {
+                "PC": 41,
+                "OLP": 31,
+                "ONDP": 14,
+                "GPO": 8
+            },
+            "Eastern": {
+                "OLP": 36,
+                "PC": 32,
+                "ONDP": 15,
+                "GPO": 8
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 1007,
+        "end_date": "2026-04-22",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 37,
+                "ONDP": 24,
+                "OLP": 32,
+                "GPO": 6,
+                "OTH": 1
+            },
+            "Toronto": {
+                "OLP": 36,
+                "PC": 31,
+                "ONDP": 29,
+                "GPO": 3
+            },
+            "GTHA": {
+                "PC": 41,
+                "OLP": 35,
+                "ONDP": 17,
+                "GPO": 6
+            },
+            "Central": {
+                "PC": 38,
+                "OLP": 27,
+                "ONDP": 26,
+                "GPO": 8
+            },
+            "Southwestern": {
+                "PC": 39,
+                "ONDP": 28,
+                "OLP": 25,
+                "GPO": 8
+            },
+            "Eastern": {
+                "OLP": 34,
+                "PC": 29,
+                "ONDP": 25,
+                "GPO": 7
+            },
+            "Northern": {
+                "PC": 50,
+                "OLP": 30,
+                "ONDP": 18,
+                "GPO": 2
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-04-26",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 36,
+                "ONDP": 20,
+                "OLP": 38,
+                "GPO": 4,
+                "OTH": 2
+            },
+            "Toronto": {
+                "OLP": 44,
+                "PC": 28,
+                "ONDP": 22,
+                "GPO": 4
+            },
+            "GTHA": {
+                "OLP": 43,
+                "PC": 37,
+                "ONDP": 15,
+                "GPO": 3
+            },
+            "Central": {
+                "ONDP": 36,
+                "OLP": 31,
+                "PC": 26,
+                "GPO": 4
+            },
+            "Southwestern": {
+                "PC": 40,
+                "OLP": 35,
+                "ONDP": 18,
+                "GPO": 5
+            },
+            "Eastern": {
+                "PC": 45,
+                "OLP": 34,
+                "ONDP": 14,
+                "GPO": 4
+            },
+            "Northern": {
+                "ONDP": 37,
+                "PC": 33,
+                "OLP": 23,
+                "GPO": 5
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 910,
+        "end_date": "2026-05-07",
+        "margin_of_error": 3.2,
+        "regions": {
+            "Provincial": {
+                "PC": 35,
+                "ONDP": 24,
+                "OLP": 31,
+                "GPO": 6,
+                "OTH": 5
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1003,
+        "end_date": "2026-05-11",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 39,
+                "ONDP": 17,
+                "OLP": 34,
+                "GPO": 6,
+                "OTH": 4
+            },
+            "Toronto": {
+                "OLP": 38,
+                "PC": 37,
+                "ONDP": 14,
+                "GPO": 5
+            },
+            "GTHA": {
+                "PC": 49,
+                "OLP": 31,
+                "ONDP": 11,
+                "GPO": 4
+            },
+            "Southwestern": {
+                "PC": 40,
+                "OLP": 29,
+                "ONDP": 21,
+                "GPO": 8
+            },
+            "Eastern": {
+                "PC": 40,
+                "OLP": 38,
+                "ONDP": 12,
+                "GPO": 5
+            },
+            "Northern": {
+                "PC": 40,
+                "OLP": 32,
+                "ONDP": 21,
+                "GPO": 6
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-05-16",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 37,
+                "ONDP": 20,
+                "OLP": 37,
+                "GPO": 4,
+                "OTH": 2
+            },
+            "Toronto": {
+                "OLP": 44,
+                "PC": 29,
+                "ONDP": 21,
+                "GPO": 4
+            },
+            "GTHA": {
+                "OLP": 43,
+                "PC": 38,
+                "ONDP": 13,
+                "GPO": 3
+            },
+            "Central": {
+                "ONDP": 35,
+                "PC": 29,
+                "OLP": 28,
+                "GPO": 5
+            },
+            "Southwestern": {
+                "PC": 41,
+                "OLP": 33,
+                "ONDP": 18,
+                "GPO": 5
+            },
+            "Eastern": {
+                "PC": 48,
+                "OLP": 30,
+                "ONDP": 16,
+                "GPO": 4
+            },
+            "Northern": {
+                "ONDP": 44,
+                "OLP": 29,
+                "PC": 22,
+                "GPO": 4
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1017,
+        "end_date": "2026-05-20",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 41,
+                "ONDP": 17,
+                "OLP": 31,
+                "GPO": 5,
+                "OTH": 5
+            },
+            "Toronto": {
+                "PC": 39,
+                "OLP": 31,
+                "ONDP": 19,
+                "GPO": 6
+            },
+            "GTHA": {
+                "PC": 39,
+                "OLP": 37,
+                "ONDP": 16,
+                "GPO": 4
+            },
+            "Southwestern": {
+                "PC": 40,
+                "OLP": 29,
+                "ONDP": 18,
+                "GPO": 7
+            },
+            "Eastern": {
+                "PC": 48,
+                "ONDP": 21,
+                "OLP": 17,
+                "GPO": 9
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-06-15",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 35,
+                "ONDP": 22,
+                "OLP": 38,
+                "GPO": 4,
+                "OTH": 1
+            },
+            "Toronto": {
+                "OLP": 46,
+                "PC": 27,
+                "ONDP": 23,
+                "GPO": 4
+            },
+            "GTHA": {
+                "OLP": 41,
+                "PC": 40,
+                "ONDP": 15,
+                "GPO": 3
+            },
+            "Central": {
+                "ONDP": 37,
+                "OLP": 31,
+                "PC": 25,
+                "GPO": 5
+            },
+            "Southwestern": {
+                "PC": 38,
+                "OLP": 36,
+                "ONDP": 20,
+                "GPO": 5
+            },
+            "Eastern": {
+                "PC": 43,
+                "OLP": 34,
+                "ONDP": 18,
+                "GPO": 4
+            },
+            "Northern": {
+                "ONDP": 46,
+                "OLP": 30,
+                "PC": 20,
+                "GPO": 4
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 2182,
+        "end_date": "2026-06-17",
+        "margin_of_error": 2.1,
+        "regions": {
+            "Provincial": {
+                "PC": 41,
+                "ONDP": 19,
+                "OLP": 32,
+                "GPO": 5,
+                "OTH": 4
+            },
+            "Toronto": {
+                "OLP": 36,
+                "PC": 36,
+                "ONDP": 21,
+                "GPO": 4
+            },
+            "GTHA": {
+                "PC": 42,
+                "OLP": 35,
+                "ONDP": 18,
+                "GPO": 4
+            },
+            "Southwestern": {
+                "PC": 42,
+                "OLP": 30,
+                "ONDP": 15,
+                "GPO": 6
+            },
+            "Eastern": {
+                "PC": 40,
+                "OLP": 33,
+                "ONDP": 16,
+                "GPO": 7
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "EKOS",
+        "respondents": 1512,
+        "end_date": "2026-07-16",
+        "margin_of_error": 2.5,
+        "regions": {
+            "Provincial": {
+                "PC": 32,
+                "ONDP": 28,
+                "OLP": 26,
+                "GPO": 5,
+                "OTH": 9
+            },
+            "Toronto": {
+                "ONDP": 44,
+                "OLP": 27,
+                "PC": 21,
+                "GPO": 5
+            },
+            "GTHA": {
+                "PC": 37,
+                "OLP": 29,
+                "ONDP": 19,
+                "GPO": 4
+            },
+            "Southwestern": {
+                "PC": 35,
+                "ONDP": 25,
+                "OLP": 19,
+                "GPO": 7
+            },
+            "Eastern": {
+                "ONDP": 31,
+                "OLP": 31,
+                "PC": 31,
+                "GPO": 3
+            },
+            "Northern": {
+                "PC": 33,
+                "OLP": 25,
+                "ONDP": 24,
+                "GPO": 4
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-07-21",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 33,
+                "ONDP": 24,
+                "OLP": 38,
+                "GPO": 2,
+                "OTH": 3
+            },
+            "Toronto": {
+                "OLP": 46,
+                "PC": 25,
+                "ONDP": 24,
+                "GPO": 1
+            },
+            "GTHA": {
+                "OLP": 40,
+                "PC": 40,
+                "ONDP": 16,
+                "GPO": 1
+            },
+            "Central": {
+                "ONDP": 46,
+                "OLP": 31,
+                "PC": 17,
+                "GPO": 2
+            },
+            "Southwestern": {
+                "PC": 37,
+                "OLP": 36,
+                "ONDP": 21,
+                "GPO": 5
+            },
+            "Eastern": {
+                "PC": 42,
+                "OLP": 35,
+                "ONDP": 17,
+                "GPO": 2
+            },
+            "Northern": {
+                "ONDP": 55,
+                "OLP": 27,
+                "PC": 15
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 1105,
+        "end_date": "2026-08-09",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Provincial": {
+                "PC": 37,
+                "ONDP": 26,
+                "OLP": 29,
+                "GPO": 3,
+                "OTH": 5
+            },
+            "Toronto": {
+                "OLP": 34,
+                "PC": 34,
+                "ONDP": 26,
+                "GPO": 2
+            },
+            "GTHA": {
+                "PC": 40,
+                "OLP": 28,
+                "ONDP": 24,
+                "GPO": 4
+            },
+            "Central": {
+                "PC": 34,
+                "OLP": 30,
+                "ONDP": 28,
+                "GPO": 1
+            },
+            "Southwestern": {
+                "PC": 39,
+                "ONDP": 25,
+                "OLP": 23,
+                "GPO": 7
+            },
+            "Eastern": {
+                "OLP": 36,
+                "ONDP": 30,
+                "PC": 29,
+                "GPO": 2
+            },
+            "Northern": {
+                "PC": 46,
+                "OLP": 27,
+                "ONDP": 20,
+                "GPO": 4
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1518,
+        "end_date": "2026-08-24",
+        "margin_of_error": 2.5,
+        "regions": {
+            "Provincial": {
+                "PC": 42,
+                "ONDP": 17,
+                "OLP": 31,
+                "GPO": 4,
+                "OTH": 6
+            },
+            "Toronto": {
+                "PC": 44,
+                "OLP": 34,
+                "ONDP": 17,
+                "GPO": 4
+            },
+            "GTHA": {
+                "PC": 46,
+                "OLP": 33,
+                "ONDP": 14,
+                "GPO": 4
+            },
+            "Southwestern": {
+                "OLP": 32,
+                "PC": 30,
+                "ONDP": 21,
+                "GPO": 6
+            },
+            "Eastern": {
+                "PC": 45,
+                "OLP": 27,
+                "ONDP": 12,
+                "GPO": 6
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1500,
+        "end_date": "2026-08-24",
+        "margin_of_error": 2.5,
+        "regions": {
+            "Provincial": {
+                "PC": 39,
+                "ONDP": 20,
+                "OLP": 35,
+                "GPO": 2,
+                "OTH": 3
+            },
+            "Toronto": {
+                "OLP": 44,
+                "PC": 29,
+                "ONDP": 22,
+                "GPO": 2
+            },
+            "GTHA": {
+                "PC": 41,
+                "OLP": 38,
+                "ONDP": 16,
+                "GPO": 2
+            },
+            "Central": {
+                "PC": 47,
+                "OLP": 28,
+                "ONDP": 20,
+                "GPO": 3
+            },
+            "Southwestern": {
+                "PC": 42,
+                "OLP": 29,
+                "ONDP": 24,
+                "GPO": 2
+            },
+            "Eastern": {
+                "PC": 39,
+                "OLP": 36,
+                "ONDP": 18,
+                "GPO": 3
+            },
+            "Northern": {
+                "PC": 42,
+                "ONDP": 27,
+                "OLP": 27,
+                "GPO": 1
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1600,
+        "end_date": "2026-09-19",
+        "margin_of_error": 2.5,
+        "regions": {
+            "Provincial": {
+                "PC": 40,
+                "ONDP": 21,
+                "OLP": 34,
+                "GPO": 2,
+                "OTH": 3
+            },
+            "Toronto": {
+                "OLP": 44,
+                "PC": 27,
+                "ONDP": 26,
+                "GPO": 2
+            },
+            "GTHA": {
+                "PC": 43,
+                "OLP": 34,
+                "ONDP": 17,
+                "GPO": 2
+            },
+            "Central": {
+                "OLP": 35,
+                "PC": 35,
+                "ONDP": 25,
+                "GPO": 4
+            },
+            "Southwestern": {
+                "PC": 47,
+                "OLP": 26,
+                "ONDP": 23,
+                "GPO": 2
+            },
+            "Eastern": {
+                "PC": 43,
+                "OLP": 37,
+                "ONDP": 16,
+                "GPO": 1
+            },
+            "Northern": {
+                "PC": 45,
+                "ONDP": 30,
+                "OLP": 21
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 1203,
+        "end_date": "2026-09-29",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Provincial": {
+                "PC": 34,
+                "ONDP": 27,
+                "OLP": 26,
+                "GPO": 5,
+                "OTH": 8
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 2291,
+        "end_date": "2026-10-19",
+        "margin_of_error": 2.1,
+        "regions": {
+            "Provincial": {
+                "PC": 40,
+                "ONDP": 20,
+                "OLP": 32,
+                "GPO": 4,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-10-31",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 39,
+                "ONDP": 22,
+                "OLP": 32,
+                "GPO": 3,
+                "OTH": 4
+            },
+            "Toronto": {
+                "OLP": 40,
+                "ONDP": 26,
+                "PC": 26,
+                "GPO": 3
+            },
+            "GTHA": {
+                "PC": 44,
+                "OLP": 33,
+                "ONDP": 18,
+                "GPO": 3
+            },
+            "Central": {
+                "PC": 34,
+                "OLP": 31,
+                "ONDP": 29,
+                "GPO": 5
+            },
+            "Southwestern": {
+                "PC": 45,
+                "OLP": 25,
+                "ONDP": 21,
+                "GPO": 4
+            },
+            "Eastern": {
+                "PC": 42,
+                "OLP": 35,
+                "ONDP": 19,
+                "GPO": 1
+            },
+            "Northern": {
+                "PC": 40,
+                "ONDP": 28,
+                "OLP": 19,
+                "GPO": 4
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1000,
+        "end_date": "2026-11-04",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 39,
+                "ONDP": 18,
+                "OLP": 33,
+                "GPO": 5,
+                "OTH": 5
+            },
+            "Toronto": {
+                "OLP": 40,
+                "PC": 33,
+                "ONDP": 18,
+                "GPO": 7
+            },
+            "GTHA": {
+                "PC": 46,
+                "OLP": 33,
+                "ONDP": 14,
+                "GPO": 3
+            },
+            "Southwestern": {
+                "PC": 32,
+                "OLP": 28,
+                "ONDP": 24,
+                "GPO": 7
+            },
+            "Eastern": {
+                "PC": 41,
+                "OLP": 30,
+                "ONDP": 16,
+                "GPO": 7
+            }
+        },
+        "regional_source": "338Canada"
+    }
+]

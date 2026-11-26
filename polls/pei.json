@@ -1,0 +1,178 @@
+[
+    {
+        "Company": "Narrative Research",
+        "respondents": 300,
+        "end_date": "2023-05-13",
+        "margin_of_error": 5.7,
+        "regions": {
+            "Provincial": {
+                "PC": 52,
+                "GRN": 25,
+                "LIB": 16,
+                "NDP": 5,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Narrative Research",
+        "respondents": 300,
+        "end_date": "2023-08-15",
+        "margin_of_error": 5.7,
+        "regions": {
+            "Provincial": {
+                "PC": 53,
+                "GRN": 22,
+                "LIB": 18,
+                "NDP": 6,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Narrative Research",
+        "respondents": 300,
+        "end_date": "2023-11-26",
+        "margin_of_error": 5.7,
+        "regions": {
+            "Provincial": {
+                "PC": 56,
+                "GRN": 18,
+                "LIB": 17,
+                "NDP": 6,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Narrative Research",
+        "respondents": 300,
+        "end_date": "2024-02-13",
+        "margin_of_error": 5.7,
+        "regions": {
+            "Provincial": {
+                "PC": 51,
+                "GRN": 28,
+                "LIB": 12,
+                "NDP": 9,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Narrative Research",
+        "respondents": 300,
+        "end_date": "2024-05-29",
+        "margin_of_error": 5.7,
+        "regions": {
+            "Provincial": {
+                "PC": 42,
+                "GRN": 33,
+                "LIB": 15,
+                "NDP": 7,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Narrative Research",
+        "respondents": 300,
+        "end_date": "2024-08-16",
+        "margin_of_error": 5.7,
+        "regions": {
+            "Provincial": {
+                "PC": 45,
+                "GRN": 32,
+                "LIB": 22,
+                "NDP": 2,
+                "OTH": 0
+            }
+        }
+    },
+    {
+        "Company": "Narrative Research",
+        "respondents": 300,
+        "end_date": "2024-11-19",
+        "margin_of_error": 5.7,
+        "regions": {
+            "Provincial": {
+                "PC": 48,
+                "GRN": 24,
+                "LIB": 19,
+                "NDP": 8,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Narrative Research",
+        "respondents": 1000,
+        "end_date": "2025-08-29",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 39,
+                "GRN": 18,
+                "LIB": 38,
+                "NDP": 5
+            }
+        }
+    },
+    {
+        "Company": "Narrative Research",
+        "respondents": 176,
+        "end_date": "2026-03-11",
+        "margin_of_error": 7.4,
+        "regions": {
+            "Provincial": {
+                "PC": 25,
+                "GRN": 41,
+                "LIB": 26,
+                "NDP": 7
+            }
+        }
+    },
+    {
+        "Company": "MQO Research",
+        "respondents": 443,
+        "end_date": "2026-04-23",
+        "margin_of_error": 4.7,
+        "regions": {
+            "Provincial": {
+                "PC": 30,
+                "GRN": 26,
+                "LIB": 36,
+                "NDP": 8,
+                "OTH": 0
+            }
+        }
+    },
+    {
+        "Company": "Narrative Research",
+        "respondents": 147,
+        "end_date": "2026-06-17",
+        "margin_of_error": 8.1,
+        "regions": {
+            "Provincial": {
+                "PC": 18,
+                "GRN": 54,
+                "LIB": 26,
+                "NDP": 3
+            }
+        }
+    },
+    {
+        "Company": "Narrative Research",
+        "respondents": 150,
+        "end_date": "2026-09-28",
+        "margin_of_error": 8,
+        "regions": {
+            "Provincial": {
+                "PC": 20,
+                "GRN": 46,
+                "LIB": 24,
+                "NDP": 9
+            }
+        }
+    }
+]

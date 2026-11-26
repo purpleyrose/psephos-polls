@@ -1,0 +1,2182 @@
+[
+    {
+        "Company": "Capitol Weekly",
+        "respondents": 681,
+        "end_date": "2025-02-07",
+        "margin_of_error": 3.8,
+        "regions": {
+            "California": {
+                "Kamala Harris": 15,
+                "Gavin Newsom": 27,
+                "Pete Buttigieg": 15,
+                "Josh Shapiro": 6,
+                "Gretchen Whitmer": 6,
+                "Other": 30
+            }
+        }
+    },
+    {
+        "Company": "Capitol Weekly",
+        "respondents": 1122,
+        "end_date": "2025-05-30",
+        "margin_of_error": 2.9,
+        "regions": {
+            "California": {
+                "Kamala Harris": 15.3,
+                "Gavin Newsom": 17.2,
+                "Pete Buttigieg": 7.3,
+                "Alexandria Ocasio-Cortez": 9.9,
+                "Josh Shapiro": 6.3,
+                "Gretchen Whitmer": 5.5,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Victory Insights",
+        "respondents": 600,
+        "end_date": "2025-06-10",
+        "margin_of_error": 4,
+        "regions": {
+            "Florida": {
+                "Gavin Newsom": 12,
+                "Pete Buttigieg": 23,
+                "Alexandria Ocasio-Cortez": 14,
+                "Josh Shapiro": 3,
+                "Other": 17
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 421,
+        "end_date": "2025-07-30",
+        "margin_of_error": 4.8,
+        "regions": {
+            "North Carolina": {
+                "Kamala Harris": 12,
+                "Gavin Newsom": 10.2,
+                "Pete Buttigieg": 16.8,
+                "Alexandria Ocasio-Cortez": 4.1,
+                "Josh Shapiro": 3.2,
+                "Cory Booker": 5.2,
+                "Other": 24.8
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 444,
+        "end_date": "2025-08-05",
+        "margin_of_error": 4.7,
+        "regions": {
+            "California": {
+                "Kamala Harris": 11,
+                "Gavin Newsom": 23.1,
+                "Pete Buttigieg": 17.4,
+                "Alexandria Ocasio-Cortez": 9,
+                "Josh Shapiro": 4.4,
+                "Gretchen Whitmer": 1.6,
+                "Other": 15.7
+            }
+        }
+    },
+    {
+        "Company": "UC Berkeley Citrin Center/TrueDot/Politico",
+        "respondents": 807,
+        "end_date": "2025-08-12",
+        "margin_of_error": 3.4,
+        "regions": {
+            "California": {
+                "Kamala Harris": 19,
+                "Gavin Newsom": 25,
+                "Pete Buttigieg": 13,
+                "Alexandria Ocasio-Cortez": 10,
+                "Mark Kelly": 2,
+                "Josh Shapiro": 3,
+                "Gretchen Whitmer": 3,
+                "Other": 20
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 370,
+        "end_date": "2025-08-12",
+        "margin_of_error": 5.1,
+        "regions": {
+            "Texas": {
+                "Kamala Harris": 16.8,
+                "Gavin Newsom": 19.5,
+                "Pete Buttigieg": 21.6,
+                "Alexandria Ocasio-Cortez": 5.6,
+                "Other": 16.9
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 383,
+        "end_date": "2025-08-19",
+        "margin_of_error": 5,
+        "regions": {
+            "Ohio": {
+                "Kamala Harris": 6.8,
+                "Gavin Newsom": 20,
+                "Pete Buttigieg": 15.3,
+                "Alexandria Ocasio-Cortez": 8.1,
+                "Josh Shapiro": 2.8,
+                "Andy Beshear": 4.3,
+                "Other": 25.4
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 867,
+        "end_date": "2025-08-27",
+        "margin_of_error": 3.3,
+        "regions": {
+            "New Hampshire": {
+                "Kamala Harris": 6,
+                "Gavin Newsom": 23,
+                "Pete Buttigieg": 23,
+                "Alexandria Ocasio-Cortez": 7,
+                "JB Pritzker": 9,
+                "Other": 20
+            }
+        }
+    },
+    {
+        "Company": "Alaska Survey Research",
+        "respondents": 315,
+        "end_date": "2025-10-15",
+        "margin_of_error": 5.5,
+        "regions": {
+            "Alaska": {
+                "Kamala Harris": 19,
+                "Gavin Newsom": 23,
+                "Pete Buttigieg": 20,
+                "Alexandria Ocasio-Cortez": 17,
+                "JB Pritzker": 6,
+                "Tim Walz": 7,
+                "Gretchen Whitmer": 5,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 470,
+        "end_date": "2025-10-21",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Maine": {
+                "Kamala Harris": 9,
+                "Gavin Newsom": 16,
+                "Pete Buttigieg": 14,
+                "Alexandria Ocasio-Cortez": 15,
+                "JB Pritzker": 8,
+                "Cory Booker": 7,
+                "Other": 14
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 602,
+        "end_date": "2025-10-21",
+        "margin_of_error": 4,
+        "regions": {
+            "New Hampshire": {
+                "Kamala Harris": 11,
+                "Gavin Newsom": 15,
+                "Pete Buttigieg": 19,
+                "Alexandria Ocasio-Cortez": 14,
+                "Mark Kelly": 3,
+                "JB Pritzker": 6,
+                "Other": 22
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 476,
+        "end_date": "2025-10-21",
+        "margin_of_error": 4.5,
+        "regions": {
+            "Vermont": {
+                "Kamala Harris": 6,
+                "Gavin Newsom": 17,
+                "Pete Buttigieg": 16,
+                "Alexandria Ocasio-Cortez": 17,
+                "JB Pritzker": 4,
+                "Andy Beshear": 4,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 348,
+        "end_date": "2025-11-18",
+        "margin_of_error": 5.3,
+        "regions": {
+            "Nevada": {
+                "Kamala Harris": 6,
+                "Gavin Newsom": 36.9,
+                "Pete Buttigieg": 18.9,
+                "Alexandria Ocasio-Cortez": 8.9,
+                "Josh Shapiro": 3,
+                "JB Pritzker": 3.5,
+                "Andy Beshear": 3.6,
+                "Other": 4.7
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 1015,
+        "end_date": "2025-11-19",
+        "margin_of_error": 3.1,
+        "regions": {
+            "New Hampshire": {
+                "Kamala Harris": 6,
+                "Gavin Newsom": 24,
+                "Pete Buttigieg": 28,
+                "JB Pritzker": 4,
+                "Other": 19
+            }
+        }
+    },
+    {
+        "Company": "Emerson College/Nexstar Media",
+        "respondents": 567,
+        "end_date": "2025-12-02",
+        "margin_of_error": 4.1,
+        "regions": {
+            "California": {
+                "Kamala Harris": 8.8,
+                "Gavin Newsom": 35.9,
+                "Pete Buttigieg": 15.7,
+                "Alexandria Ocasio-Cortez": 13.4,
+                "Josh Shapiro": 3.4,
+                "Gretchen Whitmer": 1.7,
+                "Other": 7.4
+            }
+        }
+    },
+    {
+        "Company": "Zogby Analytics",
+        "respondents": 374,
+        "end_date": "2026-01-07",
+        "margin_of_error": 5.1,
+        "regions": {
+            "National": {
+                "Kamala Harris": 30.4,
+                "Gavin Newsom": 20.7,
+                "Pete Buttigieg": 7.6,
+                "Alexandria Ocasio-Cortez": 11,
+                "Mark Kelly": 7.3,
+                "Josh Shapiro": 6,
+                "JB Pritzker": 5.2,
+                "Other": 3.8
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1024,
+        "end_date": "2026-01-14",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Kamala Harris": 20,
+                "Gavin Newsom": 17,
+                "Pete Buttigieg": 8,
+                "Alexandria Ocasio-Cortez": 9,
+                "Mark Kelly": 7,
+                "Josh Shapiro": 2,
+                "JB Pritzker": 3,
+                "Andy Beshear": 2,
+                "Cory Booker": 3,
+                "Other": 12
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 1346,
+        "end_date": "2026-01-24",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "Kamala Harris": 31.4,
+                "Gavin Newsom": 22.2,
+                "Pete Buttigieg": 11.7,
+                "Alexandria Ocasio-Cortez": 6.4,
+                "Josh Shapiro": 6.1,
+                "Andy Beshear": 2.5,
+                "Other": 7.2
+            }
+        }
+    },
+    {
+        "Company": "Focaldata",
+        "respondents": 791,
+        "end_date": "2026-01-26",
+        "margin_of_error": 3.5,
+        "regions": {
+            "National": {
+                "Kamala Harris": 40,
+                "Gavin Newsom": 22,
+                "Pete Buttigieg": 9,
+                "Alexandria Ocasio-Cortez": 9,
+                "Jon Ossoff": 1,
+                "Mark Kelly": 6,
+                "Josh Shapiro": 4,
+                "JB Pritzker": 4,
+                "Andy Beshear": 2,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 502,
+        "end_date": "2026-01-26",
+        "margin_of_error": 4.4,
+        "regions": {
+            "National": {
+                "Kamala Harris": 21,
+                "Gavin Newsom": 27,
+                "Pete Buttigieg": 8,
+                "Alexandria Ocasio-Cortez": 9,
+                "Mark Kelly": 4,
+                "Josh Shapiro": 3,
+                "JB Pritzker": 3,
+                "Andy Beshear": 2,
+                "Cory Booker": 3,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 455,
+        "end_date": "2026-01-27",
+        "margin_of_error": 4.6,
+        "regions": {
+            "National": {
+                "Kamala Harris": 27,
+                "Gavin Newsom": 14,
+                "Pete Buttigieg": 8,
+                "Alexandria Ocasio-Cortez": 7,
+                "Josh Shapiro": 4,
+                "JB Pritzker": 2,
+                "Cory Booker": 3,
+                "Other": 17
+            }
+        }
+    },
+    {
+        "Company": "Harvard CAPS/Harris",
+        "respondents": 2000,
+        "end_date": "2026-01-29",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "Kamala Harris": 39,
+                "Gavin Newsom": 30,
+                "Alexandria Ocasio-Cortez": 12,
+                "Josh Shapiro": 9,
+                "JB Pritzker": 7,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "I&I/TIPP",
+        "respondents": 527,
+        "end_date": "2026-01-29",
+        "margin_of_error": 4.3,
+        "regions": {
+            "National": {
+                "Kamala Harris": 38,
+                "Gavin Newsom": 13,
+                "Pete Buttigieg": 5,
+                "Alexandria Ocasio-Cortez": 2,
+                "Jon Ossoff": 2,
+                "Mark Kelly": 3,
+                "Josh Shapiro": 4,
+                "JB Pritzker": 3,
+                "Andy Beshear": 2,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "Focaldata",
+        "respondents": 438,
+        "end_date": "2026-02-10",
+        "margin_of_error": 4.7,
+        "regions": {
+            "National": {
+                "Kamala Harris": 39,
+                "Gavin Newsom": 21,
+                "Pete Buttigieg": 7,
+                "Alexandria Ocasio-Cortez": 10,
+                "Jon Ossoff": 1,
+                "Mark Kelly": 6,
+                "Josh Shapiro": 7,
+                "JB Pritzker": 3,
+                "Andy Beshear": 1,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Yahoo/YouGov",
+        "respondents": 1704,
+        "end_date": "2026-02-12",
+        "margin_of_error": 2.4,
+        "regions": {
+            "National": {
+                "Kamala Harris": 18,
+                "Gavin Newsom": 19,
+                "Pete Buttigieg": 13,
+                "Alexandria Ocasio-Cortez": 12,
+                "Mark Kelly": 9,
+                "JB Pritzker": 6,
+                "Cory Booker": 3,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Manhattan Institute",
+        "respondents": 1782,
+        "end_date": "2026-02-15",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "Kamala Harris": 23,
+                "Gavin Newsom": 20,
+                "Pete Buttigieg": 8,
+                "Alexandria Ocasio-Cortez": 7,
+                "Jon Ossoff": 1,
+                "Mark Kelly": 4,
+                "Josh Shapiro": 5,
+                "JB Pritzker": 2,
+                "Andy Beshear": 2,
+                "Cory Booker": 2,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 635,
+        "end_date": "2026-02-16",
+        "margin_of_error": 3.9,
+        "regions": {
+            "New Hampshire": {
+                "Kamala Harris": 10,
+                "Gavin Newsom": 15,
+                "Pete Buttigieg": 20,
+                "Alexandria Ocasio-Cortez": 15,
+                "Mark Kelly": 10,
+                "JB Pritzker": 5,
+                "Other": 17
+            }
+        }
+    },
+    {
+        "Company": "BGSU/YouGov",
+        "respondents": 556,
+        "end_date": "2026-02-18",
+        "margin_of_error": 4.2,
+        "regions": {
+            "National": {
+                "Kamala Harris": 18,
+                "Gavin Newsom": 21,
+                "Pete Buttigieg": 11,
+                "Alexandria Ocasio-Cortez": 11,
+                "Mark Kelly": 7,
+                "Josh Shapiro": 3,
+                "JB Pritzker": 6,
+                "Andy Beshear": 3,
+                "Cory Booker": 2,
+                "Other": 18
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 438,
+        "end_date": "2026-02-22",
+        "margin_of_error": 4.7,
+        "regions": {
+            "National": {
+                "Kamala Harris": 12.8,
+                "Gavin Newsom": 19.6,
+                "Pete Buttigieg": 15.7,
+                "Alexandria Ocasio-Cortez": 9.1,
+                "Josh Shapiro": 7,
+                "JB Pritzker": 2.7,
+                "Andy Beshear": 5.1,
+                "Other": 4.6
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 498,
+        "end_date": "2026-02-23",
+        "margin_of_error": 4.4,
+        "regions": {
+            "National": {
+                "Kamala Harris": 18,
+                "Gavin Newsom": 24,
+                "Pete Buttigieg": 8,
+                "Alexandria Ocasio-Cortez": 9,
+                "Jon Ossoff": 1,
+                "Mark Kelly": 4,
+                "Josh Shapiro": 4,
+                "JB Pritzker": 4,
+                "Andy Beshear": 2,
+                "Cory Booker": 3,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "Harvard CAPS/Harris",
+        "respondents": 1999,
+        "end_date": "2026-02-26",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "Kamala Harris": 39,
+                "Gavin Newsom": 24,
+                "Alexandria Ocasio-Cortez": 14,
+                "Josh Shapiro": 10,
+                "JB Pritzker": 6,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "Daily Mail/J.L. Partners",
+        "respondents": 1095,
+        "end_date": "2026-02-27",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "Kamala Harris": 23,
+                "Gavin Newsom": 19,
+                "Pete Buttigieg": 10,
+                "Alexandria Ocasio-Cortez": 7,
+                "Jon Ossoff": 1,
+                "Mark Kelly": 5,
+                "Josh Shapiro": 5,
+                "JB Pritzker": 4,
+                "Andy Beshear": 2,
+                "Cory Booker": 5,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "UC Berkeley Citrin Center/TrueDot/Politico",
+        "respondents": 702,
+        "end_date": "2026-03-03",
+        "margin_of_error": 3.7,
+        "regions": {
+            "California": {
+                "Kamala Harris": 14,
+                "Gavin Newsom": 28,
+                "Pete Buttigieg": 11,
+                "Alexandria Ocasio-Cortez": 12,
+                "Mark Kelly": 5,
+                "Josh Shapiro": 4,
+                "Gretchen Whitmer": 1,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "The Center Square/Noble Predictive Insights",
+        "respondents": 1152,
+        "end_date": "2026-03-05",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "Kamala Harris": 31,
+                "Gavin Newsom": 16,
+                "Pete Buttigieg": 7,
+                "Alexandria Ocasio-Cortez": 6,
+                "Mark Kelly": 4,
+                "Josh Shapiro": 5,
+                "JB Pritzker": 2,
+                "Andy Beshear": 2,
+                "Cory Booker": 3,
+                "Other": 12
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 456,
+        "end_date": "2026-03-09",
+        "margin_of_error": 4.6,
+        "regions": {
+            "National": {
+                "Kamala Harris": 20,
+                "Gavin Newsom": 19,
+                "Pete Buttigieg": 9,
+                "Alexandria Ocasio-Cortez": 11,
+                "Josh Shapiro": 5,
+                "JB Pritzker": 2,
+                "Cory Booker": 2,
+                "Other": 16
+            }
+        }
+    },
+    {
+        "Company": "Yale Youth Poll",
+        "respondents": 1754,
+        "end_date": "2026-03-09",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "Kamala Harris": 19.7,
+                "Gavin Newsom": 19.1,
+                "Pete Buttigieg": 13.9,
+                "Alexandria Ocasio-Cortez": 12.7,
+                "Jon Ossoff": 1.4,
+                "Mark Kelly": 6.7,
+                "Josh Shapiro": 3.5,
+                "JB Pritzker": 3.5,
+                "Andy Beshear": 2.4,
+                "Cory Booker": 2.2,
+                "Other": 14.9
+            }
+        }
+    },
+    {
+        "Company": "Focaldata",
+        "respondents": 672,
+        "end_date": "2026-03-10",
+        "margin_of_error": 3.8,
+        "regions": {
+            "National": {
+                "Kamala Harris": 39,
+                "Gavin Newsom": 22,
+                "Pete Buttigieg": 8,
+                "Alexandria Ocasio-Cortez": 11,
+                "Jon Ossoff": 2,
+                "Mark Kelly": 4,
+                "Josh Shapiro": 6,
+                "JB Pritzker": 4,
+                "Andy Beshear": 2,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "UC Berkeley IGS/LA Times",
+        "respondents": 2317,
+        "end_date": "2026-03-15",
+        "margin_of_error": 2,
+        "regions": {
+            "California": {
+                "Kamala Harris": 9,
+                "Gavin Newsom": 26,
+                "Pete Buttigieg": 11,
+                "Alexandria Ocasio-Cortez": 14,
+                "Mark Kelly": 7,
+                "Josh Shapiro": 2,
+                "Gretchen Whitmer": 2,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 513,
+        "end_date": "2026-03-16",
+        "margin_of_error": 4.3,
+        "regions": {
+            "National": {
+                "Kamala Harris": 21,
+                "Gavin Newsom": 19,
+                "Pete Buttigieg": 9,
+                "Alexandria Ocasio-Cortez": 11,
+                "Jon Ossoff": 1,
+                "Mark Kelly": 4,
+                "Josh Shapiro": 5,
+                "JB Pritzker": 2,
+                "Andy Beshear": 3,
+                "Cory Booker": 4,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 690,
+        "end_date": "2026-03-18",
+        "margin_of_error": 3.7,
+        "regions": {
+            "New Hampshire": {
+                "Kamala Harris": 6,
+                "Gavin Newsom": 15,
+                "Pete Buttigieg": 29,
+                "Alexandria Ocasio-Cortez": 10,
+                "JB Pritzker": 5,
+                "Other": 20
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 523,
+        "end_date": "2026-03-23",
+        "margin_of_error": 4.3,
+        "regions": {
+            "New Hampshire": {
+                "Kamala Harris": 8.4,
+                "Gavin Newsom": 11.6,
+                "Pete Buttigieg": 19.7,
+                "Alexandria Ocasio-Cortez": 11.8,
+                "Mark Kelly": 10.1,
+                "JB Pritzker": 5.1,
+                "Other": 9.6
+            }
+        }
+    },
+    {
+        "Company": "Harvard CAPS/Harris",
+        "respondents": 2009,
+        "end_date": "2026-03-26",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "Kamala Harris": 41,
+                "Gavin Newsom": 26,
+                "Alexandria Ocasio-Cortez": 8,
+                "Josh Shapiro": 10,
+                "JB Pritzker": 7,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 968,
+        "end_date": "2026-04-13",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Kamala Harris": 24,
+                "Gavin Newsom": 12,
+                "Pete Buttigieg": 9,
+                "Alexandria Ocasio-Cortez": 9,
+                "Mark Kelly": 5,
+                "Josh Shapiro": 4,
+                "JB Pritzker": 3,
+                "Andy Beshear": 2,
+                "Cory Booker": 2,
+                "Other": 15
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 457,
+        "end_date": "2026-04-15",
+        "margin_of_error": 4.6,
+        "regions": {
+            "National": {
+                "Kamala Harris": 29,
+                "Gavin Newsom": 15,
+                "Pete Buttigieg": 10,
+                "Alexandria Ocasio-Cortez": 4,
+                "Josh Shapiro": 4,
+                "JB Pritzker": 3,
+                "Cory Booker": 4,
+                "Other": 17
+            }
+        }
+    },
+    {
+        "Company": "Glengariff Group",
+        "respondents": 500,
+        "end_date": "2026-04-19",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Michigan": {
+                "Kamala Harris": 14.6,
+                "Gavin Newsom": 15.2,
+                "Pete Buttigieg": 17,
+                "Alexandria Ocasio-Cortez": 6.3,
+                "Mark Kelly": 8.3,
+                "Gretchen Whitmer": 20.9,
+                "Other": 7.2
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 525,
+        "end_date": "2026-04-20",
+        "margin_of_error": 4.3,
+        "regions": {
+            "National": {
+                "Kamala Harris": 22,
+                "Gavin Newsom": 21,
+                "Pete Buttigieg": 12,
+                "Alexandria Ocasio-Cortez": 10,
+                "Jon Ossoff": 2,
+                "Mark Kelly": 3,
+                "Josh Shapiro": 5,
+                "JB Pritzker": 3,
+                "Andy Beshear": 2,
+                "Cory Booker": 4,
+                "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "Verasight",
+        "respondents": 864,
+        "end_date": "2026-04-23",
+        "margin_of_error": 3.3,
+        "regions": {
+            "National": {
+                "Kamala Harris": 22,
+                "Gavin Newsom": 15,
+                "Pete Buttigieg": 12,
+                "Alexandria Ocasio-Cortez": 13,
+                "Mark Kelly": 6,
+                "Josh Shapiro": 4,
+                "JB Pritzker": 2,
+                "Cory Booker": 4,
+                "Other": 15
+            }
+        }
+    },
+    {
+        "Company": "Harvard CAPS/Harris",
+        "respondents": 2745,
+        "end_date": "2026-04-26",
+        "margin_of_error": 1.9,
+        "regions": {
+            "National": {
+                "Kamala Harris": 50,
+                "Gavin Newsom": 22,
+                "Alexandria Ocasio-Cortez": 8,
+                "Josh Shapiro": 9,
+                "JB Pritzker": 6,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Focaldata/Financial Times",
+        "respondents": 1339,
+        "end_date": "2026-05-05",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "Kamala Harris": 38,
+                "Gavin Newsom": 16,
+                "Pete Buttigieg": 9,
+                "Alexandria Ocasio-Cortez": 9,
+                "Jon Ossoff": 1,
+                "Mark Kelly": 6,
+                "Josh Shapiro": 5,
+                "JB Pritzker": 3,
+                "Andy Beshear": 2,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "AtlasIntel",
+        "respondents": 2069,
+        "end_date": "2026-05-07",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "Kamala Harris": 12.9,
+                "Gavin Newsom": 21.2,
+                "Pete Buttigieg": 22.4,
+                "Alexandria Ocasio-Cortez": 26,
+                "Josh Shapiro": 2.4,
+                "Andy Beshear": 4.1,
+                "Cory Booker": 3.9,
+                "Other": 7.1
+            }
+        }
+    },
+    {
+        "Company": "Lake Research Partners",
+        "respondents": 800,
+        "end_date": "2026-05-11",
+        "margin_of_error": 3.5,
+        "regions": {
+            "National": {
+                "Kamala Harris": 26,
+                "Gavin Newsom": 17,
+                "Pete Buttigieg": 16,
+                "Alexandria Ocasio-Cortez": 10,
+                "Mark Kelly": 8,
+                "Josh Shapiro": 7,
+                "JB Pritzker": 4,
+                "Andy Beshear": 3,
+                "Cory Booker": 5,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 501,
+        "end_date": "2026-05-18",
+        "margin_of_error": 4.4,
+        "regions": {
+            "National": {
+                "Kamala Harris": 23,
+                "Gavin Newsom": 17,
+                "Pete Buttigieg": 10,
+                "Alexandria Ocasio-Cortez": 11,
+                "Jon Ossoff": 1,
+                "Mark Kelly": 6,
+                "Josh Shapiro": 5,
+                "JB Pritzker": 4,
+                "Andy Beshear": 2,
+                "Cory Booker": 3,
+                "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 459,
+        "end_date": "2026-05-18",
+        "margin_of_error": 4.6,
+        "regions": {
+            "National": {
+                "Kamala Harris": 28,
+                "Gavin Newsom": 16,
+                "Pete Buttigieg": 9,
+                "Alexandria Ocasio-Cortez": 7,
+                "Josh Shapiro": 6,
+                "JB Pritzker": 2,
+                "Cory Booker": 5,
+                "Other": 12
+            }
+        }
+    },
+    {
+        "Company": "Overton Insights",
+        "respondents": 1337,
+        "end_date": "2026-05-20",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "Kamala Harris": 9,
+                "Gavin Newsom": 13,
+                "Pete Buttigieg": 16,
+                "Alexandria Ocasio-Cortez": 12,
+                "Mark Kelly": 4,
+                "Josh Shapiro": 8,
+                "JB Pritzker": 1,
+                "Andy Beshear": 3,
+                "Cory Booker": 7,
+                "Other": 13
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 485,
+        "end_date": "2026-05-25",
+        "margin_of_error": 4.4,
+        "regions": {
+            "National": {
+                "Kamala Harris": 9.9,
+                "Gavin Newsom": 15.9,
+                "Pete Buttigieg": 17.9,
+                "Alexandria Ocasio-Cortez": 11.1,
+                "Josh Shapiro": 10,
+                "JB Pritzker": 4.4,
+                "Andy Beshear": 8.5,
+                "Other": 4.8
+            }
+        }
+    },
+    {
+        "Company": "I&I/TIPP",
+        "respondents": 593,
+        "end_date": "2026-05-28",
+        "margin_of_error": 4,
+        "regions": {
+            "National": {
+                "Kamala Harris": 31,
+                "Gavin Newsom": 14,
+                "Pete Buttigieg": 6,
+                "Alexandria Ocasio-Cortez": 5,
+                "Jon Ossoff": 1,
+                "Mark Kelly": 4,
+                "Josh Shapiro": 6,
+                "JB Pritzker": 3,
+                "Andy Beshear": 2,
+                "Cory Booker": 4,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "Harvard CAPS/Harris",
+        "respondents": 1725,
+        "end_date": "2026-05-31",
+        "margin_of_error": 2.4,
+        "regions": {
+            "National": {
+                "Kamala Harris": 44,
+                "Gavin Newsom": 26,
+                "Alexandria Ocasio-Cortez": 8,
+                "Josh Shapiro": 10,
+                "JB Pritzker": 7,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Focaldata/Financial Times",
+        "respondents": 646,
+        "end_date": "2026-06-01",
+        "margin_of_error": 3.9,
+        "regions": {
+            "National": {
+                "Kamala Harris": 37,
+                "Gavin Newsom": 17,
+                "Pete Buttigieg": 8,
+                "Alexandria Ocasio-Cortez": 7,
+                "Jon Ossoff": 2,
+                "Mark Kelly": 5,
+                "Josh Shapiro": 3,
+                "JB Pritzker": 2,
+                "Andy Beshear": 3,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 515,
+        "end_date": "2026-06-14",
+        "margin_of_error": 4.3,
+        "regions": {
+            "National": {
+                "Kamala Harris": 20,
+                "Gavin Newsom": 14,
+                "Pete Buttigieg": 14,
+                "Alexandria Ocasio-Cortez": 12,
+                "Jon Ossoff": 2,
+                "Mark Kelly": 4,
+                "Josh Shapiro": 6,
+                "JB Pritzker": 3,
+                "Andy Beshear": 2,
+                "Cory Booker": 3,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 464,
+        "end_date": "2026-06-23",
+        "margin_of_error": 4.5,
+        "regions": {
+            "National": {
+                "Kamala Harris": 26,
+                "Gavin Newsom": 16,
+                "Pete Buttigieg": 8,
+                "Alexandria Ocasio-Cortez": 9,
+                "Mark Kelly": 3,
+                "Josh Shapiro": 5,
+                "JB Pritzker": 5,
+                "Cory Booker": 5,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 810,
+        "end_date": "2026-06-25",
+        "margin_of_error": 3.4,
+        "regions": {
+            "New Hampshire": {
+                "Kamala Harris": 4,
+                "Gavin Newsom": 11,
+                "Pete Buttigieg": 29,
+                "Alexandria Ocasio-Cortez": 17,
+                "Jon Ossoff": 2,
+                "Mark Kelly": 1,
+                "JB Pritzker": 3,
+                "Other": 18
+            }
+        }
+    },
+    {
+        "Company": "Daily Mail/J.L. Partners",
+        "respondents": 1040,
+        "end_date": "2026-06-26",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "Kamala Harris": 29,
+                "Gavin Newsom": 15,
+                "Pete Buttigieg": 11,
+                "Alexandria Ocasio-Cortez": 6,
+                "Jon Ossoff": 2,
+                "Mark Kelly": 5,
+                "Josh Shapiro": 4,
+                "JB Pritzker": 3,
+                "Andy Beshear": 3,
+                "Cory Booker": 4,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 1256,
+        "end_date": "2026-06-28",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "Kamala Harris": 28.8,
+                "Gavin Newsom": 15.6,
+                "Pete Buttigieg": 9.5,
+                "Alexandria Ocasio-Cortez": 8.3,
+                "Jon Ossoff": 3.5,
+                "Mark Kelly": 6.4,
+                "Josh Shapiro": 6.9,
+                "Andy Beshear": 2.2,
+                "Other": 7.1
+            }
+        }
+    },
+    {
+        "Company": "Focaldata/Financial Times",
+        "respondents": 755,
+        "end_date": "2026-06-30",
+        "margin_of_error": 3.6,
+        "regions": {
+            "National": {
+                "Kamala Harris": 33,
+                "Gavin Newsom": 15,
+                "Pete Buttigieg": 8,
+                "Alexandria Ocasio-Cortez": 9,
+                "Jon Ossoff": 2,
+                "Mark Kelly": 5,
+                "Josh Shapiro": 7,
+                "JB Pritzker": 3,
+                "Andy Beshear": 2,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Zogby Analytics",
+        "respondents": 391,
+        "end_date": "2026-07-04",
+        "margin_of_error": 5,
+        "regions": {
+            "National": {
+                "Kamala Harris": 37.5,
+                "Gavin Newsom": 19.1,
+                "Pete Buttigieg": 9.2,
+                "Alexandria Ocasio-Cortez": 12.3,
+                "Mark Kelly": 5.9,
+                "Josh Shapiro": 7,
+                "JB Pritzker": 5.3,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Manhattan Institute",
+        "respondents": 1121,
+        "end_date": "2026-07-06",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "Kamala Harris": 19,
+                "Gavin Newsom": 15,
+                "Pete Buttigieg": 13,
+                "Alexandria Ocasio-Cortez": 12,
+                "Jon Ossoff": 3,
+                "Mark Kelly": 6,
+                "Josh Shapiro": 4,
+                "JB Pritzker": 1,
+                "Andy Beshear": 2,
+                "Cory Booker": 3,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights",
+        "respondents": 503,
+        "end_date": "2026-07-07",
+        "margin_of_error": 4.4,
+        "regions": {
+            "National": {
+                "Kamala Harris": 35.3,
+                "Gavin Newsom": 17.7,
+                "Pete Buttigieg": 12.9,
+                "Alexandria Ocasio-Cortez": 11.1,
+                "Josh Shapiro": 7.1,
+                "Other": 16
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 485,
+        "end_date": "2026-07-10",
+        "margin_of_error": 4.4,
+        "regions": {
+            "National": {
+                "Kamala Harris": 17,
+                "Gavin Newsom": 13,
+                "Pete Buttigieg": 9,
+                "Alexandria Ocasio-Cortez": 10,
+                "Jon Ossoff": 3,
+                "Mark Kelly": 3,
+                "Josh Shapiro": 1,
+                "JB Pritzker": 3,
+                "Andy Beshear": 2,
+                "Cory Booker": 2,
+                "Other": 17
+            }
+        }
+    },
+    {
+        "Company": "Glengariff Group/WDIV/Detroit News",
+        "respondents": 500,
+        "end_date": "2026-07-11",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Michigan": {
+                "Kamala Harris": 25.1,
+                "Gavin Newsom": 10.1,
+                "Pete Buttigieg": 19.4,
+                "Alexandria Ocasio-Cortez": 11.5,
+                "Mark Kelly": 8.3,
+                "Cory Booker": 8.3,
+                "Other": 9.8
+            }
+        }
+    },
+    {
+        "Company": "Harvard CAPS/Harris",
+        "respondents": 1776,
+        "end_date": "2026-07-12",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "Kamala Harris": 37,
+                "Gavin Newsom": 24,
+                "Pete Buttigieg": 10,
+                "Alexandria Ocasio-Cortez": 9,
+                "Josh Shapiro": 9,
+                "JB Pritzker": 5,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 496,
+        "end_date": "2026-07-13",
+        "margin_of_error": 4.4,
+        "regions": {
+            "National": {
+                "Kamala Harris": 21,
+                "Gavin Newsom": 14,
+                "Pete Buttigieg": 13,
+                "Alexandria Ocasio-Cortez": 9,
+                "Jon Ossoff": 3,
+                "Mark Kelly": 4,
+                "Josh Shapiro": 7,
+                "JB Pritzker": 3,
+                "Andy Beshear": 3,
+                "Cory Booker": 2,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Daily Mail/J.L. Partners",
+        "respondents": 516,
+        "end_date": "2026-07-20",
+        "margin_of_error": 4.3,
+        "regions": {
+            "National": {
+                "Kamala Harris": 31,
+                "Gavin Newsom": 14,
+                "Pete Buttigieg": 9,
+                "Alexandria Ocasio-Cortez": 7,
+                "Jon Ossoff": 4,
+                "Mark Kelly": 3,
+                "Josh Shapiro": 5,
+                "JB Pritzker": 3,
+                "Andy Beshear": 2,
+                "Cory Booker": 3,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 574,
+        "end_date": "2026-07-20",
+        "margin_of_error": 4.1,
+        "regions": {
+            "National": {
+                "Kamala Harris": 8.1,
+                "Gavin Newsom": 16.9,
+                "Pete Buttigieg": 18.8,
+                "Alexandria Ocasio-Cortez": 12.5,
+                "Jon Ossoff": 12.6,
+                "Josh Shapiro": 5,
+                "JB Pritzker": 2.7,
+                "Andy Beshear": 6.7,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 648,
+        "end_date": "2026-07-20",
+        "margin_of_error": 3.8,
+        "regions": {
+            "New Hampshire": {
+                "Kamala Harris": 5,
+                "Gavin Newsom": 8,
+                "Pete Buttigieg": 21,
+                "Alexandria Ocasio-Cortez": 22,
+                "Jon Ossoff": 2,
+                "Mark Kelly": 9,
+                "JB Pritzker": 1,
+                "Other": 14
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 472,
+        "end_date": "2026-07-21",
+        "margin_of_error": 4.5,
+        "regions": {
+            "National": {
+                "Kamala Harris": 28,
+                "Gavin Newsom": 17,
+                "Pete Buttigieg": 8,
+                "Alexandria Ocasio-Cortez": 10,
+                "Mark Kelly": 7,
+                "Josh Shapiro": 4,
+                "JB Pritzker": 3,
+                "Cory Booker": 2,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 1338,
+        "end_date": "2026-07-29",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "Kamala Harris": 29.7,
+                "Gavin Newsom": 14.3,
+                "Pete Buttigieg": 7.4,
+                "Alexandria Ocasio-Cortez": 8.6,
+                "Jon Ossoff": 6.2,
+                "Mark Kelly": 5,
+                "Josh Shapiro": 6.5,
+                "Andy Beshear": 4,
+                "Other": 6.2
+            }
+        }
+    },
+    {
+        "Company": "Focaldata/Financial Times",
+        "respondents": 616,
+        "end_date": "2026-08-11",
+        "margin_of_error": 3.9,
+        "regions": {
+            "National": {
+                "Kamala Harris": 26,
+                "Gavin Newsom": 15,
+                "Pete Buttigieg": 13,
+                "Alexandria Ocasio-Cortez": 9,
+                "Jon Ossoff": 5,
+                "Mark Kelly": 6,
+                "Josh Shapiro": 8,
+                "Andy Beshear": 1,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "The Center Square/Noble Predictive Insights",
+        "respondents": 930,
+        "end_date": "2026-08-16",
+        "margin_of_error": 3.2,
+        "regions": {
+            "National": {
+                "Kamala Harris": 28,
+                "Gavin Newsom": 14,
+                "Pete Buttigieg": 12,
+                "Alexandria Ocasio-Cortez": 7,
+                "Mark Kelly": 5,
+                "Josh Shapiro": 5,
+                "JB Pritzker": 3,
+                "Andy Beshear": 3,
+                "Cory Booker": 3,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "Suffolk University/Boston Globe",
+        "respondents": 500,
+        "end_date": "2026-08-16",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Massachusetts": {
+                "Kamala Harris": 9.8,
+                "Gavin Newsom": 11.8,
+                "Pete Buttigieg": 21,
+                "Alexandria Ocasio-Cortez": 14.2,
+                "Mark Kelly": 7.6,
+                "Josh Shapiro": 7.4,
+                "Other": 13.6
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 483,
+        "end_date": "2026-08-17",
+        "margin_of_error": 4.5,
+        "regions": {
+            "National": {
+                "Kamala Harris": 18,
+                "Gavin Newsom": 12,
+                "Pete Buttigieg": 13,
+                "Alexandria Ocasio-Cortez": 11,
+                "Jon Ossoff": 5,
+                "Mark Kelly": 7,
+                "Josh Shapiro": 6,
+                "JB Pritzker": 3,
+                "Andy Beshear": 2,
+                "Cory Booker": 3,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 733,
+        "end_date": "2026-08-18",
+        "margin_of_error": 3.6,
+        "regions": {
+            "New Hampshire": {
+                "Kamala Harris": 3,
+                "Gavin Newsom": 7,
+                "Pete Buttigieg": 25,
+                "Alexandria Ocasio-Cortez": 17,
+                "Jon Ossoff": 12,
+                "Mark Kelly": 12,
+                "JB Pritzker": 2,
+                "Other": 11
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 474,
+        "end_date": "2026-08-24",
+        "margin_of_error": 4.5,
+        "regions": {
+            "National": {
+                "Kamala Harris": 29,
+                "Gavin Newsom": 16,
+                "Pete Buttigieg": 10,
+                "Alexandria Ocasio-Cortez": 9,
+                "Mark Kelly": 7,
+                "Josh Shapiro": 6,
+                "JB Pritzker": 3,
+                "Cory Booker": 3,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Targoz Market Research",
+        "respondents": 385,
+        "end_date": "2026-08-26",
+        "margin_of_error": 5,
+        "regions": {
+            "Tennessee": {
+                "Kamala Harris": 30,
+                "Gavin Newsom": 18,
+                "Pete Buttigieg": 11,
+                "Alexandria Ocasio-Cortez": 10,
+                "Jon Ossoff": 6,
+                "Mark Kelly": 8,
+                "Josh Shapiro": 2
+            }
+        }
+    },
+    {
+        "Company": "Overton Insights",
+        "respondents": 371,
+        "end_date": "2026-08-26",
+        "margin_of_error": 5.1,
+        "regions": {
+            "Texas": {
+                "Kamala Harris": 28.4,
+                "Gavin Newsom": 11.5,
+                "Pete Buttigieg": 14.2,
+                "Alexandria Ocasio-Cortez": 10.6,
+                "Jon Ossoff": 11.6,
+                "Mark Kelly": 9.4,
+                "Other": 5.5
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights",
+        "respondents": 515,
+        "end_date": "2026-08-28",
+        "margin_of_error": 4.3,
+        "regions": {
+            "National": {
+                "Kamala Harris": 8.1,
+                "Gavin Newsom": 7.1,
+                "Pete Buttigieg": 25.7,
+                "Alexandria Ocasio-Cortez": 15.3,
+                "Jon Ossoff": 21.3,
+                "Other": 3.1
+            }
+        }
+    },
+    {
+        "Company": "Harvard CAPS/Harris",
+        "respondents": 2100,
+        "end_date": "2026-08-30",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Kamala Harris": 42,
+                "Gavin Newsom": 18,
+                "Pete Buttigieg": 9,
+                "Alexandria Ocasio-Cortez": 9,
+                "Jon Ossoff": 7,
+                "Josh Shapiro": 7,
+                "JB Pritzker": 4,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "BGSU/YouGov",
+        "respondents": 566,
+        "end_date": "2026-09-01",
+        "margin_of_error": 4.1,
+        "regions": {
+            "National": {
+                "Kamala Harris": 17,
+                "Gavin Newsom": 14,
+                "Pete Buttigieg": 16,
+                "Alexandria Ocasio-Cortez": 14,
+                "Mark Kelly": 10,
+                "Josh Shapiro": 3,
+                "JB Pritzker": 2,
+                "Andy Beshear": 3,
+                "Cory Booker": 4,
+                "Other": 26
+            }
+        }
+    },
+    {
+        "Company": "Focaldata/Financial Times",
+        "respondents": 614,
+        "end_date": "2026-09-02",
+        "margin_of_error": 4,
+        "regions": {
+            "National": {
+                "Kamala Harris": 29,
+                "Gavin Newsom": 14,
+                "Pete Buttigieg": 9,
+                "Alexandria Ocasio-Cortez": 11,
+                "Jon Ossoff": 7,
+                "Mark Kelly": 6,
+                "Josh Shapiro": 8,
+                "Andy Beshear": 3,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Liberal Currents/Center for Strategic Politics",
+        "respondents": 683,
+        "end_date": "2026-09-10",
+        "margin_of_error": 3.7,
+        "regions": {
+            "National": {
+                "Kamala Harris": 25,
+                "Gavin Newsom": 15,
+                "Pete Buttigieg": 13,
+                "Alexandria Ocasio-Cortez": 8,
+                "Jon Ossoff": 10,
+                "Mark Kelly": 9,
+                "Josh Shapiro": 6,
+                "JB Pritzker": 4,
+                "Andy Beshear": 3,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "Veteran Action/The Honest Poll",
+        "respondents": 626,
+        "end_date": "2026-09-13",
+        "margin_of_error": 3.9,
+        "regions": {
+            "National": {
+                "Kamala Harris": 32,
+                "Gavin Newsom": 21,
+                "Pete Buttigieg": 13,
+                "Alexandria Ocasio-Cortez": 9,
+                "Jon Ossoff": 6,
+                "Josh Shapiro": 5,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 1329,
+        "end_date": "2026-09-15",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "Kamala Harris": 26.7,
+                "Gavin Newsom": 16.1,
+                "Pete Buttigieg": 10.3,
+                "Alexandria Ocasio-Cortez": 10.3,
+                "Jon Ossoff": 6.4,
+                "Mark Kelly": 5.4,
+                "Josh Shapiro": 5.5,
+                "Andy Beshear": 3.5,
+                "Other": 5.3
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 491,
+        "end_date": "2026-09-21",
+        "margin_of_error": 4.4,
+        "regions": {
+            "National": {
+                "Kamala Harris": 24,
+                "Gavin Newsom": 14,
+                "Pete Buttigieg": 10,
+                "Alexandria Ocasio-Cortez": 7,
+                "Jon Ossoff": 8,
+                "Mark Kelly": 7,
+                "Josh Shapiro": 3,
+                "JB Pritzker": 2,
+                "Andy Beshear": 2,
+                "Cory Booker": 3,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 463,
+        "end_date": "2026-09-22",
+        "margin_of_error": 4.6,
+        "regions": {
+            "National": {
+                "Kamala Harris": 29,
+                "Gavin Newsom": 12,
+                "Pete Buttigieg": 9,
+                "Alexandria Ocasio-Cortez": 8,
+                "Mark Kelly": 8,
+                "Josh Shapiro": 5,
+                "JB Pritzker": 2,
+                "Cory Booker": 4,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 313,
+        "end_date": "2026-09-23",
+        "margin_of_error": 5.5,
+        "regions": {
+            "Georgia": {
+                "Kamala Harris": 24,
+                "Gavin Newsom": 12.9,
+                "Pete Buttigieg": 7.1,
+                "Alexandria Ocasio-Cortez": 6,
+                "Jon Ossoff": 29.6,
+                "Mark Kelly": 5.5,
+                "Other": 10.7
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 284,
+        "end_date": "2026-09-26",
+        "margin_of_error": 5.8,
+        "regions": {
+            "Texas": {
+                "Kamala Harris": 30.9,
+                "Gavin Newsom": 16.5,
+                "Pete Buttigieg": 10.1,
+                "Alexandria Ocasio-Cortez": 9.8,
+                "Jon Ossoff": 4.4,
+                "Mark Kelly": 3.9,
+                "Other": 15
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 302,
+        "end_date": "2026-09-27",
+        "margin_of_error": 5.6,
+        "regions": {
+            "Ohio": {
+                "Kamala Harris": 21.9,
+                "Gavin Newsom": 16.2,
+                "Pete Buttigieg": 12.7,
+                "Alexandria Ocasio-Cortez": 10.1,
+                "Jon Ossoff": 4.5,
+                "Josh Shapiro": 7.9,
+                "Andy Beshear": 5.3,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "Harvard CAPS/Harris",
+        "respondents": 2200,
+        "end_date": "2026-09-28",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Kamala Harris": 38,
+                "Gavin Newsom": 17,
+                "Pete Buttigieg": 11,
+                "Alexandria Ocasio-Cortez": 12,
+                "Jon Ossoff": 6,
+                "Josh Shapiro": 7,
+                "JB Pritzker": 5,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 281,
+        "end_date": "2026-09-29",
+        "margin_of_error": 5.8,
+        "regions": {
+            "North Carolina": {
+                "Kamala Harris": 31,
+                "Gavin Newsom": 14,
+                "Pete Buttigieg": 15,
+                "Alexandria Ocasio-Cortez": 8,
+                "Mark Kelly": 5,
+                "Josh Shapiro": 8,
+                "Other": 11
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 297,
+        "end_date": "2026-09-30",
+        "margin_of_error": 5.7,
+        "regions": {
+            "Minnesota": {
+                "Kamala Harris": 24.3,
+                "Gavin Newsom": 10.5,
+                "Pete Buttigieg": 12.3,
+                "Alexandria Ocasio-Cortez": 15.3,
+                "Jon Ossoff": 6.3,
+                "Mark Kelly": 7.2,
+                "Josh Shapiro": 5.3,
+                "Andy Beshear": 3.1,
+                "Other": 3.9
+            }
+        }
+    },
+    {
+        "Company": "Focaldata/Financial Times",
+        "respondents": 778,
+        "end_date": "2026-10-05",
+        "margin_of_error": 3.5,
+        "regions": {
+            "National": {
+                "Kamala Harris": 30,
+                "Gavin Newsom": 15,
+                "Pete Buttigieg": 9,
+                "Alexandria Ocasio-Cortez": 9,
+                "Jon Ossoff": 8,
+                "Mark Kelly": 5,
+                "Josh Shapiro": 5,
+                "Andy Beshear": 3,
+                "Other": 0
+            }
+        }
+    },
+    {
+        "Company": "The Center Square/Noble Predictive Insights",
+        "respondents": 1171,
+        "end_date": "2026-10-07",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "Kamala Harris": 29,
+                "Gavin Newsom": 14,
+                "Pete Buttigieg": 10,
+                "Alexandria Ocasio-Cortez": 9,
+                "Mark Kelly": 6,
+                "Josh Shapiro": 5,
+                "JB Pritzker": 3,
+                "Andy Beshear": 3,
+                "Cory Booker": 3,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 522,
+        "end_date": "2026-10-19",
+        "margin_of_error": 4.3,
+        "regions": {
+            "National": {
+                "Kamala Harris": 19,
+                "Gavin Newsom": 14,
+                "Pete Buttigieg": 13,
+                "Alexandria Ocasio-Cortez": 13,
+                "Jon Ossoff": 5,
+                "Mark Kelly": 7,
+                "Josh Shapiro": 4,
+                "JB Pritzker": 2,
+                "Andy Beshear": 2,
+                "Cory Booker": 3,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 419,
+        "end_date": "2026-10-20",
+        "margin_of_error": 4.8,
+        "regions": {
+            "California": {
+                "Kamala Harris": 7,
+                "Gavin Newsom": 14,
+                "Pete Buttigieg": 17,
+                "Alexandria Ocasio-Cortez": 18,
+                "Mark Kelly": 10,
+                "Josh Shapiro": 3,
+                "Gretchen Whitmer": 1,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 784,
+        "end_date": "2026-10-20",
+        "margin_of_error": 3.5,
+        "regions": {
+            "New Hampshire": {
+                "Kamala Harris": 5,
+                "Gavin Newsom": 8,
+                "Pete Buttigieg": 28,
+                "Alexandria Ocasio-Cortez": 10,
+                "Jon Ossoff": 14,
+                "Mark Kelly": 11,
+                "JB Pritzker": 3,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "Leger",
+        "respondents": 375,
+        "end_date": "2026-10-25",
+        "margin_of_error": 5.1,
+        "regions": {
+            "National": {
+                "Kamala Harris": 22,
+                "Gavin Newsom": 14,
+                "Pete Buttigieg": 8,
+                "Alexandria Ocasio-Cortez": 7,
+                "Jon Ossoff": 6,
+                "Mark Kelly": 7,
+                "Josh Shapiro": 4,
+                "JB Pritzker": 2,
+                "Andy Beshear": 2,
+                "Cory Booker": 6,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Harvard CAPS/Harris",
+        "respondents": 2700,
+        "end_date": "2026-10-26",
+        "margin_of_error": 1.9,
+        "regions": {
+            "National": {
+                "Kamala Harris": 34,
+                "Gavin Newsom": 20,
+                "Pete Buttigieg": 10,
+                "Alexandria Ocasio-Cortez": 11,
+                "Jon Ossoff": 7,
+                "Josh Shapiro": 8,
+                "JB Pritzker": 4,
+                "Andy Beshear": 2,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 284,
+        "end_date": "2026-10-30",
+        "margin_of_error": 5.8,
+        "regions": {
+            "Florida": {
+                "Kamala Harris": 30.9,
+                "Gavin Newsom": 16.5,
+                "Pete Buttigieg": 10.1,
+                "Alexandria Ocasio-Cortez": 9.8,
+                "Jon Ossoff": 4.4,
+                "Mark Kelly": 3.9,
+                "Josh Shapiro": 3.8,
+                "Other": 11.2
+            }
+        }
+    },
+    {
+        "Company": "AtlasIntel",
+        "respondents": 3566,
+        "end_date": "2026-11-01",
+        "margin_of_error": 1.6,
+        "regions": {
+            "National": {
+                "Kamala Harris": 12.6,
+                "Gavin Newsom": 9,
+                "Pete Buttigieg": 15.8,
+                "Alexandria Ocasio-Cortez": 17.6,
+                "Jon Ossoff": 18.2,
+                "Mark Kelly": 9.1,
+                "Josh Shapiro": 3.4,
+                "JB Pritzker": 2.5,
+                "Andy Beshear": 3.9,
+                "Cory Booker": 1.5,
+                "Other": 6.4
+            }
+        }
+    },
+    {
+        "Company": "Cygnal",
+        "respondents": 3000,
+        "end_date": "2026-11-05",
+        "margin_of_error": 1.8,
+        "regions": {
+            "National": {
+                "Kamala Harris": 13.6,
+                "Gavin Newsom": 12.1,
+                "Pete Buttigieg": 18.5,
+                "Alexandria Ocasio-Cortez": 17.9,
+                "Josh Shapiro": 6.4,
+                "JB Pritzker": 2.8,
+                "Andy Beshear": 3.6,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 471,
+        "end_date": "2026-11-05",
+        "margin_of_error": 4.5,
+        "regions": {
+            "National": {
+                "Kamala Harris": 28,
+                "Gavin Newsom": 16,
+                "Pete Buttigieg": 9,
+                "Alexandria Ocasio-Cortez": 9,
+                "Jon Ossoff": 7,
+                "Mark Kelly": 5,
+                "Josh Shapiro": 3,
+                "JB Pritzker": 3,
+                "Andy Beshear": 3,
+                "Cory Booker": 4,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Economist/YouGov",
+        "respondents": 489,
+        "end_date": "2026-11-11",
+        "margin_of_error": 4.4,
+        "regions": {
+            "National": {
+                "Kamala Harris": 20,
+                "Gavin Newsom": 13,
+                "Pete Buttigieg": 10,
+                "Alexandria Ocasio-Cortez": 12,
+                "Jon Ossoff": 15,
+                "Mark Kelly": 4,
+                "Josh Shapiro": 3,
+                "JB Pritzker": 3,
+                "Andy Beshear": 3,
+                "Cory Booker": 2,
+                "Other": 14
+            }
+        }
+    },
+    {
+        "Company": "Rainey Center",
+        "respondents": 518,
+        "end_date": "2026-11-12",
+        "margin_of_error": 4.3,
+        "regions": {
+            "National": {
+                "Kamala Harris": 17,
+                "Gavin Newsom": 16,
+                "Pete Buttigieg": 8,
+                "Alexandria Ocasio-Cortez": 6,
+                "Jon Ossoff": 10,
+                "Mark Kelly": 4,
+                "Josh Shapiro": 7,
+                "JB Pritzker": 3,
+                "Andy Beshear": 5,
+                "Cory Booker": 3,
+                "Other": 12
+            }
+        }
+    },
+    {
+        "Company": "Strength in Numbers/Verasight",
+        "respondents": 726,
+        "end_date": "2026-11-13",
+        "margin_of_error": 3.6,
+        "regions": {
+            "National": {
+                "Kamala Harris": 18,
+                "Gavin Newsom": 10,
+                "Pete Buttigieg": 15,
+                "Alexandria Ocasio-Cortez": 17,
+                "Jon Ossoff": 12,
+                "Josh Shapiro": 4,
+                "JB Pritzker": 3,
+                "Andy Beshear": 1,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "VoteNexus",
+        "respondents": 815,
+        "end_date": "2026-11-13",
+        "margin_of_error": 3.4,
+        "regions": {
+            "Utah": {
+                "Kamala Harris": 8,
+                "Gavin Newsom": 6,
+                "Pete Buttigieg": 21,
+                "Alexandria Ocasio-Cortez": 15,
+                "Jon Ossoff": 19,
+                "Mark Kelly": 9,
+                "Josh Shapiro": 3,
+                "Cory Booker": 3,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 499,
+        "end_date": "2026-11-16",
+        "margin_of_error": 4.4,
+        "regions": {
+            "National": {
+                "Kamala Harris": 6.1,
+                "Gavin Newsom": 8.4,
+                "Pete Buttigieg": 6,
+                "Alexandria Ocasio-Cortez": 12.1,
+                "Jon Ossoff": 16.5,
+                "Mark Kelly": 2.6,
+                "Josh Shapiro": 2,
+                "JB Pritzker": 1.2,
+                "Andy Beshear": 4,
+                "Cory Booker": 0.6,
+                "Other": 21.3
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 531,
+        "end_date": "2026-11-16",
+        "margin_of_error": 4.3,
+        "regions": {
+            "National": {
+                "Kamala Harris": 19,
+                "Gavin Newsom": 11,
+                "Pete Buttigieg": 15,
+                "Alexandria Ocasio-Cortez": 10,
+                "Jon Ossoff": 10,
+                "Mark Kelly": 5,
+                "Josh Shapiro": 4,
+                "JB Pritzker": 3,
+                "Andy Beshear": 2,
+                "Cory Booker": 2,
+                "Other": 5
+            }
+        }
+    }
+]

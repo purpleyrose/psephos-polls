@@ -1,0 +1,958 @@
+[
+    {
+        "Company": "Léger",
+        "respondents": 1001,
+        "end_date": "2023-09-18",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 49,
+                "NDP": 39,
+                "ABPC": 4,
+                "ALP": 3,
+                "GPA": 2,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1001,
+        "end_date": "2023-10-30",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 46,
+                "NDP": 47,
+                "ABPC": 5,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 392,
+        "end_date": "2023-12-01",
+        "margin_of_error": 5,
+        "regions": {
+            "Provincial": {
+                "UCP": 53,
+                "NDP": 40,
+                "ABPC": 3,
+                "ALP": 2,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1012,
+        "end_date": "2024-01-15",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 50,
+                "NDP": 43,
+                "ABPC": 3,
+                "OTH": 4
+            },
+            "Calgary": {
+                "UCP": 55,
+                "NDP": 41,
+                "ABPC": 2
+            },
+            "Edmonton": {
+                "NDP": 55,
+                "UCP": 40,
+                "ABPC": 2
+            },
+            "Rest of Alberta": {
+                "UCP": 56,
+                "NDP": 34,
+                "ABPC": 4
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1001,
+        "end_date": "2024-01-22",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 51,
+                "NDP": 40,
+                "OTH": 9
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1002,
+        "end_date": "2024-02-12",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 49,
+                "NDP": 42,
+                "ABPC": 5,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1001,
+        "end_date": "2024-03-11",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 49,
+                "NDP": 41,
+                "ABPC": 6,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 868,
+        "end_date": "2024-03-13",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Provincial": {
+                "UCP": 52,
+                "NDP": 45,
+                "OTH": 3
+            },
+            "Calgary": {
+                "UCP": 50,
+                "NDP": 47
+            },
+            "Edmonton": {
+                "NDP": 56,
+                "UCP": 43
+            },
+            "Rest of Alberta": {
+                "UCP": 63,
+                "NDP": 32
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1000,
+        "end_date": "2024-03-21",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 55,
+                "NDP": 40,
+                "ABPC": 2,
+                "OTH": 2
+            },
+            "Calgary": {
+                "UCP": 52,
+                "NDP": 44,
+                "ABPC": 3
+            },
+            "Edmonton": {
+                "NDP": 53,
+                "UCP": 42,
+                "ABPC": 2
+            },
+            "Rest of Alberta": {
+                "UCP": 66,
+                "NDP": 28,
+                "ABPC": 2
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1002,
+        "end_date": "2024-03-24",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 46,
+                "NDP": 44,
+                "ABPC": 4,
+                "ALP": 1,
+                "GPA": 1,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1009,
+        "end_date": "2024-05-25",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 47,
+                "NDP": 43,
+                "ABPC": 6,
+                "OTH": 4
+            },
+            "Calgary": {
+                "UCP": 48,
+                "NDP": 45,
+                "ABPC": 4
+            },
+            "Edmonton": {
+                "NDP": 53,
+                "UCP": 35,
+                "ABPC": 6
+            },
+            "Rest of Alberta": {
+                "UCP": 60,
+                "NDP": 29,
+                "ABPC": 6
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1000,
+        "end_date": "2024-06-28",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Provincial": {
+                "UCP": 54,
+                "NDP": 40,
+                "OTH": 6
+            },
+            "Calgary": {
+                "UCP": 51,
+                "NDP": 47
+            },
+            "Edmonton": {
+                "NDP": 47,
+                "UCP": 45
+            },
+            "Rest of Alberta": {
+                "UCP": 63,
+                "NDP": 29
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Sovereign North Strategies",
+        "respondents": 2861,
+        "end_date": "2024-07-11",
+        "margin_of_error": 2.4,
+        "regions": {
+            "Provincial": {
+                "UCP": 47,
+                "NDP": 46,
+                "ABPC": 4,
+                "GPA": 1,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1005,
+        "end_date": "2024-08-05",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 48,
+                "NDP": 40,
+                "ABPC": 4,
+                "ALP": 3,
+                "GPA": 3,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Cardinal Research",
+        "respondents": 1553,
+        "end_date": "2024-09-28",
+        "margin_of_error": 2.5,
+        "regions": {
+            "Provincial": {
+                "UCP": 50,
+                "NDP": 43,
+                "ABPC": 1,
+                "GPA": 2,
+                "OTH": 4
+            },
+            "Calgary": {
+                "NDP": 50,
+                "UCP": 44,
+                "GPA": 2,
+                "ABPC": 1
+            },
+            "Edmonton": {
+                "NDP": 53,
+                "UCP": 39,
+                "GPA": 2,
+                "ABPC": 1
+            },
+            "Rest of Alberta": {
+                "UCP": 65,
+                "NDP": 29,
+                "ABPC": 2,
+                "GPA": 1
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1002,
+        "end_date": "2025-01-26",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 51,
+                "NDP": 36,
+                "ABPC": 3,
+                "ALP": 5,
+                "GPA": 2,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 1228,
+        "end_date": "2025-03-18",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Provincial": {
+                "UCP": 51,
+                "NDP": 39,
+                "ALP": 3,
+                "GPA": 2,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Environics",
+        "respondents": 1003,
+        "end_date": "2025-04-14",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 43,
+                "NDP": 47,
+                "ABPC": 6,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 400,
+        "end_date": "2025-05-21",
+        "margin_of_error": 5,
+        "regions": {
+            "Provincial": {
+                "UCP": 58,
+                "NDP": 32,
+                "OTH": 10
+            }
+        }
+    },
+    {
+        "Company": "Janet Brown Opinion Research/Trend Research",
+        "respondents": 1200,
+        "end_date": "2025-05-21",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Provincial": {
+                "UCP": 52,
+                "NDP": 38,
+                "ABPC": 1,
+                "ALP": 3,
+                "GPA": 1,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1040,
+        "end_date": "2025-05-25",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "UCP": 48,
+                "NDP": 34,
+                "ABPC": 2,
+                "ALP": 9,
+                "GPA": 2,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 431,
+        "end_date": "2025-09-05",
+        "margin_of_error": 5,
+        "regions": {
+            "Provincial": {
+                "UCP": 51,
+                "NDP": 40,
+                "ABPC": 4,
+                "ALP": 3,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Cardinal Research",
+        "respondents": 2626,
+        "end_date": "2025-09-20",
+        "margin_of_error": 2,
+        "regions": {
+            "Provincial": {
+                "UCP": 43,
+                "NDP": 36,
+                "ABPC": 4,
+                "ALP": 5,
+                "OTH": 12
+            },
+            "Calgary": {
+                "UCP": 48,
+                "NDP": 33,
+                "ABPC": 5,
+                "ALP": 5
+            },
+            "Edmonton": {
+                "NDP": 46,
+                "UCP": 40,
+                "ALP": 6,
+                "ABPC": 3
+            },
+            "Rest of Alberta": {
+                "UCP": 43,
+                "NDP": 29,
+                "ABPC": 5,
+                "ALP": 3
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1045,
+        "end_date": "2025-10-12",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "UCP": 44,
+                "NDP": 39,
+                "ABPC": 2,
+                "ALP": 9,
+                "GPA": 3,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 362,
+        "end_date": "2025-12-01",
+        "margin_of_error": 5,
+        "regions": {
+            "Provincial": {
+                "UCP": 48,
+                "NDP": 45,
+                "ABPC": 4,
+                "ALP": 3,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-01-11",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 46,
+                "NDP": 44,
+                "ABPC": 2,
+                "ALP": 4,
+                "GPA": 2,
+                "OTH": 2
+            },
+            "Calgary": {
+                "UCP": 48,
+                "NDP": 43,
+                "ALP": 3,
+                "GPA": 2,
+                "ABPC": 1
+            },
+            "Edmonton": {
+                "NDP": 60,
+                "UCP": 29,
+                "ALP": 4,
+                "GPA": 3
+            },
+            "Rest of Alberta": {
+                "UCP": 54,
+                "NDP": 36,
+                "ABPC": 3,
+                "ALP": 3,
+                "GPA": 2
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1003,
+        "end_date": "2026-01-26",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 50,
+                "NDP": 37,
+                "ABPC": 4,
+                "ALP": 2,
+                "GPA": 1,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 1504,
+        "end_date": "2026-02-12",
+        "margin_of_error": 2.5,
+        "regions": {
+            "Provincial": {
+                "UCP": 48,
+                "NDP": 40,
+                "ABPC": 3,
+                "ALP": 6,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1000,
+        "end_date": "2026-02-25",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 49,
+                "NDP": 36,
+                "ABPC": 2,
+                "ALP": 9,
+                "GPA": 2,
+                "OTH": 3
+            },
+            "Calgary": {
+                "UCP": 46,
+                "NDP": 38
+            },
+            "Edmonton": {
+                "NDP": 44,
+                "UCP": 38
+            },
+            "Rest of Alberta": {
+                "UCP": 60,
+                "NDP": 27
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1001,
+        "end_date": "2026-03-04",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 48,
+                "NDP": 36,
+                "ABPC": 5,
+                "ALP": 3,
+                "GPA": 4,
+                "OTH": 3
+            },
+            "Calgary": {
+                "UCP": 51,
+                "NDP": 36,
+                "ABPC": 4,
+                "ALP": 3,
+                "GPA": 2
+            },
+            "Edmonton": {
+                "NDP": 43,
+                "UCP": 38,
+                "GPA": 9,
+                "ABPC": 6,
+                "ALP": 4
+            },
+            "Rest of Alberta": {
+                "UCP": 56,
+                "NDP": 30,
+                "ABPC": 5,
+                "ALP": 3,
+                "GPA": 2
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Pollara",
+        "respondents": 3200,
+        "end_date": "2026-03-25",
+        "margin_of_error": 1.7,
+        "regions": {
+            "Provincial": {
+                "UCP": 49,
+                "NDP": 42,
+                "OTH": 9
+            },
+            "Calgary": {
+                "NDP": 48,
+                "UCP": 42
+            },
+            "Edmonton": {
+                "NDP": 53,
+                "UCP": 38
+            },
+            "Rest of Alberta": {
+                "UCP": 55,
+                "NDP": 36
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1003,
+        "end_date": "2026-04-06",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 53,
+                "NDP": 36,
+                "OTH": 11
+            },
+            "Calgary": {
+                "UCP": 47,
+                "NDP": 41
+            },
+            "Edmonton": {
+                "UCP": 48,
+                "NDP": 41
+            },
+            "Rest of Alberta": {
+                "UCP": 64,
+                "NDP": 25
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 3129,
+        "end_date": "2026-04-22",
+        "margin_of_error": 1.8,
+        "regions": {
+            "Provincial": {
+                "UCP": 46,
+                "NDP": 42,
+                "ABPC": 4,
+                "GPA": 3,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "Janet Brown Opinion Research/Trend Research",
+        "respondents": 1200,
+        "end_date": "2026-04-22",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Provincial": {
+                "UCP": 49,
+                "NDP": 36,
+                "ABPC": 2,
+                "ALP": 3,
+                "GPA": 0,
+                "OTH": 8
+            }
+        }
+    },
+    {
+        "Company": "Probe Research",
+        "respondents": 1484,
+        "end_date": "2026-05-06",
+        "margin_of_error": 2.5,
+        "regions": {
+            "Provincial": {
+                "UCP": 46,
+                "NDP": 39,
+                "ABPC": 6,
+                "ALP": 6,
+                "GPA": 2,
+                "OTH": 2
+            },
+            "Calgary": {
+                "UCP": 45,
+                "NDP": 41,
+                "ABPC": 6,
+                "ALP": 5,
+                "GPA": 1
+            },
+            "Edmonton": {
+                "NDP": 50,
+                "UCP": 31,
+                "ALP": 9,
+                "ABPC": 6,
+                "GPA": 4
+            },
+            "Rest of Alberta": {
+                "UCP": 57,
+                "NDP": 29,
+                "ABPC": 6,
+                "ALP": 4,
+                "GPA": 1
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 800,
+        "end_date": "2026-05-24",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "UCP": 46,
+                "NDP": 45,
+                "ABPC": 4,
+                "GPA": 0,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1014,
+        "end_date": "2026-06-01",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 49,
+                "NDP": 40,
+                "OTH": 11
+            },
+            "Calgary": {
+                "UCP": 49,
+                "NDP": 40
+            },
+            "Edmonton": {
+                "NDP": 55,
+                "UCP": 34
+            },
+            "Rest of Alberta": {
+                "UCP": 63,
+                "NDP": 25
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 600,
+        "end_date": "2026-06-01",
+        "margin_of_error": 4.9,
+        "regions": {
+            "Provincial": {
+                "UCP": 48,
+                "NDP": 45,
+                "OTH": 6
+            },
+            "Calgary": {
+                "NDP": 48,
+                "UCP": 47
+            },
+            "Edmonton": {
+                "NDP": 48,
+                "UCP": 44
+            },
+            "Rest of Alberta": {
+                "UCP": 56,
+                "NDP": 40
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1001,
+        "end_date": "2026-08-23",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 51,
+                "NDP": 41,
+                "OTH": 9
+            },
+            "Calgary": {
+                "UCP": 49,
+                "NDP": 42
+            },
+            "Edmonton": {
+                "NDP": 51,
+                "UCP": 40
+            },
+            "Rest of Alberta": {
+                "UCP": 63,
+                "NDP": 30
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Research Co.",
+        "respondents": 750,
+        "end_date": "2026-08-26",
+        "margin_of_error": 3.6,
+        "regions": {
+            "Provincial": {
+                "UCP": 46,
+                "NDP": 43,
+                "ABPC": 5,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1000,
+        "end_date": "2026-09-07",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 52,
+                "NDP": 39,
+                "ABPC": 6,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Janet Brown Opinion Research/Trend Research",
+        "respondents": 1200,
+        "end_date": "2026-09-21",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Provincial": {
+                "UCP": 41,
+                "NDP": 41,
+                "ABPC": 3,
+                "ALP": 3,
+                "GPA": 1,
+                "OTH": 10
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1001,
+        "end_date": "2026-10-04",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 47,
+                "NDP": 45,
+                "OTH": 9
+            },
+            "Calgary": {
+                "UCP": 46,
+                "NDP": 45
+            },
+            "Edmonton": {
+                "NDP": 56,
+                "UCP": 33
+            },
+            "Rest of Alberta": {
+                "UCP": 62,
+                "NDP": 33
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1021,
+        "end_date": "2026-10-13",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "UCP": 47,
+                "NDP": 42,
+                "ABPC": 6,
+                "OTH": 5
+            },
+            "Calgary": {
+                "NDP": 47,
+                "UCP": 44,
+                "ABPC": 6
+            },
+            "Edmonton": {
+                "NDP": 55,
+                "UCP": 31,
+                "ABPC": 9
+            },
+            "Rest of Alberta": {
+                "UCP": 56,
+                "NDP": 34,
+                "ABPC": 5
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Pollara",
+        "respondents": 1347,
+        "end_date": "2026-10-15",
+        "margin_of_error": 2.7,
+        "regions": {
+            "Provincial": {
+                "UCP": 46,
+                "NDP": 50,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 825,
+        "end_date": "2026-10-16",
+        "margin_of_error": 3.4,
+        "regions": {
+            "Provincial": {
+                "UCP": 43,
+                "NDP": 43,
+                "ABPC": 6,
+                "GPA": 3,
+                "OTH": 6
+            }
+        }
+    }
+]

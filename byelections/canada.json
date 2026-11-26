@@ -1,0 +1,270 @@
+{
+ "_comment": "Federal by-elections for the app's By-elections page. Each race is copied into the app's database the first time it's seen (by its key), where its candidates, scenarios, your call and result can then be edited. Candidates as declared by Nov 1, 2026 (Global News, Noovo, Wikipedia). results2025 is computed from Canada_Results_2025.csv.",
+ "government": "Liberal",
+ "races": [
+  {
+   "key": "2026-12-07-35015",
+   "ridingId": "35015",
+   "ridingName": "Brantford—Brant South—Six Nations",
+   "province": "Ontario",
+   "date": "2026-12-07",
+   "heldBy": "Conservative",
+   "mp": "Larry Brock",
+   "reason": "Resigned in September to return to the Crown attorney's office",
+   "results2025": {
+    "Conservative": 51.0,
+    "Liberal": 39.5,
+    "NDP": 5.9,
+    "Green": 1.8,
+    "PPC": 1.7,
+    "Other": 0.2
+   },
+   "candidates": [
+    {
+     "party": "Liberal",
+     "name": "Joy O'Donnell",
+     "note": "Certified financial planner"
+    },
+    {
+     "party": "Conservative",
+     "name": "Kevin Davis",
+     "note": "Former Brantford mayor"
+    },
+    {
+     "party": "Other",
+     "name": "Dave Carroll",
+     "note": "Endorsed by Larry Brock as his successor"
+    }
+   ],
+   "scenarios": [
+    {
+     "name": "Model baseline",
+     "settings": {}
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-35095",
+   "ridingId": "35095",
+   "ridingName": "Scarborough North",
+   "province": "Ontario",
+   "date": "2026-12-07",
+   "heldBy": "Liberal",
+   "mp": "Shaun Chen",
+   "reason": "Resigned in August for health reasons",
+   "results2025": {
+    "Conservative": 31.2,
+    "Liberal": 63.6,
+    "NDP": 4.9,
+    "PPC": 0.3
+   },
+   "candidates": [
+    {
+     "party": "Liberal",
+     "name": "James Li",
+     "note": "Former Toronto District School Board trustee"
+    },
+    {
+     "party": "Green",
+     "name": "Vicki Jewt",
+     "note": ""
+    }
+   ],
+   "scenarios": [
+    {
+     "name": "Model baseline",
+     "settings": {}
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-24037",
+   "ridingId": "24037",
+   "ridingName": "Laurier—Sainte-Marie",
+   "province": "Quebec",
+   "date": "2026-12-07",
+   "heldBy": "Liberal",
+   "mp": "Steven Guilbeault",
+   "reason": "Resigned in August to return to climate activism",
+   "results2025": {
+    "Conservative": 8.6,
+    "Liberal": 50.8,
+    "NDP": 20.5,
+    "Green": 2.7,
+    "Bloc": 16.2,
+    "PPC": 0.7,
+    "Other": 0.5
+   },
+   "candidates": [
+    {
+     "party": "Liberal",
+     "name": "Guy Cormier",
+     "note": "Former Desjardins CEO"
+    },
+    {
+     "party": "Bloc",
+     "name": "Zumretay Arkin",
+     "note": "Human rights activist"
+    },
+    {
+     "party": "NDP",
+     "name": "Nimâ Machouf",
+     "note": "Epidemiologist"
+    }
+   ],
+   "scenarios": [
+    {
+     "name": "Model baseline",
+     "settings": {}
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-24065",
+   "ridingId": "24065",
+   "ridingName": "Rosemont—La Petite-Patrie",
+   "province": "Quebec",
+   "date": "2026-12-07",
+   "heldBy": "NDP",
+   "mp": "Alexandre Boulerice",
+   "reason": "Resigned in August to run for Québec solidaire provincially, and won",
+   "results2025": {
+    "Conservative": 6.5,
+    "Liberal": 30.4,
+    "NDP": 42.1,
+    "Green": 2.3,
+    "Bloc": 18.7
+   },
+   "candidates": [
+    {
+     "party": "NDP",
+     "name": "Pierre Céré",
+     "note": "Unemployed workers' advocate (Conseil national des chômeurs et chômeuses)"
+    },
+    {
+     "party": "Liberal",
+     "name": "Jean-Sébastien Vallée",
+     "note": ""
+    }
+   ],
+   "scenarios": [
+    {
+     "name": "Model baseline",
+     "settings": {}
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-24066",
+   "ridingId": "24066",
+   "ridingName": "Saint-Hyacinthe—Bagot—Acton",
+   "province": "Quebec",
+   "date": "2026-12-07",
+   "heldBy": "Bloc",
+   "mp": "Simon-Pierre Savard-Tremblay",
+   "reason": "Resigned in June to run for the Parti Québécois provincially, and won",
+   "results2025": {
+    "Conservative": 17.4,
+    "Liberal": 32.2,
+    "NDP": 3.7,
+    "Green": 1.2,
+    "Bloc": 44.5,
+    "PPC": 1.0
+   },
+   "candidates": [],
+   "scenarios": [
+    {
+     "name": "Model baseline",
+     "settings": {}
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-47014",
+   "ridingId": "47014",
+   "ridingName": "Yorkton—Melville",
+   "province": "Saskatchewan",
+   "date": "2026-12-07",
+   "heldBy": "Conservative",
+   "mp": "Cathay Wagantall",
+   "reason": "Resigned at the end of August for personal reasons",
+   "results2025": {
+    "Conservative": 76.4,
+    "Liberal": 13.3,
+    "NDP": 6.5,
+    "Green": 1.9,
+    "PPC": 1.3,
+    "Other": 0.6
+   },
+   "candidates": [
+    {
+     "party": "Liberal",
+     "name": "Aaron Kienle",
+     "note": "Yorkton mayor"
+    },
+    {
+     "party": "Conservative",
+     "name": "Nelson Pohl",
+     "note": ""
+    }
+   ],
+   "scenarios": [
+    {
+     "name": "Model baseline",
+     "settings": {}
+    }
+   ]
+  }
+ ],
+ "past": [
+  {
+   "ridingName": "Battle River—Crowfoot",
+   "date": "2025-08-18",
+   "heldBy": "Conservative",
+   "winner": "Conservative",
+   "name": "Pierre Poilievre"
+  },
+  {
+   "ridingName": "University—Rosedale",
+   "date": "2026-04-13",
+   "heldBy": "Liberal",
+   "winner": "Liberal",
+   "name": "Danielle Martin"
+  },
+  {
+   "ridingName": "Scarborough Southwest",
+   "date": "2026-04-13",
+   "heldBy": "Liberal",
+   "winner": "Liberal",
+   "name": "Doly Begum"
+  },
+  {
+   "ridingName": "Terrebonne",
+   "date": "2026-04-13",
+   "heldBy": "Liberal",
+   "winner": "Liberal",
+   "name": "Tatiana Auguste"
+  },
+  {
+   "ridingName": "North Vancouver—Capilano",
+   "date": "2026-08-31",
+   "heldBy": "Liberal",
+   "winner": "Liberal",
+   "name": "Braeden Caley"
+  },
+  {
+   "ridingName": "Beaches—East York",
+   "date": "2026-08-31",
+   "heldBy": "Liberal",
+   "winner": "Liberal",
+   "name": "Tanveer Shahnawaz"
+  },
+  {
+   "ridingName": "Chicoutimi—Le Fjord",
+   "date": "2026-08-31",
+   "heldBy": "Conservative",
+   "winner": "Liberal",
+   "name": "Daniel Gobeil"
+  }
+ ]
+}

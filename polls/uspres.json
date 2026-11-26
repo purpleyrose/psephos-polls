@@ -1,0 +1,326 @@
+[
+    {
+        "Company": "American Pulse Research & Polling",
+        "respondents": 661,
+        "end_date": "2024-12-20",
+        "margin_of_error": 3.8,
+        "regions": {
+            "National": {
+                "JD Vance": 46,
+                "Kamala Harris": 47
+            }
+        }
+    },
+    {
+        "Company": "On Point/SoCal Strategies",
+        "respondents": 656,
+        "end_date": "2024-12-23",
+        "margin_of_error": 3.8,
+        "regions": {
+            "National": {
+                "JD Vance": 41,
+                "Kamala Harris": 43
+            }
+        }
+    },
+    {
+        "Company": "Overton Insights",
+        "respondents": 1200,
+        "end_date": "2025-06-26",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "JD Vance": 42,
+                "Kamala Harris": 45
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1400,
+        "end_date": "2025-07-22",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "JD Vance": 45.3,
+                "Gavin Newsom": 42.1
+            }
+        }
+    },
+    {
+        "Company": "On Point/SoCal Strategies",
+        "respondents": 700,
+        "end_date": "2025-08-18",
+        "margin_of_error": 3.7,
+        "regions": {
+            "National": {
+                "JD Vance": 37,
+                "Gavin Newsom": 39
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1000,
+        "end_date": "2025-08-26",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "JD Vance": 44.4,
+                "Gavin Newsom": 43.5
+            }
+        }
+    },
+    {
+        "Company": "Leger360",
+        "respondents": 849,
+        "end_date": "2025-08-31",
+        "margin_of_error": 3.4,
+        "regions": {
+            "National": {
+                "JD Vance": 46,
+                "Gavin Newsom": 47
+            }
+        }
+    },
+    {
+        "Company": "YouGov/Yahoo",
+        "respondents": 1690,
+        "end_date": "2025-09-02",
+        "margin_of_error": 2.4,
+        "regions": {
+            "National": {
+                "JD Vance": 41,
+                "Gavin Newsom": 49
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1000,
+        "end_date": "2025-10-14",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "JD Vance": 45.5,
+                "Gavin Newsom": 44.9
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 1010,
+        "end_date": "2025-10-20",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "JD Vance": 46,
+                "Gavin Newsom": 47
+            }
+        }
+    },
+    {
+        "Company": "Overton Insights",
+        "respondents": 1200,
+        "end_date": "2025-10-29",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "JD Vance": 43,
+                "Gavin Newsom": 46
+            }
+        }
+    },
+    {
+        "Company": "Morning Consult",
+        "respondents": 2201,
+        "end_date": "2025-11-16",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "JD Vance": 42,
+                "Kamala Harris": 43
+            }
+        }
+    },
+    {
+        "Company": "The Argument/Verasight",
+        "respondents": 1508,
+        "end_date": "2025-11-17",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "JD Vance": 46.4,
+                "Gavin Newsom": 53.6
+            }
+        }
+    },
+    {
+        "Company": "The Argument/Verasight",
+        "respondents": 1521,
+        "end_date": "2025-12-11",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "JD Vance": 49,
+                "Alexandria Ocasio-Cortez": 51
+            }
+        }
+    },
+    {
+        "Company": "Zogby",
+        "respondents": 891,
+        "end_date": "2026-01-07",
+        "margin_of_error": 3.3,
+        "regions": {
+            "National": {
+                "JD Vance": 42.1,
+                "Kamala Harris": 48.5
+            }
+        }
+    },
+    {
+        "Company": "Focaldata",
+        "respondents": 1782,
+        "end_date": "2026-03-10",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "JD Vance": 40,
+                "Alexandria Ocasio-Cortez": 43
+            }
+        }
+    },
+    {
+        "Company": "Overton Insights",
+        "respondents": 1377,
+        "end_date": "2026-05-20",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "JD Vance": 39,
+                "Gavin Newsom": 44
+            }
+        }
+    },
+    {
+        "Company": "TPSI",
+        "respondents": 893,
+        "end_date": "2026-05-21",
+        "margin_of_error": 3.3,
+        "regions": {
+            "National": {
+                "JD Vance": 39,
+                "Kamala Harris": 47
+            }
+        }
+    },
+    {
+        "Company": "The Tarrance Group",
+        "respondents": 550,
+        "end_date": "2026-06-24",
+        "margin_of_error": 4.2,
+        "regions": {
+            "National": {
+                "JD Vance": 47,
+                "Gavin Newsom": 43
+            }
+        }
+    },
+    {
+        "Company": "The Tarrance Group",
+        "respondents": 550,
+        "end_date": "2026-06-24",
+        "margin_of_error": 4.2,
+        "regions": {
+            "Nevada": {
+                "JD Vance": 47,
+                "Gavin Newsom": 43
+            }
+        }
+    },
+    {
+        "Company": "Zogby",
+        "respondents": 1003,
+        "end_date": "2026-07-04",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "JD Vance": 43,
+                "Kamala Harris": 48
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1000,
+        "end_date": "2026-08-17",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "JD Vance": 45,
+                "Kamala Harris": 49
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights",
+        "respondents": 1200,
+        "end_date": "2026-08-28",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "JD Vance": 45,
+                "Alexandria Ocasio-Cortez": 42
+            }
+        }
+    },
+    {
+        "Company": "UMass Lowell/YouGov",
+        "respondents": 1000,
+        "end_date": "2026-10-04",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "JD Vance": 42,
+                "Gavin Newsom": 46
+            }
+        }
+    },
+    {
+        "Company": "UMass/YouGov",
+        "respondents": 1000,
+        "end_date": "2026-10-04",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Marco Rubio": 43,
+                "Alexandria Ocasio-Cortez": 43
+            }
+        }
+    },
+    {
+        "Company": "The Bulwark/Pablo Torre Finds Out/YouGov",
+        "respondents": 1417,
+        "end_date": "2026-10-14",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "JD Vance": 36,
+                "Gavin Newsom": 41
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 1000,
+        "end_date": "2026-11-05",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "JD Vance": 49,
+                "Alexandria Ocasio-Cortez": 39
+            }
+        }
+    }
+]

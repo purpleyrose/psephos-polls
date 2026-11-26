@@ -1,0 +1,1096 @@
+[
+    {
+        "Company": "Léger",
+        "respondents": 1001,
+        "end_date": "2025-01-26",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 44,
+                "BCC": 42,
+                "GBC": 10,
+                "OTH": 4
+            },
+            "Metro Vancouver": {
+                "BCNDP": 46,
+                "BCC": 43,
+                "GBC": 8
+            },
+            "Vancouver Island": {
+                "BCNDP": 45,
+                "BCC": 36,
+                "GBC": 16
+            },
+            "Rest of BC": {
+                "BCC": 44,
+                "BCNDP": 40,
+                "GBC": 12
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 677,
+        "end_date": "2025-02-15",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 48.8,
+                "BCC": 40.7,
+                "GBC": 7.6,
+                "OTH": 2.9
+            },
+            "Metro Vancouver": {
+                "BCNDP": 56,
+                "BCC": 34,
+                "GBC": 6
+            },
+            "Vancouver Island": {
+                "BCNDP": 45,
+                "BCC": 40,
+                "GBC": 12
+            },
+            "Rest of BC": {
+                "BCC": 49,
+                "BCNDP": 41,
+                "GBC": 8
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Research Co.",
+        "respondents": 802,
+        "end_date": "2025-03-05",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 44,
+                "BCC": 42,
+                "GBC": 11,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 800,
+        "end_date": "2025-05-04",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 45,
+                "BCC": 47,
+                "GBC": 7,
+                "OTH": 2
+            },
+            "Metro Vancouver": {
+                "BCNDP": 49,
+                "BCC": 46,
+                "GBC": 3
+            },
+            "Vancouver Island": {
+                "BCNDP": 44,
+                "BCC": 34,
+                "GBC": 19
+            },
+            "Rest of BC": {
+                "BCC": 56,
+                "BCNDP": 34,
+                "GBC": 6
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1032,
+        "end_date": "2025-05-25",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 45,
+                "BCC": 39,
+                "GBC": 11,
+                "OTH": 5
+            },
+            "Metro Vancouver": {
+                "BCNDP": 47,
+                "BCC": 40,
+                "GBC": 8
+            },
+            "Vancouver Island": {
+                "BCNDP": 49,
+                "BCC": 32,
+                "GBC": 18
+            },
+            "Rest of BC": {
+                "BCC": 43,
+                "BCNDP": 38,
+                "GBC": 11
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Research Co.",
+        "respondents": 803,
+        "end_date": "2025-06-09",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 43,
+                "BCC": 42,
+                "GBC": 8,
+                "OBC": 1,
+                "CEN": 2,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 943,
+        "end_date": "2025-06-24",
+        "margin_of_error": 3.2,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 41,
+                "BCC": 44,
+                "GBC": 7,
+                "OTH": 8
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 811,
+        "end_date": "2025-09-05",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 42,
+                "BCC": 44,
+                "GBC": 10,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Research Co.",
+        "respondents": 801,
+        "end_date": "2025-10-03",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 44,
+                "BCC": 38,
+                "GBC": 12,
+                "OBC": 1,
+                "CEN": 3,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Cardinal Research",
+        "respondents": 1088,
+        "end_date": "2025-10-06",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 42.5,
+                "BCC": 41.3,
+                "GBC": 10,
+                "OBC": 3.8,
+                "OTH": 2.5
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1035,
+        "end_date": "2025-10-12",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 48,
+                "BCC": 38,
+                "GBC": 8,
+                "OTH": 7
+            }
+        }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1000,
+        "end_date": "2025-10-15",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 47,
+                "BCC": 40,
+                "GBC": 8,
+                "OBC": 1,
+                "CEN": 3
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 1044,
+        "end_date": "2025-10-25",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 40,
+                "BCC": 41,
+                "GBC": 11,
+                "OBC": 5,
+                "CEN": 1,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Yorkville Strategies",
+        "respondents": 600,
+        "end_date": "2025-11-25",
+        "margin_of_error": 4,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 40,
+                "BCC": 42,
+                "GBC": 8,
+                "OBC": 5,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "EKOS",
+        "respondents": 889,
+        "end_date": "2025-11-25",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 44,
+                "BCC": 35,
+                "GBC": 9,
+                "OBC": 8,
+                "CEN": 2,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 463,
+        "end_date": "2025-12-01",
+        "margin_of_error": 4,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 43,
+                "BCC": 40,
+                "GBC": 11,
+                "OTH": 8
+            }
+        }
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 923,
+        "end_date": "2025-12-13",
+        "margin_of_error": 3.2,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 44,
+                "BCC": 39,
+                "GBC": 9,
+                "OBC": 7,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 1902,
+        "end_date": "2025-12-18",
+        "margin_of_error": 2.2,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 41,
+                "BCC": 41,
+                "GBC": 10,
+                "OBC": 7
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1003,
+        "end_date": "2026-01-26",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 44,
+                "BCC": 38,
+                "GBC": 9,
+                "OBC": 6,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1007,
+        "end_date": "2026-02-09",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 44,
+                "BCC": 39,
+                "GBC": 9,
+                "OBC": 5,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 988,
+        "end_date": "2026-02-14",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 42,
+                "BCC": 37,
+                "GBC": 13,
+                "OBC": 6,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "One Persuasion",
+        "respondents": 1005,
+        "end_date": "2026-02-24",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 37,
+                "BCC": 41,
+                "GBC": 11,
+                "OBC": 6,
+                "OTH": 5
+            }
+        }
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 1256,
+        "end_date": "2026-02-27",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 42,
+                "BCC": 40,
+                "GBC": 11,
+                "OBC": 5,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Innovative Research",
+        "respondents": 991,
+        "end_date": "2026-03-03",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 39,
+                "BCC": 47,
+                "GBC": 10,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 1054,
+        "end_date": "2026-03-13",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 39,
+                "BCC": 37,
+                "GBC": 12,
+                "OTH": 13
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 499,
+        "end_date": "2026-03-17",
+        "margin_of_error": 4,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 42,
+                "BCC": 44,
+                "GBC": 9,
+                "OTH": 7
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1003,
+        "end_date": "2026-04-06",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 44,
+                "BCC": 40,
+                "GBC": 10,
+                "OBC": 3,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 1275,
+        "end_date": "2026-04-13",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 38,
+                "BCC": 32.8,
+                "GBC": 16.1,
+                "OBC": 10.9,
+                "OTH": 2.2
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 804,
+        "end_date": "2026-04-28",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 36,
+                "BCC": 46,
+                "GBC": 13,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1002,
+        "end_date": "2026-06-02",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 41,
+                "BCC": 45,
+                "GBC": 8,
+                "OTH": 6
+            },
+            "Metro Vancouver": {
+                "BCC": 44,
+                "BCNDP": 43,
+                "GBC": 6
+            },
+            "Vancouver Island": {
+                "BCC": 40,
+                "BCNDP": 35,
+                "GBC": 18
+            },
+            "Rest of BC": {
+                "BCC": 48,
+                "BCNDP": 41,
+                "GBC": 5
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Research Co.",
+        "respondents": 803,
+        "end_date": "2026-06-05",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 42,
+                "BCC": 42,
+                "GBC": 9,
+                "OBC": 2,
+                "CEN": 3,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 755,
+        "end_date": "2026-06-12",
+        "margin_of_error": 4,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 36,
+                "BCC": 47,
+                "GBC": 11,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "Fairview Strategy",
+        "respondents": 896,
+        "end_date": "2026-07-17",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 44,
+                "BCC": 40,
+                "GBC": 12,
+                "OTH": 5
+            }
+        }
+    },
+    {
+        "Company": "Yorkville Strategies",
+        "respondents": 1016,
+        "end_date": "2026-08-03",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 46,
+                "BCC": 40,
+                "GBC": 12,
+                "OBC": 1,
+                "CEN": 0,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "604 Polling",
+        "respondents": 1124,
+        "end_date": "2026-08-08",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 35,
+                "BCC": 45,
+                "GBC": 12,
+                "OBC": 2,
+                "CEN": 2,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Research Co.",
+        "respondents": 801,
+        "end_date": "2026-08-14",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 44,
+                "BCC": 39,
+                "GBC": 10,
+                "OBC": 1,
+                "CEN": 5,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 800,
+        "end_date": "2026-09-14",
+        "margin_of_error": 4,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 45,
+                "BCC": 35,
+                "GBC": 10,
+                "OBC": 2,
+                "CEN": 4,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 749,
+        "end_date": "2026-09-15",
+        "margin_of_error": 4,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 41,
+                "BCC": 37,
+                "GBC": 13,
+                "OTH": 9
+            }
+        }
+    },
+    {
+        "Company": "Innovative Research",
+        "respondents": 500,
+        "end_date": "2026-09-18",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 43,
+                "BCC": 39,
+                "GBC": 14,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-09-22",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 41,
+                "BCC": 36,
+                "GBC": 12,
+                "OBC": 4,
+                "CEN": 4,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 801,
+        "end_date": "2026-09-24",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 35,
+                "BCC": 43,
+                "GBC": 12,
+                "OBC": 4,
+                "CEN": 3,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-09-27",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 39,
+                "BCC": 40,
+                "GBC": 11,
+                "OBC": 3,
+                "CEN": 4,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Innovative Research",
+        "respondents": 500,
+        "end_date": "2026-09-28",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 41,
+                "BCC": 39,
+                "GBC": 11,
+                "OBC": 4,
+                "CEN": 3,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1003,
+        "end_date": "2026-09-28",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 36,
+                "BCC": 39,
+                "GBC": 13,
+                "OBC": 5,
+                "CEN": 5,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 1001,
+        "end_date": "2026-09-29",
+        "margin_of_error": 3.7,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 40,
+                "BCC": 42,
+                "GBC": 10,
+                "OBC": 3,
+                "CEN": 3,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Pollara",
+        "respondents": 3017,
+        "end_date": "2026-09-30",
+        "margin_of_error": 1.8,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 38,
+                "BCC": 38,
+                "GBC": 13,
+                "OBC": 5,
+                "CEN": 4,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 827,
+        "end_date": "2026-10-01",
+        "margin_of_error": 3.4,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 37.2,
+                "BCC": 44.7,
+                "GBC": 11.2,
+                "OBC": 5.7,
+                "CEN": 1.1
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 1013,
+        "end_date": "2026-10-03",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 43,
+                "BCC": 48,
+                "GBC": 7,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Pollara",
+        "respondents": 1438,
+        "end_date": "2026-10-07",
+        "margin_of_error": 2.6,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 38,
+                "BCC": 41,
+                "GBC": 11,
+                "OBC": 5,
+                "CEN": 4,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-10-08",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 37,
+                "BCC": 43,
+                "GBC": 10,
+                "OBC": 4,
+                "CEN": 3,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 513,
+        "end_date": "2026-10-11",
+        "margin_of_error": 4.3,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 38,
+                "BCC": 43,
+                "GBC": 11,
+                "OBC": 5,
+                "CEN": 2,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Research Co.",
+        "respondents": 808,
+        "end_date": "2026-10-11",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 42,
+                "BCC": 44,
+                "GBC": 8,
+                "OBC": 2,
+                "CEN": 2,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 1356,
+        "end_date": "2026-10-11",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 38,
+                "BCC": 43,
+                "GBC": 11,
+                "OBC": 4,
+                "CEN": 2,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1000,
+        "end_date": "2026-10-12",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 40,
+                "BCC": 42,
+                "GBC": 9,
+                "OBC": 4,
+                "CEN": 3,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Pollara",
+        "respondents": 1212,
+        "end_date": "2026-10-13",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 36,
+                "BCC": 41,
+                "GBC": 13,
+                "OBC": 5,
+                "CEN": 4,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 907,
+        "end_date": "2026-10-18",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 36,
+                "BCC": 42,
+                "GBC": 15,
+                "OBC": 5,
+                "CEN": 3
+            }
+        }
+    },
+    {
+        "Company": "Pollara",
+        "respondents": 973,
+        "end_date": "2026-10-18",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 36,
+                "BCC": 43,
+                "GBC": 12,
+                "OBC": 4,
+                "CEN": 3,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Innovative Research",
+        "respondents": 1000,
+        "end_date": "2026-10-19",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 38,
+                "BCC": 43,
+                "GBC": 12,
+                "OBC": 4,
+                "CEN": 2,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 793,
+        "end_date": "2026-10-19",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 43,
+                "BCC": 46,
+                "GBC": 8,
+                "OBC": 1,
+                "CEN": 1,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Pollara",
+        "respondents": 2202,
+        "end_date": "2026-10-21",
+        "margin_of_error": 2.1,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 37,
+                "BCC": 42,
+                "GBC": 13,
+                "OBC": 4,
+                "CEN": 3,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 702,
+        "end_date": "2026-10-22",
+        "margin_of_error": 3.7,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 39,
+                "BCC": 45,
+                "GBC": 12,
+                "OTH": 4
+            },
+            "Metro Vancouver": {
+                "BCC": 46,
+                "BCNDP": 41,
+                "GBC": 10
+            },
+            "Vancouver Island": {
+                "BCNDP": 42,
+                "BCC": 32,
+                "GBC": 24
+            },
+            "Rest of BC": {
+                "BCC": 50,
+                "BCNDP": 36,
+                "GBC": 10
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 1260,
+        "end_date": "2026-10-22",
+        "margin_of_error": 3.3,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 39,
+                "BCC": 44,
+                "GBC": 13,
+                "OBC": 2,
+                "CEN": 1,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1072,
+        "end_date": "2026-10-22",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 39,
+                "BCC": 44,
+                "GBC": 13,
+                "OBC": 2,
+                "CEN": 1,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Forum Research",
+        "respondents": 765,
+        "end_date": "2026-10-23",
+        "margin_of_error": 4,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 40,
+                "BCC": 45,
+                "GBC": 12,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 1043,
+        "end_date": "2026-10-23",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 37,
+                "BCC": 43,
+                "GBC": 17,
+                "OBC": 2,
+                "CEN": 1
+            }
+        }
+    },
+    {
+        "Company": "Research Co.",
+        "respondents": 802,
+        "end_date": "2026-10-23",
+        "margin_of_error": 3.5,
+        "regions": {
+            "Provincial": {
+                "BCNDP": 40,
+                "BCC": 44,
+                "GBC": 10,
+                "OBC": 2,
+                "CEN": 2,
+                "OTH": 1
+            }
+        }
+    }
+]

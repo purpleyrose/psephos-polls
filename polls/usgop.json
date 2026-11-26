@@ -1,0 +1,1768 @@
+[
+    {
+        "Company": "Fabrizio, Lee & Associates",
+        "respondents": 600,
+        "end_date": "2025-02-27",
+        "margin_of_error": 4,
+        "regions": {
+            "Florida": {
+                "JD Vance": 47,
+                "Ron DeSantis": 33
+            }
+        }
+    },
+    {
+        "Company": "Spry Strategies",
+        "respondents": 600,
+        "end_date": "2025-03-10",
+        "margin_of_error": 4,
+        "regions": {
+            "Tennessee": {
+                "JD Vance": 55.2,
+                "Marco Rubio": 6,
+                "Ron DeSantis": 7,
+                "Other": 2.9
+            }
+        }
+    },
+    {
+        "Company": "Poll Decision Science",
+        "respondents": 564,
+        "end_date": "2025-04-15",
+        "margin_of_error": 4.1,
+        "regions": {
+            "Iowa": {
+                "JD Vance": 47,
+                "Marco Rubio": 8,
+                "Ron DeSantis": 8,
+                "Ted Cruz": 6,
+                "Nikki Haley": 12,
+                "Vivek Ramaswamy": 9,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "yes. every kid.",
+        "respondents": 406,
+        "end_date": "2025-07-21",
+        "margin_of_error": 4.9,
+        "regions": {
+            "South Carolina": {
+                "JD Vance": 46,
+                "Marco Rubio": 4,
+                "Donald Trump Jr.": 8,
+                "Ron DeSantis": 6,
+                "Nikki Haley": 12,
+                "Other": 11
+            }
+        }
+    },
+    {
+        "Company": "yes. every kid.",
+        "respondents": 608,
+        "end_date": "2025-07-23",
+        "margin_of_error": 4,
+        "regions": {
+            "Georgia": {
+                "JD Vance": 48,
+                "Marco Rubio": 7,
+                "Donald Trump Jr.": 9,
+                "Ron DeSantis": 9,
+                "Other": 18
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 405,
+        "end_date": "2025-07-30",
+        "margin_of_error": 4.9,
+        "regions": {
+            "North Carolina": {
+                "JD Vance": 53.3,
+                "Marco Rubio": 5.3,
+                "Ron DeSantis": 7.4,
+                "Robert F. Kennedy Jr.": 5.1,
+                "Nikki Haley": 2.7,
+                "Vivek Ramaswamy": 3,
+                "Other": 8.3
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 221,
+        "end_date": "2025-08-05",
+        "margin_of_error": 6.6,
+        "regions": {
+            "California": {
+                "JD Vance": 39.6,
+                "Marco Rubio": 4.2,
+                "Ron DeSantis": 8.8,
+                "Robert F. Kennedy Jr.": 9.9,
+                "Ted Cruz": 6.4,
+                "Nikki Haley": 4.6,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 491,
+        "end_date": "2025-08-12",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Texas": {
+                "JD Vance": 44.6,
+                "Marco Rubio": 5.8,
+                "Ron DeSantis": 6.1,
+                "Robert F. Kennedy Jr.": 4.9,
+                "Ted Cruz": 8.8,
+                "Other": 13
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 490,
+        "end_date": "2025-08-19",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Ohio": {
+                "JD Vance": 55.4,
+                "Marco Rubio": 8.9,
+                "Ron DeSantis": 6.7,
+                "Nikki Haley": 4,
+                "Other": 11.8
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 791,
+        "end_date": "2025-08-27",
+        "margin_of_error": 3.5,
+        "regions": {
+            "New Hampshire": {
+                "JD Vance": 56,
+                "Marco Rubio": 7,
+                "Ron DeSantis": 8,
+                "Nikki Haley": 3,
+                "Other": 14
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 380,
+        "end_date": "2025-10-21",
+        "margin_of_error": 5,
+        "regions": {
+            "Maine": {
+                "JD Vance": 60,
+                "Marco Rubio": 4,
+                "Ron DeSantis": 11,
+                "Ted Cruz": 3,
+                "Nikki Haley": 4,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 679,
+        "end_date": "2025-10-21",
+        "margin_of_error": 3.8,
+        "regions": {
+            "New Hampshire": {
+                "JD Vance": 51,
+                "Marco Rubio": 5,
+                "Ron DeSantis": 3,
+                "Nikki Haley": 9,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 186,
+        "end_date": "2025-10-21",
+        "margin_of_error": 7.2,
+        "regions": {
+            "Vermont": {
+                "JD Vance": 61,
+                "Marco Rubio": 5,
+                "Ron DeSantis": 6,
+                "Nikki Haley": 4,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 310,
+        "end_date": "2025-11-18",
+        "margin_of_error": 5.6,
+        "regions": {
+            "Nevada": {
+                "JD Vance": 63.3,
+                "Marco Rubio": 6.7,
+                "Ron DeSantis": 5.8,
+                "Vivek Ramaswamy": 3.6,
+                "Other": 8.7
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 1000,
+        "end_date": "2025-11-19",
+        "margin_of_error": 3.1,
+        "regions": {
+            "New Hampshire": {
+                "JD Vance": 57,
+                "Marco Rubio": 9,
+                "Ron DeSantis": 7,
+                "Nikki Haley": 4,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "Emerson College/Nexstar Media",
+        "respondents": 339,
+        "end_date": "2025-12-02",
+        "margin_of_error": 5.3,
+        "regions": {
+            "California": {
+                "JD Vance": 51.8,
+                "Marco Rubio": 11.2,
+                "Ron DeSantis": 5.7,
+                "Robert F. Kennedy Jr.": 10.2,
+                "Ted Cruz": 2.2,
+                "Nikki Haley": 3.1,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Zogby Analytics",
+        "respondents": 340,
+        "end_date": "2026-01-07",
+        "margin_of_error": 5.3,
+        "regions": {
+            "National": {
+                "JD Vance": 58,
+                "Marco Rubio": 8,
+                "Ron DeSantis": 9,
+                "Ted Cruz": 3,
+                "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 2250,
+        "end_date": "2026-01-14",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "JD Vance": 41,
+                "Marco Rubio": 7,
+                "Donald Trump Jr.": 11,
+                "Ron DeSantis": 8,
+                "Robert F. Kennedy Jr.": 1,
+                "Ted Cruz": 2,
+                "Nikki Haley": 1,
+                "Vivek Ramaswamy": 2,
+                "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 1306,
+        "end_date": "2026-01-24",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "JD Vance": 46,
+                "Marco Rubio": 7,
+                "Ron DeSantis": 10,
+                "Robert F. Kennedy Jr.": 7,
+                "Ted Cruz": 4,
+                "Nikki Haley": 5,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 430,
+        "end_date": "2026-01-26",
+        "margin_of_error": 4.7,
+        "regions": {
+            "National": {
+                "JD Vance": 40,
+                "Marco Rubio": 6,
+                "Donald Trump Jr.": 12,
+                "Ron DeSantis": 7,
+                "Robert F. Kennedy Jr.": 4,
+                "Ted Cruz": 1,
+                "Nikki Haley": 5,
+                "Vivek Ramaswamy": 3,
+                "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 442,
+        "end_date": "2026-01-27",
+        "margin_of_error": 4.7,
+        "regions": {
+            "National": {
+                "JD Vance": 42,
+                "Marco Rubio": 4,
+                "Donald Trump Jr.": 16,
+                "Ron DeSantis": 7,
+                "Nikki Haley": 4,
+                "Vivek Ramaswamy": 2,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "Harvard Harris",
+        "respondents": 2000,
+        "end_date": "2026-01-29",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "JD Vance": 53,
+                "Marco Rubio": 17,
+                "Donald Trump Jr.": 21,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "I&I/TIPP",
+        "respondents": 478,
+        "end_date": "2026-01-29",
+        "margin_of_error": 4.5,
+        "regions": {
+            "National": {
+                "JD Vance": 43,
+                "Marco Rubio": 5,
+                "Donald Trump Jr.": 18,
+                "Ron DeSantis": 5,
+                "Ted Cruz": 2,
+                "Nikki Haley": 2,
+                "Vivek Ramaswamy": 2,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Focaldata",
+        "respondents": 1148,
+        "end_date": "2026-02-10",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "JD Vance": 52,
+                "Marco Rubio": 9,
+                "Donald Trump Jr.": 14,
+                "Ron DeSantis": 8,
+                "Robert F. Kennedy Jr.": 6,
+                "Ted Cruz": 3,
+                "Nikki Haley": 3,
+                "Vivek Ramaswamy": 4,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 664,
+        "end_date": "2026-02-16",
+        "margin_of_error": 3.8,
+        "regions": {
+            "New Hampshire": {
+                "JD Vance": 53,
+                "Marco Rubio": 7,
+                "Ron DeSantis": 6,
+                "Nikki Haley": 9,
+                "Other": 12
+            }
+        }
+    },
+    {
+        "Company": "YouGov/BGSU",
+        "respondents": 463,
+        "end_date": "2026-02-18",
+        "margin_of_error": 4.6,
+        "regions": {
+            "National": {
+                "JD Vance": 51,
+                "Marco Rubio": 15,
+                "Donald Trump Jr.": 8,
+                "Ron DeSantis": 9,
+                "Robert F. Kennedy Jr.": 2,
+                "Ted Cruz": 2,
+                "Nikki Haley": 2,
+                "Other": 11
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 454,
+        "end_date": "2026-02-22",
+        "margin_of_error": 4.6,
+        "regions": {
+            "National": {
+                "JD Vance": 52,
+                "Marco Rubio": 20,
+                "Ron DeSantis": 6,
+                "Robert F. Kennedy Jr.": 4,
+                "Ted Cruz": 1,
+                "Nikki Haley": 3
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 429,
+        "end_date": "2026-02-23",
+        "margin_of_error": 4.7,
+        "regions": {
+            "National": {
+                "JD Vance": 37,
+                "Marco Rubio": 11,
+                "Donald Trump Jr.": 14,
+                "Ron DeSantis": 8,
+                "Robert F. Kennedy Jr.": 3,
+                "Ted Cruz": 3,
+                "Nikki Haley": 3,
+                "Vivek Ramaswamy": 3,
+                "Other": 11
+            }
+        }
+    },
+    {
+        "Company": "Harvard Harris",
+        "respondents": 1999,
+        "end_date": "2026-02-26",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "JD Vance": 43,
+                "Marco Rubio": 14,
+                "Donald Trump Jr.": 27,
+                "Ron DeSantis": 8,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "UC Berkeley Citrin Center/TrueDot/Politico",
+        "respondents": 362,
+        "end_date": "2026-03-03",
+        "margin_of_error": 5.2,
+        "regions": {
+            "California": {
+                "JD Vance": 43,
+                "Marco Rubio": 15,
+                "Ron DeSantis": 4,
+                "Ted Cruz": 3,
+                "Nikki Haley": 3,
+                "Other": 17
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 665,
+        "end_date": "2026-03-18",
+        "margin_of_error": 3.8,
+        "regions": {
+            "New Hampshire": {
+                "JD Vance": 46,
+                "Marco Rubio": 27,
+                "Ron DeSantis": 5,
+                "Nikki Haley": 5,
+                "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 529,
+        "end_date": "2026-03-23",
+        "margin_of_error": 4.3,
+        "regions": {
+            "New Hampshire": {
+                "JD Vance": 42.8,
+                "Marco Rubio": 17.7,
+                "Ron DeSantis": 4.5,
+                "Nikki Haley": 6.2,
+                "Other": 8.5
+            }
+        }
+    },
+    {
+        "Company": "Harvard Harris",
+        "respondents": 1000,
+        "end_date": "2026-03-26",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "JD Vance": 42,
+                "Marco Rubio": 17,
+                "Donald Trump Jr.": 20,
+                "Ron DeSantis": 10,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports",
+        "respondents": 385,
+        "end_date": "2026-04-13",
+        "margin_of_error": 5,
+        "regions": {
+            "National": {
+                "JD Vance": 47,
+                "Marco Rubio": 20,
+                "Ron DeSantis": 7,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 968,
+        "end_date": "2026-04-13",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "JD Vance": 36,
+                "Marco Rubio": 15,
+                "Donald Trump Jr.": 13,
+                "Ron DeSantis": 6,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 457,
+        "end_date": "2026-04-15",
+        "margin_of_error": 4.6,
+        "regions": {
+            "National": {
+                "JD Vance": 35,
+                "Marco Rubio": 15,
+                "Donald Trump Jr.": 13,
+                "Ron DeSantis": 7,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 409,
+        "end_date": "2026-04-20",
+        "margin_of_error": 4.8,
+        "regions": {
+            "National": {
+                "JD Vance": 42,
+                "Marco Rubio": 14,
+                "Donald Trump Jr.": 10,
+                "Ron DeSantis": 8,
+                "Robert F. Kennedy Jr.": 2,
+                "Ted Cruz": 1,
+                "Vivek Ramaswamy": 2,
+                "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "Verasight",
+        "respondents": 802,
+        "end_date": "2026-04-23",
+        "margin_of_error": 3.5,
+        "regions": {
+            "National": {
+                "JD Vance": 36.7,
+                "Marco Rubio": 15.8,
+                "Donald Trump Jr.": 13.3,
+                "Ron DeSantis": 7.1,
+                "Ted Cruz": 1.9,
+                "Nikki Haley": 3.8,
+                "Vivek Ramaswamy": 2.7,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "yes. every kid.",
+        "respondents": 603,
+        "end_date": "2026-04-24",
+        "margin_of_error": 4,
+        "regions": {
+            "Georgia": {
+                "JD Vance": 44,
+                "Marco Rubio": 22,
+                "Donald Trump Jr.": 8,
+                "Ron DeSantis": 6,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "Glengariff Group",
+        "respondents": 500,
+        "end_date": "2026-04-24",
+        "margin_of_error": 4.4,
+        "regions": {
+            "Michigan": {
+                "JD Vance": 52.5,
+                "Marco Rubio": 26.7,
+                "Donald Trump Jr.": 2.8,
+                "Ron DeSantis": 7.9,
+                "Other": 0.8
+            }
+        }
+    },
+    {
+        "Company": "AtlasIntel",
+        "respondents": 2069,
+        "end_date": "2026-05-07",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "JD Vance": 29.6,
+                "Marco Rubio": 45.4,
+                "Donald Trump Jr.": 0.4,
+                "Ron DeSantis": 11.2,
+                "Vivek Ramaswamy": 1.4,
+                "Other": 13
+            }
+        }
+    },
+    {
+        "Company": "Praecones Analytica/NH Journal",
+        "respondents": 350,
+        "end_date": "2026-05-13",
+        "margin_of_error": 5.2,
+        "regions": {
+            "New Hampshire": {
+                "JD Vance": 42.7,
+                "Marco Rubio": 10.2,
+                "Ron DeSantis": 5.1,
+                "Nikki Haley": 8.5,
+                "Other": 33.3
+            }
+        }
+    },
+    {
+        "Company": "Change Research",
+        "respondents": 951,
+        "end_date": "2026-05-16",
+        "margin_of_error": 3.2,
+        "regions": {
+            "Florida": {
+                "JD Vance": 32,
+                "Marco Rubio": 33,
+                "Ron DeSantis": 19
+            }
+        }
+    },
+    {
+        "Company": "Lord Ashcroft Polls",
+        "respondents": 3804,
+        "end_date": "2026-05-17",
+        "margin_of_error": 1.6,
+        "regions": {
+            "National": {
+                "JD Vance": 32,
+                "Marco Rubio": 13,
+                "Donald Trump Jr.": 22,
+                "Ron DeSantis": 7,
+                "Robert F. Kennedy Jr.": 5,
+                "Ted Cruz": 3,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 418,
+        "end_date": "2026-05-18",
+        "margin_of_error": 4.8,
+        "regions": {
+            "National": {
+                "JD Vance": 36,
+                "Marco Rubio": 12,
+                "Donald Trump Jr.": 6,
+                "Ron DeSantis": 12,
+                "Robert F. Kennedy Jr.": 2,
+                "Ted Cruz": 2,
+                "Vivek Ramaswamy": 3,
+                "Other": 12
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 431,
+        "end_date": "2026-05-18",
+        "margin_of_error": 4.7,
+        "regions": {
+            "National": {
+                "JD Vance": 32,
+                "Marco Rubio": 15,
+                "Donald Trump Jr.": 13,
+                "Ron DeSantis": 6,
+                "Nikki Haley": 5,
+                "Vivek Ramaswamy": 2,
+                "Other": 11
+            }
+        }
+    },
+    {
+        "Company": "Daily Mail/JL Partners",
+        "respondents": 496,
+        "end_date": "2026-05-19",
+        "margin_of_error": 4.4,
+        "regions": {
+            "National": {
+                "JD Vance": 47,
+                "Marco Rubio": 18,
+                "Ron DeSantis": 9,
+                "Ted Cruz": 4,
+                "Nikki Haley": 3,
+                "Vivek Ramaswamy": 3,
+                "Other": 16
+            }
+        }
+    },
+    {
+        "Company": "Overton Insights",
+        "respondents": 509,
+        "end_date": "2026-05-20",
+        "margin_of_error": 4.3,
+        "regions": {
+            "National": {
+                "JD Vance": 39,
+                "Marco Rubio": 32,
+                "Ron DeSantis": 9,
+                "Nikki Haley": 4,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 432,
+        "end_date": "2026-05-25",
+        "margin_of_error": 4.7,
+        "regions": {
+            "National": {
+                "JD Vance": 35.5,
+                "Marco Rubio": 34.6,
+                "Ron DeSantis": 5.4,
+                "Robert F. Kennedy Jr.": 3.1,
+                "Ted Cruz": 0.7,
+                "Nikki Haley": 4.6,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 1148,
+        "end_date": "2026-05-27",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "JD Vance": 37.4,
+                "Marco Rubio": 16.1,
+                "Ron DeSantis": 7.2,
+                "Robert F. Kennedy Jr.": 5.9,
+                "Ted Cruz": 3.3,
+                "Nikki Haley": 3.8,
+                "Other": 13.4
+            }
+        }
+    },
+    {
+        "Company": "I&I/TIPP",
+        "respondents": 561,
+        "end_date": "2026-05-28",
+        "margin_of_error": 4.1,
+        "regions": {
+            "National": {
+                "JD Vance": 29,
+                "Marco Rubio": 12,
+                "Donald Trump Jr.": 19,
+                "Ron DeSantis": 6,
+                "Robert F. Kennedy Jr.": 4,
+                "Ted Cruz": 3,
+                "Nikki Haley": 2,
+                "Vivek Ramaswamy": 1,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "Harvard Harris",
+        "respondents": 1725,
+        "end_date": "2026-05-31",
+        "margin_of_error": 2.4,
+        "regions": {
+            "National": {
+                "JD Vance": 45,
+                "Marco Rubio": 21,
+                "Donald Trump Jr.": 21,
+                "Other": 12
+            }
+        }
+    },
+    {
+        "Company": "Focal Data",
+        "respondents": 667,
+        "end_date": "2026-06-01",
+        "margin_of_error": 3.8,
+        "regions": {
+            "National": {
+                "JD Vance": 37,
+                "Marco Rubio": 18,
+                "Donald Trump Jr.": 10,
+                "Ron DeSantis": 9,
+                "Robert F. Kennedy Jr.": 5,
+                "Ted Cruz": 3,
+                "Vivek Ramaswamy": 3,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Noble Predictive Insight",
+        "respondents": 1046,
+        "end_date": "2026-06-04",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "JD Vance": 36,
+                "Marco Rubio": 17,
+                "Ron DeSantis": 7,
+                "Ted Cruz": 5,
+                "Nikki Haley": 3,
+                "Vivek Ramaswamy": 3,
+                "Other": 13
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 1121,
+        "end_date": "2026-06-09",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "JD Vance": 38,
+                "Marco Rubio": 19,
+                "Donald Trump Jr.": 13,
+                "Ron DeSantis": 7,
+                "Robert F. Kennedy Jr.": 3,
+                "Ted Cruz": 3,
+                "Vivek Ramaswamy": 2,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 418,
+        "end_date": "2026-06-14",
+        "margin_of_error": 4.8,
+        "regions": {
+            "National": {
+                "JD Vance": 42,
+                "Marco Rubio": 15,
+                "Donald Trump Jr.": 7,
+                "Ron DeSantis": 6,
+                "Robert F. Kennedy Jr.": 3,
+                "Ted Cruz": 2,
+                "Vivek Ramaswamy": 3,
+                "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 440,
+        "end_date": "2026-06-23",
+        "margin_of_error": 4.7,
+        "regions": {
+            "National": {
+                "JD Vance": 35,
+                "Marco Rubio": 15,
+                "Donald Trump Jr.": 14,
+                "Ron DeSantis": 5,
+                "Ted Cruz": 3,
+                "Nikki Haley": 3,
+                "Vivek Ramaswamy": 4,
+                "Other": 11
+            }
+        }
+    },
+    {
+        "Company": "Minnesota Private Business Council",
+        "respondents": 1601,
+        "end_date": "2026-06-25",
+        "margin_of_error": 2.4,
+        "regions": {
+            "Minnesota": {
+                "JD Vance": 47.4,
+                "Marco Rubio": 31.4,
+                "Ron DeSantis": 3.8,
+                "Other": 8.2
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 739,
+        "end_date": "2026-06-25",
+        "margin_of_error": 3.6,
+        "regions": {
+            "New Hampshire": {
+                "JD Vance": 37,
+                "Marco Rubio": 30,
+                "Ron DeSantis": 7,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "JL Partners/Daily Mail",
+        "respondents": 517,
+        "end_date": "2026-06-26",
+        "margin_of_error": 4.3,
+        "regions": {
+            "National": {
+                "JD Vance": 51,
+                "Marco Rubio": 15,
+                "Ron DeSantis": 9,
+                "Ted Cruz": 6,
+                "Nikki Haley": 2,
+                "Vivek Ramaswamy": 2,
+                "Other": 16
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 1166,
+        "end_date": "2026-06-28",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "JD Vance": 37,
+                "Marco Rubio": 18,
+                "Ron DeSantis": 8,
+                "Robert F. Kennedy Jr.": 7,
+                "Ted Cruz": 5,
+                "Nikki Haley": 4,
+                "Other": 16
+            }
+        }
+    },
+    {
+        "Company": "Focal Data",
+        "respondents": 727,
+        "end_date": "2026-06-30",
+        "margin_of_error": 3.6,
+        "regions": {
+            "National": {
+                "JD Vance": 40,
+                "Marco Rubio": 18,
+                "Donald Trump Jr.": 9,
+                "Ron DeSantis": 7,
+                "Robert F. Kennedy Jr.": 5,
+                "Ted Cruz": 2,
+                "Vivek Ramaswamy": 2,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Zogby",
+        "respondents": 375,
+        "end_date": "2026-07-04",
+        "margin_of_error": 5.1,
+        "regions": {
+            "National": {
+                "JD Vance": 51,
+                "Marco Rubio": 13,
+                "Ron DeSantis": 13,
+                "Ted Cruz": 5,
+                "Other": 11
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights",
+        "respondents": 480,
+        "end_date": "2026-07-07",
+        "margin_of_error": 4.5,
+        "regions": {
+            "National": {
+                "JD Vance": 42,
+                "Marco Rubio": 26,
+                "Ron DeSantis": 9,
+                "Ted Cruz": 4,
+                "Nikki Haley": 3
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 369,
+        "end_date": "2026-07-10",
+        "margin_of_error": 5.1,
+        "regions": {
+            "National": {
+                "JD Vance": 32,
+                "Marco Rubio": 19,
+                "Donald Trump Jr.": 11,
+                "Ron DeSantis": 4,
+                "Robert F. Kennedy Jr.": 1,
+                "Ted Cruz": 2,
+                "Nikki Haley": 2,
+                "Vivek Ramaswamy": 2,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "Harvard Harris",
+        "respondents": 1776,
+        "end_date": "2026-07-12",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "JD Vance": 42,
+                "Marco Rubio": 22,
+                "Donald Trump Jr.": 18,
+                "Robert F. Kennedy Jr.": 6,
+                "Nikki Haley": 6,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 1004,
+        "end_date": "2026-07-13",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "JD Vance": 38,
+                "Marco Rubio": 15,
+                "Donald Trump Jr.": 8,
+                "Ron DeSantis": 9,
+                "Robert F. Kennedy Jr.": 3,
+                "Ted Cruz": 2,
+                "Vivek Ramaswamy": 3,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1000,
+        "end_date": "2026-07-20",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "JD Vance": 39,
+                "Marco Rubio": 38,
+                "Donald Trump Jr.": 5,
+                "Ron DeSantis": 5,
+                "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "University of New Hampshire",
+        "respondents": 573,
+        "end_date": "2026-07-20",
+        "margin_of_error": 4.1,
+        "regions": {
+            "New Hampshire": {
+                "JD Vance": 36,
+                "Marco Rubio": 26,
+                "Ron DeSantis": 6,
+                "Nikki Haley": 8,
+                "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights",
+        "respondents": 635,
+        "end_date": "2026-07-29",
+        "margin_of_error": 3.9,
+        "regions": {
+            "Florida": {
+                "JD Vance": 24.2,
+                "Marco Rubio": 42,
+                "Ron DeSantis": 12.9,
+                "Ted Cruz": 0.9
+            }
+        }
+    },
+    {
+        "Company": "Wick.io",
+        "respondents": 600,
+        "end_date": "2026-08-01",
+        "margin_of_error": 4,
+        "regions": {
+            "Tennessee": {
+                "JD Vance": 39.1,
+                "Marco Rubio": 31.8,
+                "Ron DeSantis": 5.6,
+                "Nikki Haley": 3.4,
+                "Other": 4.2
+            }
+        }
+    },
+    {
+        "Company": "Focal Data",
+        "respondents": 874,
+        "end_date": "2026-08-11",
+        "margin_of_error": 3.3,
+        "regions": {
+            "National": {
+                "JD Vance": 42,
+                "Marco Rubio": 18,
+                "Donald Trump Jr.": 10,
+                "Ron DeSantis": 8,
+                "Robert F. Kennedy Jr.": 6,
+                "Ted Cruz": 3,
+                "Vivek Ramaswamy": 3
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 678,
+        "end_date": "2026-08-18",
+        "margin_of_error": 3.8,
+        "regions": {
+            "New Hampshire": {
+                "JD Vance": 38,
+                "Marco Rubio": 36,
+                "Ron DeSantis": 5,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 433,
+        "end_date": "2026-08-24",
+        "margin_of_error": 4.7,
+        "regions": {
+            "National": {
+                "JD Vance": 32,
+                "Marco Rubio": 12,
+                "Donald Trump Jr.": 19,
+                "Ron DeSantis": 6,
+                "Ted Cruz": 2,
+                "Nikki Haley": 5,
+                "Vivek Ramaswamy": 3,
+                "Other": 13
+            }
+        }
+    },
+    {
+        "Company": "Targoz Market Research",
+        "respondents": 608,
+        "end_date": "2026-08-26",
+        "margin_of_error": 4,
+        "regions": {
+            "Tennessee": {
+                "JD Vance": 56,
+                "Marco Rubio": 22,
+                "Ron DeSantis": 11,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Overton Insights",
+        "respondents": 578,
+        "end_date": "2026-08-26",
+        "margin_of_error": 4.1,
+        "regions": {
+            "Texas": {
+                "JD Vance": 28.8,
+                "Marco Rubio": 29.5,
+                "Donald Trump Jr.": 4.5,
+                "Ron DeSantis": 11.2,
+                "Ted Cruz": 6.5,
+                "Other": 13.6
+            }
+        }
+    },
+    {
+        "Company": "Quantus Insights",
+        "respondents": 473,
+        "end_date": "2026-08-28",
+        "margin_of_error": 4.5,
+        "regions": {
+            "National": {
+                "JD Vance": 41,
+                "Marco Rubio": 29,
+                "Donald Trump Jr.": 9,
+                "Ron DeSantis": 6,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Bowling Green State University/YouGov",
+        "respondents": 499,
+        "end_date": "2026-09-01",
+        "margin_of_error": 4.4,
+        "regions": {
+            "National": {
+                "JD Vance": 44,
+                "Marco Rubio": 21,
+                "Donald Trump Jr.": 8,
+                "Ron DeSantis": 7,
+                "Robert F. Kennedy Jr.": 2,
+                "Ted Cruz": 3,
+                "Nikki Haley": 1,
+                "Other": 16
+            }
+        }
+    },
+    {
+        "Company": "Focaldata",
+        "respondents": 662,
+        "end_date": "2026-09-02",
+        "margin_of_error": 3.8,
+        "regions": {
+            "National": {
+                "JD Vance": 43,
+                "Marco Rubio": 21,
+                "Donald Trump Jr.": 7,
+                "Ron DeSantis": 9,
+                "Robert F. Kennedy Jr.": 4,
+                "Ted Cruz": 4,
+                "Vivek Ramaswamy": 2,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 1110,
+        "end_date": "2026-09-15",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "JD Vance": 38,
+                "Marco Rubio": 16,
+                "Ron DeSantis": 8,
+                "Robert F. Kennedy Jr.": 6,
+                "Ted Cruz": 4,
+                "Nikki Haley": 6,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "Clarity Campaign Labs",
+        "respondents": 406,
+        "end_date": "2026-09-16",
+        "margin_of_error": 4.9,
+        "regions": {
+            "National": {
+                "JD Vance": 35,
+                "Marco Rubio": 16,
+                "Donald Trump Jr.": 12,
+                "Ron DeSantis": 12,
+                "Robert F. Kennedy Jr.": 5,
+                "Ted Cruz": 3,
+                "Other": 3
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 424,
+        "end_date": "2026-09-21",
+        "margin_of_error": 4.8,
+        "regions": {
+            "National": {
+                "JD Vance": 38,
+                "Marco Rubio": 20,
+                "Donald Trump Jr.": 6,
+                "Ron DeSantis": 8,
+                "Robert F. Kennedy Jr.": 3,
+                "Ted Cruz": 3,
+                "Vivek Ramaswamy": 2,
+                "Other": 11
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 430,
+        "end_date": "2026-09-22",
+        "margin_of_error": 4.7,
+        "regions": {
+            "National": {
+                "JD Vance": 35,
+                "Marco Rubio": 15,
+                "Donald Trump Jr.": 14,
+                "Ron DeSantis": 6,
+                "Ted Cruz": 3,
+                "Nikki Haley": 3,
+                "Vivek Ramaswamy": 2,
+                "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 328,
+        "end_date": "2026-09-23",
+        "margin_of_error": 5.4,
+        "regions": {
+            "Georgia": {
+                "JD Vance": 37.5,
+                "Marco Rubio": 15.6,
+                "Ron DeSantis": 12.9,
+                "Other": 13.7
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 376,
+        "end_date": "2026-09-26",
+        "margin_of_error": 5.1,
+        "regions": {
+            "Texas": {
+                "JD Vance": 40.6,
+                "Marco Rubio": 16,
+                "Ron DeSantis": 4.8,
+                "Robert F. Kennedy Jr.": 6.7,
+                "Ted Cruz": 6.5,
+                "Other": 14.8
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 340,
+        "end_date": "2026-09-27",
+        "margin_of_error": 5.3,
+        "regions": {
+            "Ohio": {
+                "JD Vance": 40.7,
+                "Marco Rubio": 14.4,
+                "Ron DeSantis": 6.1,
+                "Nikki Haley": 6.2,
+                "Other": 14.7
+            }
+        }
+    },
+    {
+        "Company": "Harvard Harris",
+        "respondents": 1000,
+        "end_date": "2026-09-28",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "JD Vance": 39,
+                "Marco Rubio": 17,
+                "Donald Trump Jr.": 24,
+                "Robert F. Kennedy Jr.": 9,
+                "Nikki Haley": 5,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 331,
+        "end_date": "2026-09-29",
+        "margin_of_error": 5.4,
+        "regions": {
+            "North Carolina": {
+                "JD Vance": 40,
+                "Marco Rubio": 18,
+                "Ron DeSantis": 9,
+                "Robert F. Kennedy Jr.": 10,
+                "Nikki Haley": 5,
+                "Other": 12
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 249,
+        "end_date": "2026-09-30",
+        "margin_of_error": 6.2,
+        "regions": {
+            "Minnesota": {
+                "JD Vance": 40,
+                "Marco Rubio": 22.5,
+                "Ron DeSantis": 8.3,
+                "Nikki Haley": 4.5,
+                "Other": 13.9
+            }
+        }
+    },
+    {
+        "Company": "Focaldata/Financial Times",
+        "respondents": 803,
+        "end_date": "2026-10-05",
+        "margin_of_error": 3.5,
+        "regions": {
+            "National": {
+                "JD Vance": 38,
+                "Marco Rubio": 24,
+                "Donald Trump Jr.": 7,
+                "Ron DeSantis": 9,
+                "Robert F. Kennedy Jr.": 4,
+                "Ted Cruz": 2,
+                "Vivek Ramaswamy": 1,
+                "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "Noble Predictive Insights/The Center Square",
+        "respondents": 1137,
+        "end_date": "2026-10-07",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "JD Vance": 44,
+                "Marco Rubio": 18,
+                "Ron DeSantis": 8,
+                "Ted Cruz": 5,
+                "Nikki Haley": 3,
+                "Vivek Ramaswamy": 2,
+                "Other": 13
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 417,
+        "end_date": "2026-10-19",
+        "margin_of_error": 4.8,
+        "regions": {
+            "National": {
+                "JD Vance": 38,
+                "Marco Rubio": 20,
+                "Donald Trump Jr.": 7,
+                "Ron DeSantis": 12,
+                "Robert F. Kennedy Jr.": 2,
+                "Ted Cruz": 4,
+                "Vivek Ramaswamy": 0,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "Saint Anselm College",
+        "respondents": 734,
+        "end_date": "2026-10-20",
+        "margin_of_error": 3.6,
+        "regions": {
+            "New Hampshire": {
+                "JD Vance": 38,
+                "Marco Rubio": 38,
+                "Ron DeSantis": 5,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "Clarity Campaign Labs",
+        "respondents": 413,
+        "end_date": "2026-10-21",
+        "margin_of_error": 4.8,
+        "regions": {
+            "National": {
+                "JD Vance": 40,
+                "Marco Rubio": 17,
+                "Donald Trump Jr.": 17,
+                "Ron DeSantis": 9,
+                "Robert F. Kennedy Jr.": 5,
+                "Ted Cruz": 2,
+                "Other": 2
+            }
+        }
+    },
+    {
+        "Company": "Big Data Poll",
+        "respondents": 376,
+        "end_date": "2026-10-30",
+        "margin_of_error": 5.1,
+        "regions": {
+            "Florida": {
+                "JD Vance": 40.6,
+                "Marco Rubio": 16,
+                "Ron DeSantis": 4.8,
+                "Robert F. Kennedy Jr.": 6.7,
+                "Ted Cruz": 6.5
+            }
+        }
+    },
+    {
+        "Company": "AtlasIntel",
+        "respondents": 3566,
+        "end_date": "2026-11-01",
+        "margin_of_error": 1.6,
+        "regions": {
+            "National": {
+                "JD Vance": 32.9,
+                "Marco Rubio": 45.6,
+                "Donald Trump Jr.": 2.3,
+                "Ron DeSantis": 4.5,
+                "Ted Cruz": 1.4,
+                "Other": 6.9
+            }
+        }
+    },
+    {
+        "Company": "Cygnal",
+        "respondents": 1000,
+        "end_date": "2026-11-05",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "JD Vance": 31,
+                "Marco Rubio": 34,
+                "Ron DeSantis": 14,
+                "Ted Cruz": 2,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "McLaughlin & Associates",
+        "respondents": 427,
+        "end_date": "2026-11-05",
+        "margin_of_error": 4.7,
+        "regions": {
+            "National": {
+                "JD Vance": 38,
+                "Marco Rubio": 17,
+                "Donald Trump Jr.": 14,
+                "Ron DeSantis": 7,
+                "Ted Cruz": 3,
+                "Nikki Haley": 4,
+                "Other": 6.9
+            }
+        }
+    },
+    {
+        "Company": "Rasmussen Reports",
+        "respondents": 384,
+        "end_date": "2026-11-09",
+        "margin_of_error": 5,
+        "regions": {
+            "National": {
+                "JD Vance": 32,
+                "Marco Rubio": 27,
+                "Donald Trump Jr.": 4,
+                "Ron DeSantis": 13,
+                "Robert F. Kennedy Jr.": 3,
+                "Ted Cruz": 5,
+                "Nikki Haley": 3,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "OnMessage",
+        "respondents": 250,
+        "end_date": "2026-11-10",
+        "margin_of_error": 6.2,
+        "regions": {
+            "Iowa": {
+                "JD Vance": 28,
+                "Marco Rubio": 49,
+                "Other": 11
+            }
+        }
+    },
+    {
+        "Company": "OnMessage",
+        "respondents": 250,
+        "end_date": "2026-11-10",
+        "margin_of_error": 6.2,
+        "regions": {
+            "Nevada": {
+                "JD Vance": 32,
+                "Marco Rubio": 53,
+                "Other": 8
+            }
+        }
+    },
+    {
+        "Company": "OnMessage",
+        "respondents": 250,
+        "end_date": "2026-11-10",
+        "margin_of_error": 6.2,
+        "regions": {
+            "New Hampshire": {
+                "JD Vance": 25,
+                "Marco Rubio": 44,
+                "Other": 12
+            }
+        }
+    },
+    {
+        "Company": "OnMessage",
+        "respondents": 250,
+        "end_date": "2026-11-10",
+        "margin_of_error": 6.2,
+        "regions": {
+            "South Carolina": {
+                "JD Vance": 28,
+                "Marco Rubio": 43,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "The Economist/YouGov",
+        "respondents": 366,
+        "end_date": "2026-11-11",
+        "margin_of_error": 5.1,
+        "regions": {
+            "National": {
+                "JD Vance": 40,
+                "Marco Rubio": 33,
+                "Ron DeSantis": 14,
+                "Nikki Haley": 1,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "The Rainey Center",
+        "respondents": 406,
+        "end_date": "2026-11-12",
+        "margin_of_error": 4.9,
+        "regions": {
+            "National": {
+                "JD Vance": 36,
+                "Marco Rubio": 24,
+                "Donald Trump Jr.": 7,
+                "Ron DeSantis": 10,
+                "Robert F. Kennedy Jr.": 4,
+                "Ted Cruz": 4,
+                "Nikki Haley": 1,
+                "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "Verasight",
+        "respondents": 632,
+        "end_date": "2026-11-13",
+        "margin_of_error": 3.9,
+        "regions": {
+            "National": {
+                "JD Vance": 27,
+                "Marco Rubio": 33,
+                "Donald Trump Jr.": 3,
+                "Ron DeSantis": 19,
+                "Ted Cruz": 3,
+                "Other": 6
+            }
+        }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 418,
+        "end_date": "2026-11-16",
+        "margin_of_error": 4.8,
+        "regions": {
+            "National": {
+                "JD Vance": 20,
+                "Marco Rubio": 36,
+                "Donald Trump Jr.": 0,
+                "Ron DeSantis": 7,
+                "Ted Cruz": 0,
+                "Nikki Haley": 0,
+                "Other": 24
+            }
+        }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 397,
+        "end_date": "2026-11-16",
+        "margin_of_error": 4.9,
+        "regions": {
+            "National": {
+                "JD Vance": 40,
+                "Marco Rubio": 26,
+                "Ron DeSantis": 12,
+                "Robert F. Kennedy Jr.": 4,
+                "Ted Cruz": 1,
+                "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "First Tuesday Strategies",
+        "respondents": 2062,
+        "end_date": "2026-11-19",
+        "margin_of_error": 2.2,
+        "regions": {
+            "South Carolina": {
+                "JD Vance": 20.6,
+                "Marco Rubio": 38.5,
+                "Ron DeSantis": 13.4,
+                "Nikki Haley": 1,
+                "Other": 11.1
+            }
+        }
+    },
+    {
+        "Company": "Riparian Research",
+        "respondents": 1045,
+        "end_date": "2026-11-24",
+        "margin_of_error": 3,
+        "regions": {
+            "Arizona": {
+                "JD Vance": 25,
+                "Marco Rubio": 49,
+                "Ron DeSantis": 14,
+                "Nikki Haley": 3,
+                "Other": 8
+            }
+        }
+    }
+]
