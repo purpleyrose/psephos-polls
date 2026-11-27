@@ -7028,5 +7028,29 @@
                 "Marine Le Pen": 65
             }
         }
+    },
+    {
+        "Company": "OpinionWay",
+        "respondents": 912,
+        "end_date": "2026-11-26",
+        "margin_of_error": 3.2,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 16,
+                "Fabien Roussel": 2,
+                "Karim Bouamrane": 0,
+                "Marine Tondelier": 1,
+                "Raphaël Glucksmann": 10,
+                "Gabriel Attal": 4,
+                "Édouard Philippe": 8,
+                "Dominique de Villepin": 2,
+                "David Lisnard": 12,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 33,
+                "Éric Zemmour": 3
+            }
+        }
     }
 ]
