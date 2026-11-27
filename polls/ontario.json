@@ -26,8 +26,43 @@
                 "OLP": 36,
                 "GPO": 2,
                 "OTH": 3
+            },
+            "Toronto": {
+                "OLP": 42,
+                "PC": 36,
+                "ONDP": 17,
+                "GPO": 4
+            },
+            "GTHA": {
+                "PC": 48,
+                "OLP": 39,
+                "ONDP": 9,
+                "GPO": 1
+            },
+            "Central": {
+                "PC": 47,
+                "OLP": 28,
+                "ONDP": 15,
+                "GPO": 3
+            },
+            "Southwestern": {
+                "PC": 55,
+                "OLP": 28,
+                "ONDP": 11,
+                "GPO": 2
+            },
+            "Eastern": {
+                "PC": 48,
+                "OLP": 32
+            },
+            "Northern": {
+                "OLP": 43,
+                "PC": 33,
+                "ONDP": 16,
+                "GPO": 3
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Léger",
@@ -41,8 +76,39 @@
                 "OLP": 32,
                 "GPO": 5,
                 "OTH": 3
+            },
+            "Toronto": {
+                "PC": 43,
+                "OLP": 38,
+                "ONDP": 12,
+                "GPO": 4
+            },
+            "GTHA": {
+                "PC": 47,
+                "OLP": 33,
+                "ONDP": 13,
+                "GPO": 2
+            },
+            "Southwestern": {
+                "PC": 44,
+                "OLP": 26,
+                "ONDP": 18,
+                "GPO": 8
+            },
+            "Eastern": {
+                "PC": 49,
+                "OLP": 34,
+                "ONDP": 15,
+                "GPO": 1
+            },
+            "Northern": {
+                "PC": 54,
+                "OLP": 29,
+                "ONDP": 11,
+                "GPO": 7
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Abacus Data",
@@ -56,8 +122,33 @@
                 "OLP": 28,
                 "GPO": 5,
                 "OTH": 4
+            },
+            "Toronto": {
+                "PC": 39,
+                "OLP": 35,
+                "ONDP": 15,
+                "GPO": 7
+            },
+            "GTHA": {
+                "PC": 50,
+                "OLP": 31,
+                "ONDP": 12,
+                "GPO": 3
+            },
+            "Southwestern": {
+                "PC": 59,
+                "OLP": 20,
+                "ONDP": 11,
+                "GPO": 7
+            },
+            "Eastern": {
+                "PC": 50,
+                "OLP": 27,
+                "ONDP": 12,
+                "GPO": 5
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Mainstreet Research",
@@ -86,8 +177,45 @@
                 "OLP": 29,
                 "GPO": 6,
                 "OTH": 2
+            },
+            "Toronto": {
+                "PC": 35,
+                "OLP": 30,
+                "ONDP": 28,
+                "GPO": 6
+            },
+            "GTHA": {
+                "PC": 45,
+                "OLP": 35,
+                "ONDP": 15,
+                "GPO": 5
+            },
+            "Central": {
+                "PC": 35,
+                "ONDP": 32,
+                "OLP": 24,
+                "GPO": 4
+            },
+            "Southwestern": {
+                "PC": 49,
+                "OLP": 21,
+                "ONDP": 16,
+                "GPO": 11
+            },
+            "Eastern": {
+                "PC": 41,
+                "OLP": 27,
+                "ONDP": 26,
+                "GPO": 4
+            },
+            "Northern": {
+                "PC": 56,
+                "OLP": 30,
+                "ONDP": 11,
+                "GPO": 3
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Abacus Data",
@@ -116,8 +244,45 @@
                 "OLP": 35,
                 "GPO": 3,
                 "OTH": 3
+            },
+            "Toronto": {
+                "OLP": 42,
+                "PC": 38,
+                "ONDP": 15,
+                "GPO": 2
+            },
+            "GTHA": {
+                "PC": 43,
+                "OLP": 35,
+                "ONDP": 15,
+                "GPO": 4
+            },
+            "Central": {
+                "PC": 42,
+                "OLP": 31,
+                "ONDP": 20,
+                "GPO": 6
+            },
+            "Southwestern": {
+                "PC": 45,
+                "OLP": 36,
+                "ONDP": 13,
+                "GPO": 3
+            },
+            "Eastern": {
+                "PC": 55,
+                "OLP": 27,
+                "ONDP": 13,
+                "GPO": 1
+            },
+            "Northern": {
+                "OLP": 33,
+                "PC": 31,
+                "ONDP": 29,
+                "GPO": 4
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Abacus Data",
@@ -131,8 +296,33 @@
                 "OLP": 27,
                 "GPO": 5,
                 "OTH": 3
+            },
+            "Toronto": {
+                "PC": 55,
+                "OLP": 27,
+                "ONDP": 9,
+                "GPO": 5
+            },
+            "GTHA": {
+                "PC": 53,
+                "OLP": 30,
+                "ONDP": 8,
+                "GPO": 4
+            },
+            "Southwestern": {
+                "PC": 54,
+                "OLP": 21,
+                "ONDP": 14,
+                "GPO": 6
+            },
+            "Eastern": {
+                "PC": 46,
+                "OLP": 30,
+                "ONDP": 15,
+                "GPO": 7
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Pallas Data",
@@ -146,8 +336,44 @@
                 "OLP": 26,
                 "GPO": 7,
                 "OTH": 5
+            },
+            "Toronto": {
+                "PC": 42,
+                "OLP": 34,
+                "ONDP": 17,
+                "GPO": 6
+            },
+            "GTHA": {
+                "PC": 50,
+                "OLP": 27,
+                "ONDP": 15,
+                "GPO": 4
+            },
+            "Central": {
+                "PC": 58,
+                "ONDP": 15,
+                "OLP": 14
+            },
+            "Southwestern": {
+                "PC": 41,
+                "OLP": 21,
+                "ONDP": 16,
+                "GPO": 13
+            },
+            "Eastern": {
+                "PC": 34,
+                "ONDP": 27,
+                "OLP": 26,
+                "GPO": 10
+            },
+            "Northern": {
+                "PC": 46,
+                "OLP": 29,
+                "GPO": 12,
+                "ONDP": 8
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Angus Reid",
@@ -176,8 +402,33 @@
                 "OLP": 24,
                 "GPO": 6,
                 "OTH": 6
+            },
+            "Toronto": {
+                "PC": 52,
+                "OLP": 28,
+                "ONDP": 8,
+                "GPO": 6
+            },
+            "GTHA": {
+                "PC": 49,
+                "OLP": 27,
+                "ONDP": 13,
+                "GPO": 5
+            },
+            "Southwestern": {
+                "PC": 60,
+                "OLP": 18,
+                "ONDP": 10,
+                "GPO": 7
+            },
+            "Eastern": {
+                "PC": 50,
+                "OLP": 26,
+                "ONDP": 12,
+                "GPO": 7
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Mainstreet Research",
@@ -221,8 +472,45 @@
                 "OLP": 33,
                 "GPO": 3,
                 "OTH": 2
+            },
+            "Toronto": {
+                "PC": 43,
+                "OLP": 37,
+                "ONDP": 15,
+                "GPO": 2
+            },
+            "GTHA": {
+                "PC": 44,
+                "OLP": 35,
+                "ONDP": 15,
+                "GPO": 4
+            },
+            "Central": {
+                "PC": 45,
+                "OLP": 28,
+                "ONDP": 20,
+                "GPO": 6
+            },
+            "Southwestern": {
+                "PC": 48,
+                "OLP": 36,
+                "ONDP": 11,
+                "GPO": 3
+            },
+            "Eastern": {
+                "PC": 61,
+                "OLP": 24,
+                "ONDP": 12,
+                "GPO": 1
+            },
+            "Northern": {
+                "PC": 35,
+                "OLP": 33,
+                "ONDP": 26,
+                "GPO": 4
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Abacus Data",
@@ -236,8 +524,33 @@
                 "OLP": 25,
                 "GPO": 5,
                 "OTH": 4
+            },
+            "Toronto": {
+                "PC": 58,
+                "OLP": 26,
+                "ONDP": 12,
+                "GPO": 1
+            },
+            "GTHA": {
+                "PC": 48,
+                "OLP": 32,
+                "ONDP": 11,
+                "GPO": 7
+            },
+            "Southwestern": {
+                "PC": 53,
+                "OLP": 17,
+                "ONDP": 16,
+                "GPO": 7
+            },
+            "Eastern": {
+                "PC": 53,
+                "OLP": 22,
+                "ONDP": 16,
+                "GPO": 5
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Léger",
@@ -251,8 +564,39 @@
                 "OLP": 32,
                 "GPO": 7,
                 "OTH": 3
+            },
+            "Toronto": {
+                "PC": 40,
+                "OLP": 38,
+                "ONDP": 13,
+                "GPO": 7
+            },
+            "GTHA": {
+                "PC": 43,
+                "OLP": 38,
+                "ONDP": 11,
+                "GPO": 6
+            },
+            "Southwestern": {
+                "PC": 44,
+                "OLP": 26,
+                "ONDP": 15,
+                "GPO": 12
+            },
+            "Eastern": {
+                "PC": 43,
+                "OLP": 37,
+                "ONDP": 17,
+                "GPO": 2
+            },
+            "Northern": {
+                "PC": 58,
+                "OLP": 26,
+                "ONDP": 7,
+                "GPO": 1
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Abacus Data",
@@ -266,8 +610,33 @@
                 "OLP": 23,
                 "GPO": 3,
                 "OTH": 4
+            },
+            "Toronto": {
+                "PC": 46,
+                "OLP": 29,
+                "ONDP": 20,
+                "GPO": 4
+            },
+            "GTHA": {
+                "PC": 54,
+                "OLP": 24,
+                "ONDP": 16,
+                "GPO": 2
+            },
+            "Southwestern": {
+                "PC": 55,
+                "ONDP": 19,
+                "OLP": 17,
+                "GPO": 6
+            },
+            "Eastern": {
+                "PC": 40,
+                "OLP": 30,
+                "ONDP": 22,
+                "GPO": 3
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "North Poll",

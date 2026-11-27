@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "generated": "2026-11-26T23:57:46Z",
+    "generated": "2026-11-27T01:10:04Z",
     "files": {
         "byelections/canada.json": {
             "sha256": "be61962edb893cc503fe825ac1f9e4b9200e5d5989a758b1649f7ab7375da794",
@@ -36,6 +36,11 @@
             "updated": "2026-11-26T23:57:46Z",
             "polls": 184
         },
+        "polls/manitoba.json": {
+            "sha256": "de8143cdf034955f3d5ec8b1eabfefb96a80d17b952b6bf65d2ea0780d73aa34",
+            "updated": "2026-11-27T01:10:04Z",
+            "polls": 14
+        },
         "polls/newbrunswick.json": {
             "sha256": "b0d92ff7d1801f6d2185ff9719349d4bd5120c4b6af0aadc7e9bf2f57731a3a6",
             "updated": "2026-11-26T23:57:46Z",
@@ -52,8 +57,8 @@
             "polls": 13
         },
         "polls/ontario.json": {
-            "sha256": "0d1ad233187dbfa8f3c2ba5b44a40eb9ae52a716e35acbf63bdfd8f2fcabef53",
-            "updated": "2026-11-26T23:57:46Z",
+            "sha256": "b6a5c4657a8ce89136efa6894e87de39da65468c46afa678e1c254f43293d1be",
+            "updated": "2026-11-27T01:10:04Z",
             "polls": 51
         },
         "polls/pei.json": {
