@@ -11709,5 +11709,41 @@
                 "Independent": 3
             }
         }
+    },
+    {
+        "Company": "Find Out Now",
+        "respondents": 2874,
+        "end_date": "2026-11-26",
+        "margin_of_error": 1.8,
+        "regions": {
+            "National": {
+                "Reform UK": 21,
+                "Conservative": 21,
+                "Labour": 26,
+                "Liberal Democrats": 9,
+                "Green": 12,
+                "SNP": 3,
+                "Plaid Cymru": 1,
+                "Independent": 7
+            }
+        }
+    },
+    {
+        "Company": "BMG Research",
+        "respondents": 1504,
+        "end_date": "2026-11-26",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "Reform UK": 20,
+                "Conservative": 22,
+                "Labour": 32,
+                "Liberal Democrats": 8,
+                "Green": 9,
+                "SNP": 2,
+                "Plaid Cymru": 1,
+                "Independent": 6
+            }
+        }
     }
 ]

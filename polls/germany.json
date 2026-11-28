@@ -3494,5 +3494,24 @@
                 "SSW": 0
             }
         }
+    },
+    {
+        "Company": "Forschungsgruppe Wahlen",
+        "respondents": 1245,
+        "end_date": "2026-11-26",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 14,
+                "Grüne": 15,
+                "AfD": 28,
+                "Linke": 10,
+                "BSW": 0,
+                "FDP": 3,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
     }
 ]
