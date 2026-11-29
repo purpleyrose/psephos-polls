@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "generated": "2026-11-28T17:40:48Z",
+    "generated": "2026-11-29T17:57:44Z",
     "files": {
         "byelections/canada.json": {
             "sha256": "be61962edb893cc503fe825ac1f9e4b9200e5d5989a758b1649f7ab7375da794",
@@ -32,9 +32,9 @@
             "polls": 379
         },
         "polls/germany.json": {
-            "sha256": "78b57b6d4546957ab6e497e956c9f4b7483c8a7b0402e61afa6dd4f5dae8c4c3",
-            "updated": "2026-11-28T17:40:48Z",
-            "polls": 185
+            "sha256": "8c96e7e58b09d1ef0112f26ee979dbc2402130e700a47dbed595238c249ce92c",
+            "updated": "2026-11-29T17:57:44Z",
+            "polls": 187
         },
         "polls/manitoba.json": {
             "sha256": "de8143cdf034955f3d5ec8b1eabfefb96a80d17b952b6bf65d2ea0780d73aa34",

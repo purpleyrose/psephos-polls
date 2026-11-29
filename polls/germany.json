@@ -3458,6 +3458,25 @@
         }
     },
     {
+        "Company": "Allensbach",
+        "respondents": 1057,
+        "end_date": "2026-11-18",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 22,
+                "SPD": 15,
+                "Grüne": 15.5,
+                "AfD": 26,
+                "Linke": 10,
+                "BSW": 0,
+                "FDP": 3.5,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
+    },
+    {
         "Company": "INSA",
         "respondents": 2,
         "end_date": "2026-11-23",
@@ -3510,6 +3529,25 @@
                 "BSW": 0,
                 "FDP": 3,
                 "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1,
+        "end_date": "2026-11-27",
+        "margin_of_error": 98,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 15,
+                "Grüne": 14,
+                "AfD": 28,
+                "Linke": 10,
+                "BSW": 3,
+                "FDP": 4,
+                "Other": 6,
                 "SSW": 0
             }
         }
