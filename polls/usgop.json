@@ -1764,5 +1764,18 @@
                 "Other": 8
             }
         }
+    },
+    {
+        "Company": "Honan Strategy Group",
+        "respondents": 263,
+        "end_date": "2026-11-29",
+        "margin_of_error": 6,
+        "regions": {
+            "New York": {
+                "JD Vance": 22,
+                "Marco Rubio": 34,
+                "Ron DeSantis": 16
+            }
+        }
     }
 ]

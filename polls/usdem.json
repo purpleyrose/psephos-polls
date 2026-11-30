@@ -2178,5 +2178,21 @@
                 "Other": 5
             }
         }
+    },
+    {
+        "Company": "Honan Strategy Group",
+        "respondents": 530,
+        "end_date": "2026-11-29",
+        "margin_of_error": 4.3,
+        "regions": {
+            "New York": {
+                "Kamala Harris": 7,
+                "Gavin Newsom": 5,
+                "Pete Buttigieg": 12,
+                "Alexandria Ocasio-Cortez": 9,
+                "Jon Ossoff": 14,
+                "Josh Shapiro": 5
+            }
+        }
     }
 ]

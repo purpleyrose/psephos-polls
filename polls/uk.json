@@ -11745,5 +11745,41 @@
                 "Independent": 6
             }
         }
+    },
+    {
+        "Company": "Survation",
+        "respondents": 2009,
+        "end_date": "2026-11-27",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "Reform UK": 23,
+                "Conservative": 22,
+                "Labour": 28,
+                "Liberal Democrats": 10,
+                "Green": 8,
+                "SNP": 3,
+                "Plaid Cymru": 1,
+                "Independent": 6
+            }
+        }
+    },
+    {
+        "Company": "Deltapoll",
+        "respondents": 2076,
+        "end_date": "2026-11-30",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "Reform UK": 22,
+                "Conservative": 22,
+                "Labour": 33,
+                "Liberal Democrats": 8,
+                "Green": 8,
+                "SNP": 3,
+                "Plaid Cymru": 1,
+                "Independent": 3
+            }
+        }
     }
 ]
