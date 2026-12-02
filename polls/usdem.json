@@ -2180,6 +2180,24 @@
         }
     },
     {
+        "Company": "VoteNexus",
+        "respondents": 610,
+        "end_date": "2026-11-21",
+        "margin_of_error": 4,
+        "regions": {
+            "Idaho": {
+                "Kamala Harris": 11.5,
+                "Gavin Newsom": 8.1,
+                "Pete Buttigieg": 18.9,
+                "Alexandria Ocasio-Cortez": 20.4,
+                "Jon Ossoff": 12.1,
+                "Mark Kelly": 11.5,
+                "Cory Booker": 3.2,
+                "Other": 14.3
+            }
+        }
+    },
+    {
         "Company": "Honan Strategy Group",
         "respondents": 530,
         "end_date": "2026-11-29",

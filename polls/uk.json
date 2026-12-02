@@ -11781,5 +11781,23 @@
                 "Independent": 3
             }
         }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 2255,
+        "end_date": "2026-11-30",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Reform UK": 22,
+                "Conservative": 23,
+                "Labour": 25,
+                "Liberal Democrats": 11,
+                "Green": 10,
+                "SNP": 3,
+                "Plaid Cymru": 1,
+                "Independent": 5
+            }
+        }
     }
 ]
