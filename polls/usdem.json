@@ -2198,6 +2198,25 @@
         }
     },
     {
+        "Company": "Harvard CAPS/Harris",
+        "respondents": 2150,
+        "end_date": "2026-11-23",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Kamala Harris": 34,
+                "Gavin Newsom": 20,
+                "Pete Buttigieg": 9,
+                "Alexandria Ocasio-Cortez": 11,
+                "Jon Ossoff": 9,
+                "Josh Shapiro": 6,
+                "JB Pritzker": 3,
+                "Andy Beshear": 2,
+                "Other": 6
+            }
+        }
+    },
+    {
         "Company": "Honan Strategy Group",
         "respondents": 530,
         "end_date": "2026-11-29",
@@ -2210,6 +2229,27 @@
                 "Alexandria Ocasio-Cortez": 9,
                 "Jon Ossoff": 14,
                 "Josh Shapiro": 5
+            }
+        }
+    },
+    {
+        "Company": "Prolific",
+        "respondents": 640,
+        "end_date": "2026-12-01",
+        "margin_of_error": 3.9,
+        "regions": {
+            "National": {
+                "Kamala Harris": 19.5,
+                "Gavin Newsom": 11.4,
+                "Pete Buttigieg": 7.1,
+                "Alexandria Ocasio-Cortez": 11.1,
+                "Jon Ossoff": 12.7,
+                "Mark Kelly": 4.3,
+                "Josh Shapiro": 3,
+                "JB Pritzker": 2.7,
+                "Andy Beshear": 1.9,
+                "Cory Booker": 1.5,
+                "Other": 4.3
             }
         }
     }

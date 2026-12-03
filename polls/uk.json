@@ -11799,5 +11799,41 @@
                 "Independent": 5
             }
         }
+    },
+    {
+        "Company": "More in Common",
+        "respondents": 2108,
+        "end_date": "2026-12-01",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Reform UK": 20,
+                "Conservative": 23,
+                "Labour": 31,
+                "Liberal Democrats": 10,
+                "Green": 8,
+                "SNP": 2,
+                "Plaid Cymru": 1,
+                "Independent": 6
+            }
+        }
+    },
+    {
+        "Company": "Prolific",
+        "respondents": 1508,
+        "end_date": "2026-12-02",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "Reform UK": 20,
+                "Conservative": 20,
+                "Labour": 28,
+                "Liberal Democrats": 10,
+                "Green": 10,
+                "SNP": 2,
+                "Plaid Cymru": 1,
+                "Independent": 9
+            }
+        }
     }
 ]
