@@ -11835,5 +11835,23 @@
                 "Independent": 9
             }
         }
+    },
+    {
+        "Company": "Find Out Now",
+        "respondents": 2550,
+        "end_date": "2026-12-03",
+        "margin_of_error": 1.9,
+        "regions": {
+            "National": {
+                "Reform UK": 22,
+                "Conservative": 23,
+                "Labour": 24,
+                "Liberal Democrats": 10,
+                "Green": 11,
+                "SNP": 3,
+                "Plaid Cymru": 1,
+                "Independent": 5
+            }
+        }
     }
 ]

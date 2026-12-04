@@ -3551,5 +3551,62 @@
                 "SSW": 0
             }
         }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2502,
+        "end_date": "2026-11-30",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 13,
+                "Grüne": 16,
+                "AfD": 26,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 4,
+                "Other": 9,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "pollytix",
+        "respondents": 1508,
+        "end_date": "2026-12-01",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19,
+                "SPD": 16,
+                "Grüne": 14,
+                "AfD": 29,
+                "Linke": 9,
+                "BSW": 4,
+                "FDP": 5,
+                "Other": 4,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1426,
+        "end_date": "2026-12-02",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 13,
+                "Grüne": 16,
+                "AfD": 27,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 3,
+                "Other": 10,
+                "SSW": 0
+            }
+        }
     }
 ]

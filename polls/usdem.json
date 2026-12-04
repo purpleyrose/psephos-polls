@@ -2180,6 +2180,24 @@
         }
     },
     {
+        "Company": "Noble Predictive Insights",
+        "respondents": 388,
+        "end_date": "2026-11-18",
+        "margin_of_error": 5,
+        "regions": {
+            "Arizona": {
+                "Kamala Harris": 23,
+                "Gavin Newsom": 10,
+                "Pete Buttigieg": 9,
+                "Alexandria Ocasio-Cortez": 14,
+                "Jon Ossoff": 7,
+                "Mark Kelly": 22,
+                "Josh Shapiro": 3,
+                "Other": 4
+            }
+        }
+    },
+    {
         "Company": "VoteNexus",
         "respondents": 610,
         "end_date": "2026-11-21",

@@ -1736,6 +1736,22 @@
         }
     },
     {
+        "Company": "Noble Predictive Insights",
+        "respondents": 388,
+        "end_date": "2026-11-18",
+        "margin_of_error": 5,
+        "regions": {
+            "Arizona": {
+                "JD Vance": 30,
+                "Marco Rubio": 28,
+                "Donald Trump Jr.": 13,
+                "Ron DeSantis": 10,
+                "Ted Cruz": 4,
+                "Other": 9
+            }
+        }
+    },
+    {
         "Company": "First Tuesday Strategies",
         "respondents": 2062,
         "end_date": "2026-11-19",
