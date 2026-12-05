@@ -7345,5 +7345,136 @@
                 "Marine Le Pen": 53
             }
         }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2088,
+        "end_date": "2026-12-04",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 17,
+                "Fabien Roussel": 1,
+                "Marine Tondelier": 1,
+                "Raphaël Glucksmann": 9,
+                "Gabriel Attal": 5,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 6,
+                "David Lisnard": 16,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 31,
+                "Éric Zemmour": 5
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2088,
+        "end_date": "2026-12-04",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 17,
+                "Fabien Roussel": 1,
+                "Raphaël Glucksmann": 10,
+                "Gabriel Attal": 5,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 6,
+                "David Lisnard": 16,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 31,
+                "Éric Zemmour": 5
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2088,
+        "end_date": "2026-12-04",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 18,
+                "Fabien Roussel": 1,
+                "Marine Tondelier": 1,
+                "Raphaël Glucksmann": 10,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 8,
+                "David Lisnard": 18,
+                "Bruno Retailleau": 3,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 32,
+                "Éric Zemmour": 4
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2088,
+        "end_date": "2026-12-04",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 18,
+                "Fabien Roussel": 2,
+                "Raphaël Glucksmann": 10,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 8,
+                "David Lisnard": 16,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 32,
+                "Éric Zemmour": 4
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2088,
+        "end_date": "2026-12-04",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 17,
+                "Fabien Roussel": 2,
+                "Marine Tondelier": 1,
+                "Raphaël Glucksmann": 11,
+                "Gabriel Attal": 6,
+                "Dominique de Villepin": 2,
+                "David Lisnard": 16,
+                "Bruno Retailleau": 5,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 33,
+                "Éric Zemmour": 4
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2088,
+        "end_date": "2026-12-04",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 18,
+                "Fabien Roussel": 2,
+                "Raphaël Glucksmann": 11,
+                "Gabriel Attal": 6,
+                "Dominique de Villepin": 2,
+                "David Lisnard": 17,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 33,
+                "Éric Zemmour": 4
+            }
+        }
     }
 ]
