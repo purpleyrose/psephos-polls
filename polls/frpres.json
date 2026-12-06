@@ -7348,6 +7348,18 @@
     },
     {
         "Company": "Harris Interactive",
+        "respondents": 2103,
+        "end_date": "2026-12-03",
+        "margin_of_error": 2.1,
+        "regions": {
+            "Runoff": {
+                "David Lisnard": 50,
+                "Marine Le Pen": 50
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
         "respondents": 2088,
         "end_date": "2026-12-04",
         "margin_of_error": 2.1,

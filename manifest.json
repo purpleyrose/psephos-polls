@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "generated": "2026-12-05T18:07:30Z",
+    "generated": "2026-12-06T17:58:40Z",
     "files": {
         "byelections/canada.json": {
             "sha256": "be61962edb893cc503fe825ac1f9e4b9200e5d5989a758b1649f7ab7375da794",
@@ -27,9 +27,9 @@
             "polls": 24
         },
         "polls/frpres.json": {
-            "sha256": "9a98e9680ed11174310825829aa847bf6b824cb2791c86dec55ace614c42415b",
-            "updated": "2026-12-05T18:07:30Z",
-            "polls": 400
+            "sha256": "3499b7522ece4151ed4349ac810b80b152cb0046fbfacd9496a80fbb490e656b",
+            "updated": "2026-12-06T17:58:40Z",
+            "polls": 401
         },
         "polls/germany.json": {
             "sha256": "287d97ae8612f3c207b1f92a10f94694c7b7aac577e58fe2c80ece6468a344b5",
