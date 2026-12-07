@@ -2060,5 +2060,20 @@
                 "OTH": 2
             }
         }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1000,
+        "end_date": "2026-12-01",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 48,
+                "ONDP": 22,
+                "OLP": 22,
+                "GPO": 5,
+                "OTH": 4
+            }
+        }
     }
 ]

@@ -1,10 +1,10 @@
 {
     "format": 1,
-    "generated": "2026-12-06T17:58:40Z",
+    "generated": "2026-12-07T22:59:01Z",
     "files": {
         "byelections/canada.json": {
-            "sha256": "be61962edb893cc503fe825ac1f9e4b9200e5d5989a758b1649f7ab7375da794",
-            "updated": "2026-11-26T23:57:46Z"
+            "sha256": "150572dc582ae897ad09d4e0fce144d73be1d9228506c748660a00b61975343b",
+            "updated": "2026-12-07T22:59:01Z"
         },
         "polls/alberta.json": {
             "sha256": "3a7b5130fce01a27b0a9c6f8ae5a063d548d996738a2d239c07cfe2f1783484d",
@@ -17,9 +17,9 @@
             "polls": 66
         },
         "polls/canada.json": {
-            "sha256": "d59c1270e611bdc2138a28489a6032f07b0596b57c8e1e0c0fd4f5d77d7b784d",
-            "updated": "2026-12-02T07:02:07Z",
-            "polls": 262
+            "sha256": "87eea4ccf3f392ecebd7e9cb54606aefea3abe2b585393203d7ca1bec7d2dea8",
+            "updated": "2026-12-07T22:59:01Z",
+            "polls": 264
         },
         "polls/frleg.json": {
             "sha256": "34e6abab7fe4992e0c0f6fdb6988ba9a58c1b4e87c8cabb78413acc3da7df78a",
@@ -27,14 +27,14 @@
             "polls": 24
         },
         "polls/frpres.json": {
-            "sha256": "3499b7522ece4151ed4349ac810b80b152cb0046fbfacd9496a80fbb490e656b",
-            "updated": "2026-12-06T17:58:40Z",
-            "polls": 401
+            "sha256": "2fff9036ed416d77eb19b6dffd6384c352d3907e74073067ca7859b5973ed8d2",
+            "updated": "2026-12-07T22:59:01Z",
+            "polls": 410
         },
         "polls/germany.json": {
-            "sha256": "287d97ae8612f3c207b1f92a10f94694c7b7aac577e58fe2c80ece6468a344b5",
-            "updated": "2026-12-05T18:07:30Z",
-            "polls": 191
+            "sha256": "dfaea99ba01c015d67a7b3b34cfb2bfbd43f7a67a0b2f683f16e97b254dfefce",
+            "updated": "2026-12-07T22:59:01Z",
+            "polls": 192
         },
         "polls/manitoba.json": {
             "sha256": "de8143cdf034955f3d5ec8b1eabfefb96a80d17b952b6bf65d2ea0780d73aa34",
@@ -57,9 +57,9 @@
             "polls": 13
         },
         "polls/ontario.json": {
-            "sha256": "431fbdbc53f5000844ff2170dc9e7a9f96170e1f154024b5be0694d2657068ad",
-            "updated": "2026-11-30T22:42:41Z",
-            "polls": 52
+            "sha256": "9c769d2624a8297a59904274bf56dbc39913536f0a2ddef389d8299bc558c6ae",
+            "updated": "2026-12-07T22:59:01Z",
+            "polls": 53
         },
         "polls/pei.json": {
             "sha256": "d38e87d11a02b5dd8614ce1cb5bf2fe085be35867a1156e0c63a9f0ef76127de",

@@ -3627,5 +3627,24 @@
                 "SSW": 0
             }
         }
+    },
+    {
+        "Company": "GMS",
+        "respondents": 1016,
+        "end_date": "2026-12-07",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU/CSU": 21,
+                "SPD": 13,
+                "Grüne": 16,
+                "AfD": 28,
+                "Linke": 10,
+                "BSW": 2,
+                "FDP": 3,
+                "Other": 7,
+                "SSW": 0
+            }
+        }
     }
 ]

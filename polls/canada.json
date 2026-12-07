@@ -10014,5 +10014,115 @@
             }
         },
         "regional_source": "338Canada"
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 1979,
+        "end_date": "2026-12-02",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "Liberal": 44,
+                "Conservative": 35,
+                "NDP": 8,
+                "Bloc": 7,
+                "Green": 2,
+                "PPC": 2,
+                "Other": 0
+            },
+            "Atlantic": {
+                "Liberal": 51,
+                "Conservative": 40,
+                "NDP": 4,
+                "Green": 5
+            },
+            "Quebec": {
+                "Liberal": 40,
+                "Conservative": 18,
+                "NDP": 3,
+                "Green": 3,
+                "Bloc": 33
+            },
+            "Ontario": {
+                "Liberal": 49,
+                "Conservative": 37,
+                "NDP": 8,
+                "Green": 2
+            },
+            "Prairies": {
+                "Liberal": 41,
+                "Conservative": 41,
+                "NDP": 12,
+                "Green": 1
+            },
+            "Alberta": {
+                "Liberal": 31,
+                "Conservative": 58,
+                "NDP": 8,
+                "Green": 1
+            },
+            "British Columbia": {
+                "Liberal": 43,
+                "Conservative": 36,
+                "NDP": 15,
+                "Green": 3
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-12-05",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Liberal": 42,
+                "Conservative": 34,
+                "NDP": 13,
+                "Bloc": 6,
+                "Green": 2,
+                "PPC": 2,
+                "Other": 1
+            },
+            "Atlantic": {
+                "Liberal": 51,
+                "Conservative": 29,
+                "NDP": 16,
+                "Green": 3
+            },
+            "Quebec": {
+                "Liberal": 44,
+                "Conservative": 21,
+                "NDP": 8,
+                "Green": 1,
+                "Bloc": 25
+            },
+            "Ontario": {
+                "Liberal": 45,
+                "Conservative": 35,
+                "NDP": 14,
+                "Green": 2
+            },
+            "Prairies": {
+                "Liberal": 33,
+                "Conservative": 44,
+                "NDP": 17,
+                "Green": 2
+            },
+            "Alberta": {
+                "Liberal": 35,
+                "Conservative": 52,
+                "NDP": 7,
+                "Green": 2
+            },
+            "British Columbia": {
+                "Liberal": 36,
+                "Conservative": 33,
+                "NDP": 24,
+                "Green": 3
+            }
+        },
+        "regional_source": "338Canada"
     }
 ]
