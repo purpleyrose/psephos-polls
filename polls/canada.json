@@ -10071,6 +10071,23 @@
         "regional_source": "338Canada"
     },
     {
+        "Company": "Nanos",
+        "respondents": 1048,
+        "end_date": "2026-12-04",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Liberal": 44.3,
+                "Conservative": 31.6,
+                "NDP": 10.5,
+                "Bloc": 6.3,
+                "Green": 4.2,
+                "PPC": 3,
+                "Other": 0
+            }
+        }
+    },
+    {
         "Company": "Liaison Strategies",
         "respondents": 1000,
         "end_date": "2026-12-05",

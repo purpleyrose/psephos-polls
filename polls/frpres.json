@@ -7537,6 +7537,18 @@
         }
     },
     {
+        "Company": "Odoxa",
+        "respondents": 1303,
+        "end_date": "2026-12-03",
+        "margin_of_error": 2.7,
+        "regions": {
+            "Runoff": {
+                "David Lisnard": 53,
+                "Marine Le Pen": 47
+            }
+        }
+    },
+    {
         "Company": "Harris Interactive",
         "respondents": 2088,
         "end_date": "2026-12-04",

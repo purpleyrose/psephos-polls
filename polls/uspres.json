@@ -322,5 +322,17 @@
                 "Alexandria Ocasio-Cortez": 39
             }
         }
+    },
+    {
+        "Company": "On Point Polling",
+        "respondents": 920,
+        "end_date": "2026-11-16",
+        "margin_of_error": 3.2,
+        "regions": {
+            "National": {
+                "JD Vance": 40,
+                "Kamala Harris": 50
+            }
+        }
     }
 ]

@@ -2270,5 +2270,25 @@
                 "Other": 4.3
             }
         }
+    },
+    {
+        "Company": "Zogby Analytics",
+        "respondents": 492,
+        "end_date": "2026-12-02",
+        "margin_of_error": 4.4,
+        "regions": {
+            "National": {
+                "Kamala Harris": 30.8,
+                "Gavin Newsom": 14.3,
+                "Pete Buttigieg": 8.9,
+                "Alexandria Ocasio-Cortez": 10.4,
+                "Jon Ossoff": 6.2,
+                "Mark Kelly": 5.9,
+                "Josh Shapiro": 8.2,
+                "Andy Beshear": 0.8,
+                "Cory Booker": 3.4,
+                "Other": 0.7
+            }
+        }
     }
 ]
