@@ -1767,6 +1767,39 @@
         }
     },
     {
+        "Company": "Harvard CAPS/Harris",
+        "respondents": 2150,
+        "end_date": "2026-11-23",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "JD Vance": 37,
+                "Marco Rubio": 28,
+                "Donald Trump Jr.": 17,
+                "Robert F. Kennedy Jr.": 6,
+                "Nikki Haley": 4,
+                "Other": 7
+            }
+        }
+    },
+    {
+        "Company": "Manhattan Institute",
+        "respondents": 1518,
+        "end_date": "2026-11-23",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "JD Vance": 17,
+                "Marco Rubio": 42,
+                "Donald Trump Jr.": 2,
+                "Ron DeSantis": 17,
+                "Robert F. Kennedy Jr.": 1,
+                "Ted Cruz": 1,
+                "Other": 10
+            }
+        }
+    },
+    {
         "Company": "Riparian Research",
         "respondents": 1045,
         "end_date": "2026-11-24",
@@ -1791,6 +1824,39 @@
                 "JD Vance": 22,
                 "Marco Rubio": 34,
                 "Ron DeSantis": 16
+            }
+        }
+    },
+    {
+        "Company": "Prolific",
+        "respondents": 446,
+        "end_date": "2026-12-01",
+        "margin_of_error": 4.6,
+        "regions": {
+            "National": {
+                "JD Vance": 27,
+                "Marco Rubio": 28,
+                "Donald Trump Jr.": 11,
+                "Ron DeSantis": 11,
+                "Robert F. Kennedy Jr.": 3,
+                "Ted Cruz": 2,
+                "Other": 4
+            }
+        }
+    },
+    {
+        "Company": "Zogby Analytics",
+        "respondents": 401,
+        "end_date": "2026-12-02",
+        "margin_of_error": 4.9,
+        "regions": {
+            "National": {
+                "JD Vance": 45,
+                "Marco Rubio": 21,
+                "Ron DeSantis": 6,
+                "Robert F. Kennedy Jr.": 6,
+                "Ted Cruz": 4,
+                "Other": 9
             }
         }
     }

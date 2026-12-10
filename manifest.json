@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "generated": "2026-12-08T21:27:30Z",
+    "generated": "2026-12-10T00:11:47Z",
     "files": {
         "byelections/canada.json": {
             "sha256": "150572dc582ae897ad09d4e0fce144d73be1d9228506c748660a00b61975343b",
@@ -17,9 +17,9 @@
             "polls": 66
         },
         "polls/canada.json": {
-            "sha256": "bce38650997b3a6e2cca8ae55b786e2a5f84db068ad92422d1ccbefee41f5ae4",
-            "updated": "2026-12-08T21:27:30Z",
-            "polls": 265
+            "sha256": "8b92e38adb7f0278833e987629e2eb8e776eb16e1a63c306949d7fb177e660c9",
+            "updated": "2026-12-10T00:11:47Z",
+            "polls": 266
         },
         "polls/frleg.json": {
             "sha256": "34e6abab7fe4992e0c0f6fdb6988ba9a58c1b4e87c8cabb78413acc3da7df78a",
@@ -57,8 +57,8 @@
             "polls": 13
         },
         "polls/ontario.json": {
-            "sha256": "9c769d2624a8297a59904274bf56dbc39913536f0a2ddef389d8299bc558c6ae",
-            "updated": "2026-12-07T22:59:01Z",
+            "sha256": "0e4a8210a8d71aad54f7afef14fd21af417b8078d43699bc1297bc7a34d9cf88",
+            "updated": "2026-12-10T00:11:47Z",
             "polls": 53
         },
         "polls/pei.json": {
@@ -82,19 +82,19 @@
             "polls": 34
         },
         "polls/uk.json": {
-            "sha256": "4b6b90c63ef13dd11ef9f73f365bc2f161baf0da60c425b0e873c804c3aa9496",
-            "updated": "2026-12-08T21:27:30Z",
-            "polls": 668
+            "sha256": "27f3035f1a6de7062f124433c3ce98b507826b28a014804f25fee90ab9e6b276",
+            "updated": "2026-12-10T00:11:47Z",
+            "polls": 670
         },
         "polls/usdem.json": {
-            "sha256": "6a1e8140ac9c64b6f42c014c6513584707f70bb76b93ac0ab96338045fb57657",
-            "updated": "2026-12-08T21:27:30Z",
-            "polls": 123
+            "sha256": "87d7aaf10db9d1373da2da1a12f60aef8be83ee7d4229132d68bef25b63136dc",
+            "updated": "2026-12-10T00:11:47Z",
+            "polls": 124
         },
         "polls/usgop.json": {
-            "sha256": "c1576b20f15ac06dbec94297f7eeb1d4fdf1f822b987e63ec37bcfdb300aaf10",
-            "updated": "2026-12-04T18:06:33Z",
-            "polls": 112
+            "sha256": "cff1ead0a5f40b0add3e69473d57d131250e11660d11134dbce5d58ca3d0ee1a",
+            "updated": "2026-12-10T00:11:47Z",
+            "polls": 116
         },
         "polls/usgov.json": {
             "sha256": "dfe18c19151c4faf3f17b3a128e51cd34049ef97b8c93b0b311fbbc0fbf48997",

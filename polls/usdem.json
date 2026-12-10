@@ -2235,6 +2235,27 @@
         }
     },
     {
+        "Company": "Manhattan Institute",
+        "respondents": 840,
+        "end_date": "2026-11-23",
+        "margin_of_error": 3.4,
+        "regions": {
+            "National": {
+                "Kamala Harris": 8,
+                "Gavin Newsom": 7,
+                "Pete Buttigieg": 11,
+                "Alexandria Ocasio-Cortez": 15,
+                "Jon Ossoff": 13,
+                "Mark Kelly": 5,
+                "Josh Shapiro": 1,
+                "JB Pritzker": 2,
+                "Andy Beshear": 1,
+                "Cory Booker": 3,
+                "Other": 15
+            }
+        }
+    },
+    {
         "Company": "Honan Strategy Group",
         "respondents": 530,
         "end_date": "2026-11-29",

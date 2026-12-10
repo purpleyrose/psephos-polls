@@ -11855,6 +11855,24 @@
         }
     },
     {
+        "Company": "Freshwater Strategy",
+        "respondents": 1588,
+        "end_date": "2026-12-06",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "Reform UK": 21,
+                "Conservative": 23,
+                "Labour": 29,
+                "Liberal Democrats": 9,
+                "Green": 12,
+                "SNP": 0,
+                "Plaid Cymru": 0,
+                "Independent": 0
+            }
+        }
+    },
+    {
         "Company": "YouGov",
         "respondents": 2221,
         "end_date": "2026-12-07",
@@ -11869,6 +11887,24 @@
                 "SNP": 3,
                 "Plaid Cymru": 2,
                 "Independent": 4
+            }
+        }
+    },
+    {
+        "Company": "More in Common",
+        "respondents": 2052,
+        "end_date": "2026-12-08",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "Reform UK": 19,
+                "Conservative": 25,
+                "Labour": 27,
+                "Liberal Democrats": 10,
+                "Green": 9,
+                "SNP": 2,
+                "Plaid Cymru": 1,
+                "Independent": 7
             }
         }
     }

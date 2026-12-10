@@ -2073,7 +2073,32 @@
                 "OLP": 22,
                 "GPO": 5,
                 "OTH": 4
+            },
+            "Toronto": {
+                "PC": 49,
+                "OLP": 23,
+                "ONDP": 19,
+                "GPO": 6
+            },
+            "GTHA": {
+                "PC": 49,
+                "OLP": 25,
+                "ONDP": 19,
+                "GPO": 3
+            },
+            "Southwestern": {
+                "PC": 45,
+                "ONDP": 25,
+                "OLP": 20,
+                "GPO": 7
+            },
+            "Eastern": {
+                "PC": 47,
+                "OLP": 23,
+                "ONDP": 19,
+                "GPO": 4
             }
-        }
+        },
+        "regional_source": "338Canada"
     }
 ]
