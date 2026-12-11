@@ -7678,5 +7678,172 @@
                 "Éric Zemmour": 4
             }
         }
+    },
+    {
+        "Company": "Opinionway",
+        "respondents": 945,
+        "end_date": "2026-12-09",
+        "margin_of_error": 3.2,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 18,
+                "Fabien Roussel": 1,
+                "Marine Tondelier": 1,
+                "Raphaël Glucksmann": 12,
+                "Gabriel Attal": 2,
+                "Dominique de Villepin": 1,
+                "Édouard Philippe": 7,
+                "David Lisnard": 16,
+                "Bruno Retailleau": 3,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 34,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Opinionway",
+        "respondents": 945,
+        "end_date": "2026-12-09",
+        "margin_of_error": 3.2,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 17,
+                "Fabien Roussel": 1,
+                "Marine Tondelier": 1,
+                "Raphaël Glucksmann": 12,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 9,
+                "David Lisnard": 16,
+                "Bruno Retailleau": 3,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 34,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Opinionway",
+        "respondents": 945,
+        "end_date": "2026-12-09",
+        "margin_of_error": 3.2,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 18,
+                "Fabien Roussel": 2,
+                "Raphaël Glucksmann": 12,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 8,
+                "David Lisnard": 18,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 35,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1884,
+        "end_date": "2026-12-09",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0,
+                "Jean-Luc Mélenchon": 18,
+                "Fabien Roussel": 2,
+                "Natacha Polony": 1,
+                "Marine Tondelier": 1.5,
+                "Raphaël Glucksmann": 10,
+                "Gabriel Attal": 3,
+                "Dominique de Villepin": 1.5,
+                "Édouard Philippe": 7,
+                "David Lisnard": 17,
+                "Bruno Retailleau": 2,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 31,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1884,
+        "end_date": "2026-12-09",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0.5,
+                "Jean-Luc Mélenchon": 18.5,
+                "Fabien Roussel": 2,
+                "Raphaël Glucksmann": 11,
+                "Gabriel Attal": 3,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 7,
+                "David Lisnard": 18,
+                "Bruno Retailleau": 2,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 32,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1884,
+        "end_date": "2026-12-09",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0.5,
+                "Jean-Luc Mélenchon": 18.5,
+                "Fabien Roussel": 2,
+                "Raphaël Glucksmann": 12,
+                "Dominique de Villepin": 3,
+                "Édouard Philippe": 9,
+                "David Lisnard": 19,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 32,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1884,
+        "end_date": "2026-12-09",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0.5,
+                "Jean-Luc Mélenchon": 20,
+                "Fabien Roussel": 3.5,
+                "Raphaël Glucksmann": 15.5,
+                "Édouard Philippe": 17,
+                "Nicolas Dupont-Aignan": 3,
+                "Marine Le Pen": 35,
+                "Éric Zemmour": 5
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1884,
+        "end_date": "2026-12-09",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0.5,
+                "Jean-Luc Mélenchon": 21,
+                "Fabien Roussel": 3,
+                "Raphaël Glucksmann": 15,
+                "David Lisnard": 23,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 32,
+                "Éric Zemmour": 3.5
+            }
+        }
     }
 ]

@@ -334,5 +334,17 @@
                 "Kamala Harris": 50
             }
         }
+    },
+    {
+        "Company": "Emerson College",
+        "respondents": 1000,
+        "end_date": "2026-12-07",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "JD Vance": 40.2,
+                "Kamala Harris": 49.8
+            }
+        }
     }
 ]

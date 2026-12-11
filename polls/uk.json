@@ -11907,5 +11907,41 @@
                 "Independent": 7
             }
         }
+    },
+    {
+        "Company": "Find Out Now",
+        "respondents": 2813,
+        "end_date": "2026-12-10",
+        "margin_of_error": 1.8,
+        "regions": {
+            "National": {
+                "Reform UK": 21,
+                "Conservative": 21,
+                "Labour": 26,
+                "Liberal Democrats": 10,
+                "Green": 12,
+                "SNP": 3,
+                "Plaid Cymru": 2,
+                "Independent": 6
+            }
+        }
+    },
+    {
+        "Company": "Survation",
+        "respondents": 1998,
+        "end_date": "2026-12-10",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "Reform UK": 23,
+                "Conservative": 20,
+                "Labour": 30,
+                "Liberal Democrats": 8,
+                "Green": 8,
+                "SNP": 3,
+                "Plaid Cymru": 1,
+                "Independent": 8
+            }
+        }
     }
 ]

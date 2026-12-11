@@ -10158,5 +10158,60 @@
             }
         },
         "regional_source": "338Canada"
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 1187,
+        "end_date": "2026-12-09",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "Liberal": 47,
+                "Conservative": 31,
+                "NDP": 11,
+                "Bloc": 7,
+                "Green": 2,
+                "PPC": 0,
+                "Other": 2
+            },
+            "Atlantic": {
+                "Liberal": 44,
+                "Conservative": 40,
+                "NDP": 14,
+                "Green": 1
+            },
+            "Quebec": {
+                "Liberal": 43,
+                "Conservative": 19,
+                "NDP": 8,
+                "Green": 0,
+                "Bloc": 29
+            },
+            "Ontario": {
+                "Liberal": 53,
+                "Conservative": 30,
+                "NDP": 12,
+                "Green": 3
+            },
+            "Prairies": {
+                "Liberal": 42,
+                "Conservative": 46,
+                "NDP": 10,
+                "Green": 0
+            },
+            "Alberta": {
+                "Liberal": 28,
+                "Conservative": 47,
+                "NDP": 15,
+                "Green": 4
+            },
+            "British Columbia": {
+                "Liberal": 56,
+                "Conservative": 30,
+                "NDP": 12,
+                "Green": 2
+            }
+        },
+        "regional_source": "338Canada"
     }
 ]

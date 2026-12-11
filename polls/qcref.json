@@ -1,0 +1,708 @@
+[
+    {
+        "Company": "Le Devoir",
+        "respondents": 1008,
+        "end_date": "2005-04-24",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 54,
+                "No": 46,
+                "Undecided": 0
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 602,
+        "end_date": "2006-12-05",
+        "margin_of_error": 4,
+        "regions": {
+            "Quebec": {
+                "Yes": 46,
+                "No": 54,
+                "Undecided": 0
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1053,
+        "end_date": "2009-05-25",
+        "margin_of_error": 3,
+        "regions": {
+            "Quebec": {
+                "Yes": 41,
+                "No": 59,
+                "Undecided": 0
+            }
+        }
+    },
+    {
+        "Company": "CROP",
+        "respondents": 1000,
+        "end_date": "2011-04-20",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 36,
+                "No": 49,
+                "Undecided": 14
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1000,
+        "end_date": "2011-05-11",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 32,
+                "No": 68,
+                "Undecided": 0
+            }
+        }
+    },
+    {
+        "Company": "CROP",
+        "respondents": 1000,
+        "end_date": "2015-09-20",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 32,
+                "No": 57,
+                "Undecided": 11
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1005,
+        "end_date": "2015-11-30",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 39,
+                "No": 61,
+                "Undecided": 0
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1005,
+        "end_date": "2016-02-04",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 32,
+                "No": 59,
+                "Undecided": 9
+            }
+        }
+    },
+    {
+        "Company": "CROP",
+        "respondents": 1005,
+        "end_date": "2016-02-15",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 37,
+                "No": 63,
+                "Undecided": 0
+            }
+        }
+    },
+    {
+        "Company": "CROP",
+        "respondents": 1000,
+        "end_date": "2016-05-15",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 35,
+                "No": 50,
+                "Undecided": 15
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 999,
+        "end_date": "2016-11-10",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 37,
+                "No": 63,
+                "Undecided": 0
+            }
+        }
+    },
+    {
+        "Company": "CROP",
+        "respondents": 1000,
+        "end_date": "2016-12-12",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 30,
+                "No": 70,
+                "Undecided": 0
+            }
+        }
+    },
+    {
+        "Company": "CROP",
+        "respondents": 1000,
+        "end_date": "2017-01-15",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 33,
+                "No": 67,
+                "Undecided": 0
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1005,
+        "end_date": "2017-01-19",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 35,
+                "No": 65,
+                "Undecided": 0
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 2001,
+        "end_date": "2018-05-02",
+        "margin_of_error": 2.2,
+        "regions": {
+            "Quebec": {
+                "Yes": 25,
+                "No": 55,
+                "Undecided": 20
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1010,
+        "end_date": "2018-08-31",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 37,
+                "No": 63,
+                "Undecided": 0
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1013,
+        "end_date": "2020-10-04",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 36,
+                "No": 54,
+                "Undecided": 10
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 1012,
+        "end_date": "2021-02-09",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 32,
+                "No": 56,
+                "Undecided": 12
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 1404,
+        "end_date": "2022-06-10",
+        "margin_of_error": 2.6,
+        "regions": {
+            "Quebec": {
+                "Yes": 33,
+                "No": 67,
+                "Undecided": 0
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1000,
+        "end_date": "2023-02-26",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 38,
+                "No": 51,
+                "Undecided": 10
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1042,
+        "end_date": "2023-06-12",
+        "margin_of_error": 3,
+        "regions": {
+            "Quebec": {
+                "Yes": 37,
+                "No": 52,
+                "Undecided": 11
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1036,
+        "end_date": "2023-08-21",
+        "margin_of_error": 3,
+        "regions": {
+            "Quebec": {
+                "Yes": 36,
+                "No": 53,
+                "Undecided": 11
+            }
+        }
+    },
+    {
+        "Company": "Pallas",
+        "respondents": 1095,
+        "end_date": "2023-09-28",
+        "margin_of_error": 3,
+        "regions": {
+            "Quebec": {
+                "Yes": 37,
+                "No": 49,
+                "Undecided": 14
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1066,
+        "end_date": "2023-11-01",
+        "margin_of_error": 3,
+        "regions": {
+            "Quebec": {
+                "Yes": 35,
+                "No": 54,
+                "Undecided": 11
+            }
+        }
+    },
+    {
+        "Company": "Pallas",
+        "respondents": 1178,
+        "end_date": "2023-11-19",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Quebec": {
+                "Yes": 39,
+                "No": 48,
+                "Undecided": 13
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1066,
+        "end_date": "2023-12-06",
+        "margin_of_error": 3,
+        "regions": {
+            "Quebec": {
+                "Yes": 34,
+                "No": 55,
+                "Undecided": 11
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1040,
+        "end_date": "2024-02-05",
+        "margin_of_error": 3,
+        "regions": {
+            "Quebec": {
+                "Yes": 35,
+                "No": 56,
+                "Undecided": 9
+            }
+        }
+    },
+    {
+        "Company": "Pallas",
+        "respondents": 1180,
+        "end_date": "2024-02-07",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Quebec": {
+                "Yes": 41,
+                "No": 48,
+                "Undecided": 11
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1033,
+        "end_date": "2024-03-18",
+        "margin_of_error": 3,
+        "regions": {
+            "Quebec": {
+                "Yes": 36,
+                "No": 53,
+                "Undecided": 11
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1026,
+        "end_date": "2024-04-21",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 36,
+                "No": 53,
+                "Undecided": 11
+            }
+        }
+    },
+    {
+        "Company": "Pallas",
+        "respondents": 1339,
+        "end_date": "2024-06-08",
+        "margin_of_error": 2.7,
+        "regions": {
+            "Quebec": {
+                "Yes": 40,
+                "No": 52,
+                "Undecided": 8
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1041,
+        "end_date": "2024-08-25",
+        "margin_of_error": 3,
+        "regions": {
+            "Quebec": {
+                "Yes": 35,
+                "No": 56,
+                "Undecided": 9
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1010,
+        "end_date": "2024-11-11",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 37,
+                "No": 55,
+                "Undecided": 8
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1017,
+        "end_date": "2025-02-02",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 29,
+                "No": 59,
+                "Undecided": 12
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 1001,
+        "end_date": "2025-04-14",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 40,
+                "No": 60
+            }
+        }
+    },
+    {
+        "Company": "Léger Marketing",
+        "respondents": 412,
+        "end_date": "2025-05-18",
+        "margin_of_error": 4.8,
+        "regions": {
+            "Quebec": {
+                "Yes": 33,
+                "No": 59,
+                "Undecided": 8
+            }
+        }
+    },
+    {
+        "Company": "Pallas",
+        "respondents": 1085,
+        "end_date": "2025-06-16",
+        "margin_of_error": 3,
+        "regions": {
+            "Quebec": {
+                "Yes": 32,
+                "No": 56,
+                "Undecided": 12
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1056,
+        "end_date": "2025-06-22",
+        "margin_of_error": 3,
+        "regions": {
+            "Quebec": {
+                "Yes": 33,
+                "No": 59,
+                "Undecided": 8
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet",
+        "respondents": 910,
+        "end_date": "2025-06-24",
+        "margin_of_error": 3.2,
+        "regions": {
+            "Quebec": {
+                "Yes": 30,
+                "No": 59,
+                "Undecided": 11
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 977,
+        "end_date": "2025-08-18",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 32,
+                "No": 59,
+                "Undecided": 9
+            }
+        }
+    },
+    {
+        "Company": "CROP",
+        "respondents": 1000,
+        "end_date": "2025-08-31",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 41,
+                "No": 59
+            }
+        }
+    },
+    {
+        "Company": "Pallas",
+        "respondents": 1187,
+        "end_date": "2025-09-06",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Quebec": {
+                "Yes": 35,
+                "No": 55,
+                "Undecided": 10
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1053,
+        "end_date": "2025-09-15",
+        "margin_of_error": 3,
+        "regions": {
+            "Quebec": {
+                "Yes": 37,
+                "No": 63
+            }
+        }
+    },
+    {
+        "Company": "HTML",
+        "respondents": 1058,
+        "end_date": "2025-10-12",
+        "margin_of_error": 3,
+        "regions": {
+            "Quebec": {
+                "Yes": 34,
+                "No": 52,
+                "Undecided": 14
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1047,
+        "end_date": "2025-10-20",
+        "margin_of_error": 3,
+        "regions": {
+            "Quebec": {
+                "Yes": 35,
+                "No": 65
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1031,
+        "end_date": "2025-11-10",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 32,
+                "No": 68
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1042,
+        "end_date": "2025-12-01",
+        "margin_of_error": 3,
+        "regions": {
+            "Quebec": {
+                "Yes": 37,
+                "No": 63
+            }
+        }
+    },
+    {
+        "Company": "Pallas",
+        "respondents": 1128,
+        "end_date": "2026-01-10",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Quebec": {
+                "Yes": 35,
+                "No": 54,
+                "Undecided": 11
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1000,
+        "end_date": "2026-01-28",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 29,
+                "No": 62,
+                "Undecided": 9
+            }
+        }
+    },
+    {
+        "Company": "Innovative",
+        "respondents": 651,
+        "end_date": "2026-02-01",
+        "margin_of_error": 3.8,
+        "regions": {
+            "Quebec": {
+                "Yes": 35,
+                "No": 65
+            }
+        }
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 939,
+        "end_date": "2026-02-06",
+        "margin_of_error": 3.2,
+        "regions": {
+            "Quebec": {
+                "Yes": 27,
+                "No": 63,
+                "Undecided": 10
+            }
+        }
+    },
+    {
+        "Company": "Pallas",
+        "respondents": 1075,
+        "end_date": "2026-02-22",
+        "margin_of_error": 3,
+        "regions": {
+            "Quebec": {
+                "Yes": 32,
+                "No": 60,
+                "Undecided": 8
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1030,
+        "end_date": "2026-04-20",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 35,
+                "No": 65
+            }
+        }
+    },
+    {
+        "Company": "Mainstreet Research",
+        "respondents": 1225,
+        "end_date": "2026-05-15",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Quebec": {
+                "Yes": 23.1,
+                "No": 65.5,
+                "Undecided": 11.4
+            }
+        }
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1027,
+        "end_date": "2026-05-18",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Quebec": {
+                "Yes": 32,
+                "No": 68
+            }
+        }
+    }
+]
