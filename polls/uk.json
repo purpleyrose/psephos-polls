@@ -11943,5 +11943,23 @@
                 "Independent": 8
             }
         }
+    },
+    {
+        "Company": "Trajectory Partnership",
+        "respondents": 1461,
+        "end_date": "2026-12-10",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "Reform UK": 19,
+                "Conservative": 19,
+                "Labour": 31,
+                "Liberal Democrats": 9,
+                "Green": 9,
+                "SNP": 2,
+                "Plaid Cymru": 2,
+                "Independent": 9
+            }
+        }
     }
 ]

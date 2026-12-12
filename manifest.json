@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "generated": "2026-12-11T02:43:59Z",
+    "generated": "2026-12-12T02:35:09Z",
     "files": {
         "byelections/canada.json": {
             "sha256": "150572dc582ae897ad09d4e0fce144d73be1d9228506c748660a00b61975343b",
@@ -87,9 +87,9 @@
             "polls": 34
         },
         "polls/uk.json": {
-            "sha256": "20bbf1c05c4ab0739b64b9652f74ea033980499d4ec0a725c2a034e45b8ebfae",
-            "updated": "2026-12-11T02:43:59Z",
-            "polls": 672
+            "sha256": "95623c7678cd1a9b486ece56021db15bcaee44b2d0e760840898265fffd07d76",
+            "updated": "2026-12-12T02:35:09Z",
+            "polls": 673
         },
         "polls/usdem.json": {
             "sha256": "87d7aaf10db9d1373da2da1a12f60aef8be83ee7d4229132d68bef25b63136dc",
