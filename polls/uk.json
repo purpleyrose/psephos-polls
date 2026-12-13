@@ -11961,5 +11961,23 @@
                 "Independent": 9
             }
         }
+    },
+    {
+        "Company": "Opinium",
+        "respondents": 1552,
+        "end_date": "2026-12-11",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "Reform UK": 22,
+                "Conservative": 20,
+                "Labour": 29,
+                "Liberal Democrats": 9,
+                "Green": 10,
+                "SNP": 3,
+                "Plaid Cymru": 1,
+                "Independent": 5
+            }
+        }
     }
 ]
