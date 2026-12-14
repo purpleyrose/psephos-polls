@@ -2311,5 +2311,25 @@
                 "Other": 0.7
             }
         }
+    },
+    {
+        "Company": "NBC News",
+        "respondents": 4138,
+        "end_date": "2026-12-07",
+        "margin_of_error": 1.5,
+        "regions": {
+            "National": {
+                "Kamala Harris": 22,
+                "Gavin Newsom": 10,
+                "Pete Buttigieg": 10,
+                "Alexandria Ocasio-Cortez": 11,
+                "Jon Ossoff": 12,
+                "Mark Kelly": 7,
+                "Josh Shapiro": 3,
+                "JB Pritzker": 2,
+                "Andy Beshear": 3,
+                "Other": 5
+            }
+        }
     }
 ]

@@ -11963,6 +11963,24 @@
         }
     },
     {
+        "Company": "Ipsos",
+        "respondents": 1460,
+        "end_date": "2026-12-10",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "Reform UK": 23,
+                "Conservative": 21,
+                "Labour": 31,
+                "Liberal Democrats": 8,
+                "Green": 10,
+                "SNP": 3,
+                "Plaid Cymru": 1,
+                "Independent": 4
+            }
+        }
+    },
+    {
         "Company": "Opinium",
         "respondents": 1552,
         "end_date": "2026-12-11",

@@ -5848,6 +5848,19 @@
         }
     },
     {
+        "Company": "Public Opinion Strategies (R)",
+        "respondents": 500,
+        "end_date": "2026-10-16",
+        "margin_of_error": 4.4,
+        "regions": {
+            "South Dakota": {
+                "R": 54,
+                "I": 37,
+                "Other": 9
+            }
+        }
+    },
+    {
         "Company": "Cygnal (R)",
         "respondents": 500,
         "end_date": "2026-10-17",

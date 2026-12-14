@@ -1859,5 +1859,20 @@
                 "Other": 9
             }
         }
+    },
+    {
+        "Company": "NBC News",
+        "respondents": 3465,
+        "end_date": "2026-12-07",
+        "margin_of_error": 1.7,
+        "regions": {
+            "National": {
+                "JD Vance": 32,
+                "Marco Rubio": 32,
+                "Ron DeSantis": 16,
+                "Ted Cruz": 4,
+                "Other": 4
+            }
+        }
     }
 ]

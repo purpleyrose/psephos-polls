@@ -7845,5 +7845,103 @@
                 "Éric Zemmour": 3.5
             }
         }
+    },
+    {
+        "Company": "Elabe",
+        "respondents": 1420,
+        "end_date": "2026-12-11",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 17,
+                "Fabien Roussel": 1.5,
+                "Natacha Polony": 1.5,
+                "Marine Tondelier": 1.5,
+                "Raphaël Glucksmann": 11.5,
+                "Gabriel Attal": 3,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 6.5,
+                "David Lisnard": 14.5,
+                "Bruno Retailleau": 2.5,
+                "Nicolas Dupont-Aignan": 3,
+                "Marine Le Pen": 30,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Elabe",
+        "respondents": 1420,
+        "end_date": "2026-12-11",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1.5,
+                "Jean-Luc Mélenchon": 18.5,
+                "Fabien Roussel": 2,
+                "Raphaël Glucksmann": 13,
+                "Édouard Philippe": 9.5,
+                "David Lisnard": 18,
+                "Nicolas Dupont-Aignan": 3,
+                "Marine Le Pen": 31,
+                "Éric Zemmour": 3.5
+            }
+        }
+    },
+    {
+        "Company": "Elabe",
+        "respondents": 1420,
+        "end_date": "2026-12-11",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 20,
+                "Fabien Roussel": 3,
+                "François Hollande": 8,
+                "Édouard Philippe": 10,
+                "David Lisnard": 19.5,
+                "Nicolas Dupont-Aignan": 3,
+                "Marine Le Pen": 32,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Elabe",
+        "respondents": 1420,
+        "end_date": "2026-12-11",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0.5,
+                "Jean-Luc Mélenchon": 19,
+                "Fabien Roussel": 2.5,
+                "Raphaël Glucksmann": 17,
+                "David Lisnard": 21,
+                "Nicolas Dupont-Aignan": 3.5,
+                "Marine Le Pen": 33,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Elabe",
+        "respondents": 1420,
+        "end_date": "2026-12-11",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 19,
+                "Fabien Roussel": 3,
+                "Raphaël Glucksmann": 15.5,
+                "Édouard Philippe": 15.5,
+                "Nicolas Dupont-Aignan": 3.5,
+                "Marine Le Pen": 38.5,
+                "Éric Zemmour": 4
+            }
+        }
     }
 ]
