@@ -2256,6 +2256,27 @@
         }
     },
     {
+        "Company": "Yale Youth Poll",
+        "respondents": 2027,
+        "end_date": "2026-11-24",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "Kamala Harris": 13.9,
+                "Gavin Newsom": 8.2,
+                "Pete Buttigieg": 15.8,
+                "Alexandria Ocasio-Cortez": 11.4,
+                "Jon Ossoff": 11,
+                "Mark Kelly": 6.7,
+                "Josh Shapiro": 2.7,
+                "JB Pritzker": 1.9,
+                "Andy Beshear": 2.2,
+                "Cory Booker": 2.4,
+                "Other": 23.8
+            }
+        }
+    },
+    {
         "Company": "Honan Strategy Group",
         "respondents": 530,
         "end_date": "2026-11-29",
@@ -2313,6 +2334,24 @@
         }
     },
     {
+        "Company": "Overton Insights",
+        "respondents": 335,
+        "end_date": "2026-12-06",
+        "margin_of_error": 5.4,
+        "regions": {
+            "Vermont": {
+                "Kamala Harris": 14.4,
+                "Gavin Newsom": 6.1,
+                "Pete Buttigieg": 17.8,
+                "Alexandria Ocasio-Cortez": 32.5,
+                "Jon Ossoff": 13.4,
+                "Mark Kelly": 7.3,
+                "JB Pritzker": 3,
+                "Other": 5.5
+            }
+        }
+    },
+    {
         "Company": "NBC News",
         "respondents": 4138,
         "end_date": "2026-12-07",
@@ -2329,6 +2368,26 @@
                 "JB Pritzker": 2,
                 "Andy Beshear": 3,
                 "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "NBC News/SurveyMonkey",
+        "respondents": 4138,
+        "end_date": "2026-12-07",
+        "margin_of_error": 1.5,
+        "regions": {
+            "National": {
+                "Kamala Harris": 22,
+                "Gavin Newsom": 10,
+                "Pete Buttigieg": 10,
+                "Alexandria Ocasio-Cortez": 11,
+                "Jon Ossoff": 12,
+                "Mark Kelly": 7,
+                "Josh Shapiro": 3,
+                "JB Pritzker": 2,
+                "Andy Beshear": 3,
+                "Other": 7.2
             }
         }
     }
