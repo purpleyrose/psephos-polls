@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "generated": "2026-12-16T04:24:35Z",
+    "generated": "2026-12-16T19:30:16Z",
     "files": {
         "byelections/canada.json": {
             "sha256": "150572dc582ae897ad09d4e0fce144d73be1d9228506c748660a00b61975343b",
@@ -72,9 +72,9 @@
             "polls": 55
         },
         "polls/quebec.json": {
-            "sha256": "d215c9b0f02462cb4a3f1dc605f2ee22d5244fa686efe7c5c9b51c2ae1bb14d9",
-            "updated": "2026-11-26T23:57:46Z",
-            "polls": 4
+            "sha256": "bcf8c1ca48baeb87ece67b3d0bfafb6e6b0830767200bb902b56a6416b8be10d",
+            "updated": "2026-12-16T19:30:16Z",
+            "polls": 5
         },
         "polls/saskatchewan.json": {
             "sha256": "2677815f1fb201239cb874cc76779a320aee8079c41ad224fef8905f474232d4",
@@ -87,9 +87,9 @@
             "polls": 34
         },
         "polls/uk.json": {
-            "sha256": "de0355ec6f2955725a5d4ac22aa2cdb723f6cee638204be5687ddca363e4e14d",
-            "updated": "2026-12-16T04:24:35Z",
-            "polls": 677
+            "sha256": "554e2b8ea61258b068f14382562db067ba6f7f8ef6648da11f9ee417210782a1",
+            "updated": "2026-12-16T19:30:16Z",
+            "polls": 678
         },
         "polls/usdem.json": {
             "sha256": "e28e740d6fec988bef0225fec5d05151c0c8a821d43e6b6ca087a3c3768f8c72",
@@ -97,9 +97,9 @@
             "polls": 129
         },
         "polls/usgop.json": {
-            "sha256": "749795f7a7a543bcd4be312fc2440a15e7beefcb008543464aed5d1c530cb080",
-            "updated": "2026-12-16T04:24:35Z",
-            "polls": 122
+            "sha256": "0d7ee00d601d9c474b0abb82e45277d27af9979ce53fb8ac39f0d3e12a2d809b",
+            "updated": "2026-12-16T19:30:16Z",
+            "polls": 123
         },
         "polls/usgov.json": {
             "sha256": "dfe18c19151c4faf3f17b3a128e51cd34049ef97b8c93b0b311fbbc0fbf48997",

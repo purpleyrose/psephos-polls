@@ -128,5 +128,43 @@
             }
         },
         "regional_source": "338Canada"
+    },
+    {
+        "Company": "Léger",
+        "respondents": 1019,
+        "end_date": "2026-12-14",
+        "margin_of_error": 3,
+        "regions": {
+            "Provincial": {
+                "PQ": 32,
+                "PLQ": 32,
+                "PCQ": 21,
+                "CAQ": 4,
+                "QS": 11,
+                "OTH": 1
+            },
+            "Montreal CMA": {
+                "CAQ": 3,
+                "PLQ": 38,
+                "QS": 14,
+                "PQ": 31,
+                "PCQ": 13
+            },
+            "Quebec City CMA": {
+                "CAQ": 1,
+                "PLQ": 25,
+                "QS": 9,
+                "PQ": 31,
+                "PCQ": 34
+            },
+            "Rest of Quebec": {
+                "CAQ": 5,
+                "PLQ": 26,
+                "QS": 9,
+                "PQ": 34,
+                "PCQ": 26
+            }
+        },
+        "regional_source": "338Canada"
     }
 ]

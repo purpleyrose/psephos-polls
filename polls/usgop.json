@@ -1018,6 +1018,22 @@
         }
     },
     {
+        "Company": "Manhattan Institute",
+        "respondents": 1121,
+        "end_date": "2026-07-06",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "JD Vance": 37,
+                "Marco Rubio": 20,
+                "Donald Trump Jr.": 9,
+                "Ron DeSantis": 7,
+                "Nikki Haley": 1,
+                "Other": 1
+            }
+        }
+    },
+    {
         "Company": "Quantus Insights",
         "respondents": 480,
         "end_date": "2026-07-07",
