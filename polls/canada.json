@@ -10215,6 +10215,23 @@
         "regional_source": "338Canada"
     },
     {
+        "Company": "Nanos",
+        "respondents": 1043,
+        "end_date": "2026-12-11",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "Liberal": 43.1,
+                "Conservative": 30.7,
+                "NDP": 12.6,
+                "Bloc": 7.5,
+                "Green": 3.4,
+                "PPC": 2.7,
+                "Other": 0
+            }
+        }
+    },
+    {
         "Company": "Liaison Strategies",
         "respondents": 1000,
         "end_date": "2026-12-12",
@@ -10228,7 +10245,45 @@
                 "Green": 2,
                 "PPC": 2,
                 "Other": 1
+            },
+            "Atlantic": {
+                "Liberal": 51,
+                "Conservative": 30,
+                "NDP": 14,
+                "Green": 2
+            },
+            "Quebec": {
+                "Liberal": 44,
+                "Conservative": 20,
+                "NDP": 10,
+                "Green": 1,
+                "Bloc": 24
+            },
+            "Ontario": {
+                "Liberal": 45,
+                "Conservative": 34,
+                "NDP": 14,
+                "Green": 2
+            },
+            "Prairies": {
+                "Liberal": 33,
+                "Conservative": 45,
+                "NDP": 18,
+                "Green": 2
+            },
+            "Alberta": {
+                "Liberal": 37,
+                "Conservative": 49,
+                "NDP": 9,
+                "Green": 1
+            },
+            "British Columbia": {
+                "Liberal": 37,
+                "Conservative": 33,
+                "NDP": 24,
+                "Green": 3
             }
-        }
+        },
+        "regional_source": "338Canada"
     }
 ]

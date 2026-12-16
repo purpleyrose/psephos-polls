@@ -11891,6 +11891,24 @@
         }
     },
     {
+        "Company": "Lord Ashcroft Polls",
+        "respondents": 5039,
+        "end_date": "2026-12-07",
+        "margin_of_error": 1.4,
+        "regions": {
+            "National": {
+                "Reform UK": 17,
+                "Conservative": 26,
+                "Labour": 30,
+                "Liberal Democrats": 7,
+                "Green": 11,
+                "SNP": 2,
+                "Plaid Cymru": 1,
+                "Independent": 5
+            }
+        }
+    },
+    {
         "Company": "More in Common",
         "respondents": 2052,
         "end_date": "2026-12-08",
@@ -11991,6 +12009,24 @@
                 "Conservative": 20,
                 "Labour": 29,
                 "Liberal Democrats": 9,
+                "Green": 10,
+                "SNP": 3,
+                "Plaid Cymru": 1,
+                "Independent": 5
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 2262,
+        "end_date": "2026-12-14",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Reform UK": 21,
+                "Conservative": 21,
+                "Labour": 27,
+                "Liberal Democrats": 12,
                 "Green": 10,
                 "SNP": 3,
                 "Plaid Cymru": 1,

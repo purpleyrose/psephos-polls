@@ -2390,5 +2390,25 @@
                 "Other": 7.2
             }
         }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 514,
+        "end_date": "2026-12-14",
+        "margin_of_error": 4.3,
+        "regions": {
+            "National": {
+                "Kamala Harris": 21,
+                "Gavin Newsom": 16,
+                "Pete Buttigieg": 14,
+                "Jon Ossoff": 9,
+                "Mark Kelly": 6,
+                "Josh Shapiro": 4,
+                "JB Pritzker": 3,
+                "Andy Beshear": 3,
+                "Cory Booker": 4,
+                "Other": 5
+            }
+        }
     }
 ]

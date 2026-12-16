@@ -7943,5 +7943,39 @@
                 "Éric Zemmour": 4
             }
         }
+    },
+    {
+        "Company": "Opinionway",
+        "respondents": 1032,
+        "end_date": "2026-12-15",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0,
+                "Jean-Luc Mélenchon": 19,
+                "Fabien Roussel": 1,
+                "Raphaël Glucksmann": 12,
+                "Gabriel Attal": 2,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 7,
+                "David Lisnard": 18,
+                "Bruno Retailleau": 3,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 32,
+                "Éric Zemmour": 2
+            }
+        }
+    },
+    {
+        "Company": "OpinionWay",
+        "respondents": 1032,
+        "end_date": "2026-12-15",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Runoff": {
+                "David Lisnard": 51,
+                "Marine Le Pen": 49
+            }
+        }
     }
 ]

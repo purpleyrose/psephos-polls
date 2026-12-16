@@ -1938,5 +1938,21 @@
                 "Other": 16.5
             }
         }
+    },
+    {
+        "Company": "Echelon Insights",
+        "respondents": 398,
+        "end_date": "2026-12-14",
+        "margin_of_error": 4.9,
+        "regions": {
+            "National": {
+                "JD Vance": 34,
+                "Marco Rubio": 31,
+                "Ron DeSantis": 12,
+                "Robert F. Kennedy Jr.": 2,
+                "Ted Cruz": 2,
+                "Other": 10
+            }
+        }
     }
 ]

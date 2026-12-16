@@ -336,6 +336,18 @@
         }
     },
     {
+        "Company": "Manhattan Institute",
+        "respondents": 1518,
+        "end_date": "2026-11-23",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "JD Vance": 42,
+                "Gavin Newsom": 48
+            }
+        }
+    },
+    {
         "Company": "Emerson College",
         "respondents": 1000,
         "end_date": "2026-12-07",
@@ -344,6 +356,30 @@
             "National": {
                 "JD Vance": 40.2,
                 "Kamala Harris": 49.8
+            }
+        }
+    },
+    {
+        "Company": "The Economist/YouGov",
+        "respondents": 1373,
+        "end_date": "2026-12-07",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "JD Vance": 41,
+                "Jon Ossoff": 44
+            }
+        }
+    },
+    {
+        "Company": "The Economist/YouGov",
+        "respondents": 1359,
+        "end_date": "2026-12-14",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "Marco Rubio": 43,
+                "Kamala Harris": 45
             }
         }
     }
