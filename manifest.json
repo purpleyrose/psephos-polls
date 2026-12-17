@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "generated": "2026-12-16T19:30:16Z",
+    "generated": "2026-12-17T15:52:29Z",
     "files": {
         "byelections/canada.json": {
             "sha256": "150572dc582ae897ad09d4e0fce144d73be1d9228506c748660a00b61975343b",
@@ -12,8 +12,8 @@
             "polls": 46
         },
         "polls/bc.json": {
-            "sha256": "82c97cfe84afd37dd9492381cb5c08a75b5702981bcce413b8f2b5b08d22ee4d",
-            "updated": "2026-11-26T23:57:46Z",
+            "sha256": "e33af21100334dff1942600dd7198415b350cbd41de88ac70b2971d5062324af",
+            "updated": "2026-12-17T15:52:29Z",
             "polls": 66
         },
         "polls/canada.json": {
@@ -21,15 +21,25 @@
             "updated": "2026-12-16T04:24:35Z",
             "polls": 269
         },
+        "polls/denmark.json": {
+            "sha256": "d91be2c42a0c587c6ae7c56b26434ed1d8dbddd18aa906510fb21b02dc669447",
+            "updated": "2026-12-17T15:52:29Z",
+            "polls": 46
+        },
+        "polls/finland.json": {
+            "sha256": "5302f4da061b72f9476b083689517a7f3ffa7672f490eb81bc957598d4380d68",
+            "updated": "2026-12-17T15:52:29Z",
+            "polls": 23
+        },
         "polls/frleg.json": {
             "sha256": "34e6abab7fe4992e0c0f6fdb6988ba9a58c1b4e87c8cabb78413acc3da7df78a",
             "updated": "2026-11-26T23:57:46Z",
             "polls": 24
         },
         "polls/frpres.json": {
-            "sha256": "edd6c186dde706353f0aeaf8881644300500a56ffa76a7ba78f912112f0eb40c",
-            "updated": "2026-12-16T04:24:35Z",
-            "polls": 426
+            "sha256": "a1b90cc94d2441faf71082c84d434e601481d4475757633cc28a09efe0547862",
+            "updated": "2026-12-17T15:52:29Z",
+            "polls": 430
         },
         "polls/germany.json": {
             "sha256": "c7a825e74edac1cca18907a1e93560a91234a5456715cc08accba3f75df0227e",
@@ -51,15 +61,20 @@
             "updated": "2026-11-26T23:57:46Z",
             "polls": 3
         },
+        "polls/norway.json": {
+            "sha256": "d10a89ebd26dd3c2909f65ccc8f333e91a90577912bdb43078bd8cde9572b8d1",
+            "updated": "2026-12-17T15:52:29Z",
+            "polls": 78
+        },
         "polls/novascotia.json": {
             "sha256": "49dddb2a9b570d605ee37352ab701f0b433721d100d320a8e4a537367d907780",
             "updated": "2026-11-26T23:57:46Z",
             "polls": 13
         },
         "polls/ontario.json": {
-            "sha256": "0e4a8210a8d71aad54f7afef14fd21af417b8078d43699bc1297bc7a34d9cf88",
-            "updated": "2026-12-10T00:11:47Z",
-            "polls": 53
+            "sha256": "c94a810c0a69a8ddb6b9f9626efbeff5aeeb47ffb99509c8f903600a967a1528",
+            "updated": "2026-12-17T15:52:29Z",
+            "polls": 54
         },
         "polls/pei.json": {
             "sha256": "d38e87d11a02b5dd8614ce1cb5bf2fe085be35867a1156e0c63a9f0ef76127de",
@@ -81,6 +96,11 @@
             "updated": "2026-11-26T23:57:46Z",
             "polls": 5
         },
+        "polls/sweden.json": {
+            "sha256": "33eecc761ce96c00910ae9496375bed1a0fd7d82437876c4e35244a4bbbd11f2",
+            "updated": "2026-12-17T15:52:29Z",
+            "polls": 17
+        },
         "polls/toronto.json": {
             "sha256": "c2d5747dd2473fd51b731b55e54d3eeee31ea9d2ee47ecd9f30a59ce36b76820",
             "updated": "2026-11-26T23:57:46Z",
@@ -92,14 +112,14 @@
             "polls": 678
         },
         "polls/usdem.json": {
-            "sha256": "e28e740d6fec988bef0225fec5d05151c0c8a821d43e6b6ca087a3c3768f8c72",
-            "updated": "2026-12-16T04:24:35Z",
-            "polls": 129
+            "sha256": "14d649af85dbafab1dbd884c95361c57ec11e243d0066cc822a3132ea1c1aec6",
+            "updated": "2026-12-17T15:52:29Z",
+            "polls": 131
         },
         "polls/usgop.json": {
-            "sha256": "0d7ee00d601d9c474b0abb82e45277d27af9979ce53fb8ac39f0d3e12a2d809b",
-            "updated": "2026-12-16T19:30:16Z",
-            "polls": 123
+            "sha256": "8e3b7029ffae6d9f5b8c8056175cf856ee9d8fc40f8d8c7a25e8dc1de6572af4",
+            "updated": "2026-12-17T15:52:29Z",
+            "polls": 124
         },
         "polls/usgov.json": {
             "sha256": "dfe18c19151c4faf3f17b3a128e51cd34049ef97b8c93b0b311fbbc0fbf48997",
@@ -122,5 +142,7 @@
             "polls": 648
         }
     },
-    "errors": {}
+    "errors": {
+        "bc": "couldn't find the poll table on the page; its layout may have changed"
+    }
 }

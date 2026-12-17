@@ -2058,6 +2058,23 @@
         }
     },
     {
+        "Company": "Rosetta Stone Communications",
+        "respondents": 600,
+        "end_date": "2026-11-08",
+        "margin_of_error": 4,
+        "regions": {
+            "Georgia": {
+                "Kamala Harris": 15.1,
+                "Gavin Newsom": 11.6,
+                "Pete Buttigieg": 6,
+                "Jon Ossoff": 20.3,
+                "Mark Kelly": 3.8,
+                "Josh Shapiro": 1.8,
+                "Other": 10.2
+            }
+        }
+    },
+    {
         "Company": "Economist/YouGov",
         "respondents": 489,
         "end_date": "2026-11-11",
@@ -2408,6 +2425,22 @@
                 "Andy Beshear": 3,
                 "Cory Booker": 4,
                 "Other": 5
+            }
+        }
+    },
+    {
+        "Company": "Rosetta Stone Communications",
+        "respondents": 600,
+        "end_date": "2026-12-15",
+        "margin_of_error": 4,
+        "regions": {
+            "Georgia": {
+                "Kamala Harris": 11.5,
+                "Gavin Newsom": 8.8,
+                "Pete Buttigieg": 5.2,
+                "Jon Ossoff": 24.4,
+                "Mark Kelly": 7.5,
+                "Other": 14.7
             }
         }
     }

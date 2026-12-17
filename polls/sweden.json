@@ -1,0 +1,325 @@
+[
+    {
+        "Company": "Sentio",
+        "respondents": 1000,
+        "end_date": "2026-09-25",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "S": 25.7,
+                "M": 22.7,
+                "SD": 19.4,
+                "V": 10,
+                "C": 5.4,
+                "KD": 5.6,
+                "MP": 5.7,
+                "L": 4.1,
+                "OTH": 1.4
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 1694,
+        "end_date": "2026-09-27",
+        "margin_of_error": 2.4,
+        "regions": {
+            "National": {
+                "S": 28,
+                "M": 22,
+                "SD": 17,
+                "V": 8,
+                "C": 7,
+                "KD": 6,
+                "MP": 6,
+                "L": 4,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Novus",
+        "respondents": 2512,
+        "end_date": "2026-10-11",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "S": 25.9,
+                "M": 23.9,
+                "SD": 18,
+                "V": 7.2,
+                "C": 6.7,
+                "KD": 6.4,
+                "MP": 6.5,
+                "L": 3.9,
+                "OTH": 1.5
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 3000,
+        "end_date": "2026-10-11",
+        "margin_of_error": 1.8,
+        "regions": {
+            "National": {
+                "S": 28.5,
+                "M": 22.3,
+                "SD": 17.2,
+                "V": 7.8,
+                "C": 6.3,
+                "KD": 5.9,
+                "MP": 7.1,
+                "L": 3.7,
+                "OTH": 1.2
+            }
+        }
+    },
+    {
+        "Company": "Nordisk Opinion",
+        "respondents": 906,
+        "end_date": "2026-10-12",
+        "margin_of_error": 3.3,
+        "regions": {
+            "National": {
+                "S": 27.2,
+                "M": 21.8,
+                "SD": 18.1,
+                "V": 7.6,
+                "C": 7.6,
+                "KD": 5.8,
+                "MP": 6.3,
+                "L": 3.8,
+                "OTH": 1.7
+            }
+        }
+    },
+    {
+        "Company": "Indikator",
+        "respondents": 4000,
+        "end_date": "2026-10-25",
+        "margin_of_error": 1.5,
+        "regions": {
+            "National": {
+                "S": 27,
+                "M": 26.3,
+                "SD": 16.3,
+                "V": 7.6,
+                "C": 5.8,
+                "KD": 4.8,
+                "MP": 7.3,
+                "L": 3.8,
+                "OTH": 1.1
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 1589,
+        "end_date": "2026-10-25",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "S": 27,
+                "M": 24,
+                "SD": 19,
+                "V": 8,
+                "C": 6,
+                "KD": 5,
+                "MP": 6,
+                "L": 4,
+                "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 3000,
+        "end_date": "2026-11-08",
+        "margin_of_error": 1.8,
+        "regions": {
+            "National": {
+                "S": 26.1,
+                "M": 23.3,
+                "SD": 16.9,
+                "V": 8.5,
+                "C": 5.7,
+                "KD": 6.3,
+                "MP": 7.5,
+                "L": 4.1,
+                "OTH": 1.6
+            }
+        }
+    },
+    {
+        "Company": "Novus",
+        "respondents": 2387,
+        "end_date": "2026-11-15",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "S": 24.9,
+                "M": 26.5,
+                "SD": 17.3,
+                "V": 7.2,
+                "C": 6.6,
+                "KD": 4.9,
+                "MP": 7.3,
+                "L": 3.6,
+                "OTH": 1.7
+            }
+        }
+    },
+    {
+        "Company": "Demoskop",
+        "respondents": 2801,
+        "end_date": "2026-11-19",
+        "margin_of_error": 1.9,
+        "regions": {
+            "National": {
+                "S": 27.6,
+                "M": 25.8,
+                "SD": 17,
+                "V": 7.5,
+                "C": 5.3,
+                "KD": 5.5,
+                "MP": 6.9,
+                "L": 3.2,
+                "OTH": 1.2
+            }
+        }
+    },
+    {
+        "Company": "Sentio",
+        "respondents": 1000,
+        "end_date": "2026-11-19",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "S": 27.5,
+                "M": 24.4,
+                "SD": 18.1,
+                "V": 8.7,
+                "C": 4.5,
+                "KD": 5.8,
+                "MP": 5.6,
+                "L": 3.3,
+                "OTH": 1.5
+            }
+        }
+    },
+    {
+        "Company": "Infostat",
+        "respondents": 1168,
+        "end_date": "2026-11-20",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "S": 25.4,
+                "M": 27.9,
+                "SD": 17.6,
+                "V": 7.2,
+                "C": 4.5,
+                "KD": 5.6,
+                "MP": 7,
+                "L": 3.6,
+                "OTH": 1.2
+            }
+        }
+    },
+    {
+        "Company": "Indikator",
+        "respondents": 1537,
+        "end_date": "2026-11-22",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "S": 25.4,
+                "M": 25.3,
+                "SD": 16.7,
+                "V": 8.7,
+                "C": 4.8,
+                "KD": 6.2,
+                "MP": 8,
+                "L": 3.7,
+                "OTH": 1.2
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 1609,
+        "end_date": "2026-11-23",
+        "margin_of_error": 2.4,
+        "regions": {
+            "National": {
+                "S": 26,
+                "M": 25,
+                "SD": 18,
+                "V": 8,
+                "C": 6,
+                "KD": 5,
+                "MP": 7,
+                "L": 3,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Infostat",
+        "respondents": 1740,
+        "end_date": "2026-12-02",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "S": 26,
+                "M": 25.9,
+                "SD": 18,
+                "V": 8.6,
+                "C": 3.6,
+                "KD": 5.4,
+                "MP": 8.4,
+                "L": 3.2,
+                "OTH": 0.9
+            }
+        }
+    },
+    {
+        "Company": "Novus",
+        "respondents": 2239,
+        "end_date": "2026-12-06",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "S": 24.4,
+                "M": 25.8,
+                "SD": 18.9,
+                "V": 7.6,
+                "C": 4.5,
+                "KD": 5.2,
+                "MP": 8.9,
+                "L": 3.5,
+                "OTH": 1.2
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 3000,
+        "end_date": "2026-12-13",
+        "margin_of_error": 1.8,
+        "regions": {
+            "National": {
+                "S": 26.1,
+                "M": 24.4,
+                "SD": 18.2,
+                "V": 8.9,
+                "C": 3.6,
+                "KD": 5.8,
+                "MP": 8.4,
+                "L": 3.3,
+                "OTH": 1.3
+            }
+        }
+    }
+]

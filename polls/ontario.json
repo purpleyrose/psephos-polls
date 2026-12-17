@@ -2100,5 +2100,20 @@
             }
         },
         "regional_source": "338Canada"
+    },
+    {
+        "Company": "Pallas Data",
+        "respondents": 1114,
+        "end_date": "2026-12-12",
+        "margin_of_error": 2.9,
+        "regions": {
+            "Provincial": {
+                "PC": 42,
+                "ONDP": 25,
+                "OLP": 26,
+                "GPO": 5,
+                "OTH": 2
+            }
+        }
     }
 ]

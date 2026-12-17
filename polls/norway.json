@@ -1,0 +1,1562 @@
+[
+    {
+        "Company": "InFact",
+        "respondents": 1018,
+        "end_date": "2026-01-06",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 21.3,
+                "H": 15,
+                "FrP": 31.9,
+                "Sp": 5.6,
+                "SV": 5,
+                "R": 6,
+                "V": 3,
+                "KrF": 4,
+                "MDG": 4.7,
+                "OTH": 3.5
+            }
+        }
+    },
+    {
+        "Company": "Norfakta",
+        "respondents": 1005,
+        "end_date": "2026-01-07",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 24.9,
+                "H": 17.5,
+                "FrP": 25.8,
+                "Sp": 4.8,
+                "SV": 5.2,
+                "R": 6.4,
+                "V": 4.1,
+                "KrF": 4.2,
+                "MDG": 4.6,
+                "OTH": 2.5
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 984,
+        "end_date": "2026-01-08",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 25.2,
+                "H": 18.3,
+                "FrP": 23.2,
+                "Sp": 4.6,
+                "SV": 6.1,
+                "R": 6,
+                "V": 3.9,
+                "KrF": 4.2,
+                "MDG": 4.2,
+                "OTH": 4.3
+            }
+        }
+    },
+    {
+        "Company": "Respons Analyse",
+        "respondents": 1001,
+        "end_date": "2026-01-09",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 25.2,
+                "H": 17.4,
+                "FrP": 27.9,
+                "Sp": 4.8,
+                "SV": 5.5,
+                "R": 6.4,
+                "V": 3.2,
+                "KrF": 3.5,
+                "MDG": 4,
+                "OTH": 2.2
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1000,
+        "end_date": "2026-01-19",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 23.2,
+                "H": 18,
+                "FrP": 27.2,
+                "Sp": 5.3,
+                "SV": 5.7,
+                "R": 6.3,
+                "V": 2.5,
+                "KrF": 3.1,
+                "MDG": 4.8,
+                "OTH": 3.9
+            }
+        }
+    },
+    {
+        "Company": "Norstat",
+        "respondents": 1000,
+        "end_date": "2026-01-27",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 26.8,
+                "H": 16,
+                "FrP": 25.2,
+                "Sp": 6.8,
+                "SV": 4.1,
+                "R": 7,
+                "V": 2.7,
+                "KrF": 4.7,
+                "MDG": 3.7,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 990,
+        "end_date": "2026-01-30",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 27.2,
+                "H": 16.5,
+                "FrP": 25.1,
+                "Sp": 5.7,
+                "SV": 4.5,
+                "R": 6.9,
+                "V": 3.4,
+                "KrF": 3.4,
+                "MDG": 3.6,
+                "OTH": 3.9
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1000,
+        "end_date": "2026-01-31",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 27.2,
+                "H": 17.3,
+                "FrP": 23.7,
+                "Sp": 5.9,
+                "SV": 4.1,
+                "R": 7.1,
+                "V": 4.4,
+                "KrF": 3.6,
+                "MDG": 3.1,
+                "OTH": 4.5
+            }
+        }
+    },
+    {
+        "Company": "InFact",
+        "respondents": 1121,
+        "end_date": "2026-02-02",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "Ap": 22.3,
+                "H": 16.3,
+                "FrP": 28.2,
+                "Sp": 5.9,
+                "SV": 4.3,
+                "R": 7.5,
+                "V": 4.2,
+                "KrF": 3.8,
+                "MDG": 4.2,
+                "OTH": 3.2
+            }
+        }
+    },
+    {
+        "Company": "Norfakta",
+        "respondents": 1001,
+        "end_date": "2026-02-04",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 25.1,
+                "H": 19,
+                "FrP": 26.3,
+                "Sp": 4.5,
+                "SV": 5.2,
+                "R": 6.4,
+                "V": 3.2,
+                "KrF": 4,
+                "MDG": 3.2,
+                "OTH": 2.9
+            }
+        }
+    },
+    {
+        "Company": "Respons Analyse",
+        "respondents": 1002,
+        "end_date": "2026-02-09",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 24.9,
+                "H": 18,
+                "FrP": 26.1,
+                "Sp": 5.2,
+                "SV": 4.5,
+                "R": 7.8,
+                "V": 3.9,
+                "KrF": 3.5,
+                "MDG": 3.4,
+                "OTH": 2.6
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1000,
+        "end_date": "2026-02-16",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 23.1,
+                "H": 15.7,
+                "FrP": 28,
+                "Sp": 6.4,
+                "SV": 4.2,
+                "R": 7.2,
+                "V": 3,
+                "KrF": 3.7,
+                "MDG": 4.5,
+                "OTH": 4.1
+            }
+        }
+    },
+    {
+        "Company": "Norstat",
+        "respondents": 1003,
+        "end_date": "2026-02-21",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 21.8,
+                "H": 20,
+                "FrP": 26.6,
+                "Sp": 5.3,
+                "SV": 5.1,
+                "R": 7.7,
+                "V": 2.3,
+                "KrF": 4,
+                "MDG": 4.5,
+                "OTH": 2.8
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 984,
+        "end_date": "2026-02-27",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 25.7,
+                "H": 18.8,
+                "FrP": 23,
+                "Sp": 5.4,
+                "SV": 4.4,
+                "R": 7.4,
+                "V": 3.9,
+                "KrF": 4.4,
+                "MDG": 4.3,
+                "OTH": 2.6
+            }
+        }
+    },
+    {
+        "Company": "InFact",
+        "respondents": 1077,
+        "end_date": "2026-03-02",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "Ap": 22.3,
+                "H": 16.8,
+                "FrP": 30.2,
+                "Sp": 4.3,
+                "SV": 4.5,
+                "R": 9.1,
+                "V": 2.7,
+                "KrF": 3.5,
+                "MDG": 4,
+                "OTH": 2.7
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1000,
+        "end_date": "2026-03-02",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 23.1,
+                "H": 19.2,
+                "FrP": 25.5,
+                "Sp": 5.8,
+                "SV": 3.7,
+                "R": 8.7,
+                "V": 2.4,
+                "KrF": 3.4,
+                "MDG": 3.8,
+                "OTH": 4.5
+            }
+        }
+    },
+    {
+        "Company": "Norfakta",
+        "respondents": 1000,
+        "end_date": "2026-03-04",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22.3,
+                "H": 17.4,
+                "FrP": 28.8,
+                "Sp": 4.9,
+                "SV": 4.5,
+                "R": 6.4,
+                "V": 4,
+                "KrF": 4.6,
+                "MDG": 4.1,
+                "OTH": 3.1
+            }
+        }
+    },
+    {
+        "Company": "Respons Analyse",
+        "respondents": 1000,
+        "end_date": "2026-03-09",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 24.3,
+                "H": 18.8,
+                "FrP": 25.9,
+                "Sp": 5,
+                "SV": 4.5,
+                "R": 7.3,
+                "V": 4.7,
+                "KrF": 3.8,
+                "MDG": 3.9,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1000,
+        "end_date": "2026-03-16",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22.5,
+                "H": 16.2,
+                "FrP": 26.7,
+                "Sp": 4.4,
+                "SV": 6.1,
+                "R": 7.2,
+                "V": 3.3,
+                "KrF": 3.6,
+                "MDG": 5.3,
+                "OTH": 4.7
+            }
+        }
+    },
+    {
+        "Company": "Norstat",
+        "respondents": 1000,
+        "end_date": "2026-03-21",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 21.9,
+                "H": 19.6,
+                "FrP": 28.1,
+                "Sp": 3.7,
+                "SV": 4.5,
+                "R": 8,
+                "V": 2.9,
+                "KrF": 2.4,
+                "MDG": 5,
+                "OTH": 3.9
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1000,
+        "end_date": "2026-03-24",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 21.3,
+                "H": 17.7,
+                "FrP": 27.2,
+                "Sp": 4.6,
+                "SV": 5.6,
+                "R": 6.9,
+                "V": 4.1,
+                "KrF": 4.4,
+                "MDG": 4.1,
+                "OTH": 4.1
+            }
+        }
+    },
+    {
+        "Company": "InFact",
+        "respondents": 1117,
+        "end_date": "2026-03-30",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "Ap": 20.4,
+                "H": 17.8,
+                "FrP": 30.9,
+                "Sp": 5.4,
+                "SV": 4.4,
+                "R": 7.4,
+                "V": 3.7,
+                "KrF": 3.7,
+                "MDG": 3.7,
+                "OTH": 2.4
+            }
+        }
+    },
+    {
+        "Company": "Norfakta",
+        "respondents": 1002,
+        "end_date": "2026-04-08",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 21.9,
+                "H": 18.3,
+                "FrP": 27.6,
+                "Sp": 5.2,
+                "SV": 5.7,
+                "R": 7.5,
+                "V": 3.9,
+                "KrF": 3.5,
+                "MDG": 3.2,
+                "OTH": 3.1
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 987,
+        "end_date": "2026-04-10",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 23.3,
+                "H": 16.6,
+                "FrP": 28.6,
+                "Sp": 5.4,
+                "SV": 6.1,
+                "R": 6,
+                "V": 3.7,
+                "KrF": 3.5,
+                "MDG": 4.7,
+                "OTH": 2.2
+            }
+        }
+    },
+    {
+        "Company": "Respons Analyse",
+        "respondents": 1001,
+        "end_date": "2026-04-13",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 23.4,
+                "H": 18,
+                "FrP": 26.5,
+                "Sp": 5.8,
+                "SV": 4.7,
+                "R": 7,
+                "V": 4.2,
+                "KrF": 3.6,
+                "MDG": 3.9,
+                "OTH": 2.8
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1000,
+        "end_date": "2026-04-13",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 20.8,
+                "H": 18.1,
+                "FrP": 29.9,
+                "Sp": 4.8,
+                "SV": 4.3,
+                "R": 9,
+                "V": 3.5,
+                "KrF": 3.2,
+                "MDG": 3.5,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Norstat",
+        "respondents": 1000,
+        "end_date": "2026-04-18",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 21,
+                "H": 17.7,
+                "FrP": 29.2,
+                "Sp": 5.3,
+                "SV": 5.1,
+                "R": 7.3,
+                "V": 4.2,
+                "KrF": 3.7,
+                "MDG": 3.8,
+                "OTH": 2.7
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1001,
+        "end_date": "2026-04-25",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 19.5,
+                "H": 19,
+                "FrP": 29.1,
+                "Sp": 5.9,
+                "SV": 5.7,
+                "R": 6.2,
+                "V": 3.6,
+                "KrF": 3,
+                "MDG": 4.6,
+                "OTH": 3.4
+            }
+        }
+    },
+    {
+        "Company": "InFact",
+        "respondents": 1124,
+        "end_date": "2026-05-04",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "Ap": 23.2,
+                "H": 14.6,
+                "FrP": 30.8,
+                "Sp": 6.5,
+                "SV": 4.4,
+                "R": 6.9,
+                "V": 3.3,
+                "KrF": 4.4,
+                "MDG": 4,
+                "OTH": 1.9
+            }
+        }
+    },
+    {
+        "Company": "Norfakta",
+        "respondents": 1001,
+        "end_date": "2026-05-07",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22.9,
+                "H": 17.1,
+                "FrP": 28.7,
+                "Sp": 4.9,
+                "SV": 4.9,
+                "R": 7.2,
+                "V": 3.7,
+                "KrF": 4.4,
+                "MDG": 3.7,
+                "OTH": 2.7
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 594,
+        "end_date": "2026-05-07",
+        "margin_of_error": 4,
+        "regions": {
+            "National": {
+                "Ap": 24.8,
+                "H": 16.8,
+                "FrP": 28.1,
+                "Sp": 5.2,
+                "SV": 4.1,
+                "R": 6.8,
+                "V": 3.7,
+                "KrF": 4.2,
+                "MDG": 3.2,
+                "OTH": 3.2
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1000,
+        "end_date": "2026-05-10",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22.1,
+                "H": 15.9,
+                "FrP": 31,
+                "Sp": 5,
+                "SV": 4.7,
+                "R": 6.3,
+                "V": 3,
+                "KrF": 3.2,
+                "MDG": 5,
+                "OTH": 3.8
+            }
+        }
+    },
+    {
+        "Company": "Respons Analyse",
+        "respondents": 1001,
+        "end_date": "2026-05-11",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22.7,
+                "H": 18.3,
+                "FrP": 27.1,
+                "Sp": 5.8,
+                "SV": 5.6,
+                "R": 6.4,
+                "V": 3.9,
+                "KrF": 4.2,
+                "MDG": 3.9,
+                "OTH": 2.2
+            }
+        }
+    },
+    {
+        "Company": "Norstat",
+        "respondents": 1000,
+        "end_date": "2026-05-18",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 21.1,
+                "H": 16.1,
+                "FrP": 31.4,
+                "Sp": 5.2,
+                "SV": 4.7,
+                "R": 7.1,
+                "V": 2.7,
+                "KrF": 3.8,
+                "MDG": 4.4,
+                "OTH": 3.6
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1001,
+        "end_date": "2026-05-25",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22.4,
+                "H": 16.8,
+                "FrP": 29.9,
+                "Sp": 4.9,
+                "SV": 5.1,
+                "R": 7.4,
+                "V": 2.7,
+                "KrF": 4.3,
+                "MDG": 3.3,
+                "OTH": 3.3
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 991,
+        "end_date": "2026-05-29",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22.5,
+                "H": 18.1,
+                "FrP": 30,
+                "Sp": 5.5,
+                "SV": 5.2,
+                "R": 7.3,
+                "V": 2.3,
+                "KrF": 4,
+                "MDG": 3.2,
+                "OTH": 1.9
+            }
+        }
+    },
+    {
+        "Company": "InFact",
+        "respondents": 1145,
+        "end_date": "2026-06-01",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "Ap": 22.4,
+                "H": 12.5,
+                "FrP": 33.3,
+                "Sp": 4.5,
+                "SV": 4,
+                "R": 7.5,
+                "V": 4.6,
+                "KrF": 4.2,
+                "MDG": 5,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Norfakta",
+        "respondents": 1000,
+        "end_date": "2026-06-03",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 21.6,
+                "H": 17.7,
+                "FrP": 28.9,
+                "Sp": 5.3,
+                "SV": 5.1,
+                "R": 7.3,
+                "V": 3,
+                "KrF": 3.7,
+                "MDG": 3.9,
+                "OTH": 3.5
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1000,
+        "end_date": "2026-06-08",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 19.6,
+                "H": 16.8,
+                "FrP": 31.9,
+                "Sp": 5.8,
+                "SV": 4,
+                "R": 8,
+                "V": 3.1,
+                "KrF": 3.3,
+                "MDG": 4.7,
+                "OTH": 2.7
+            }
+        }
+    },
+    {
+        "Company": "Respons Analyse",
+        "respondents": 1003,
+        "end_date": "2026-06-08",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 21.8,
+                "H": 16.8,
+                "FrP": 31.5,
+                "Sp": 4.4,
+                "SV": 5.8,
+                "R": 7,
+                "V": 2.6,
+                "KrF": 3.8,
+                "MDG": 3.8,
+                "OTH": 2.7
+            }
+        }
+    },
+    {
+        "Company": "Norstat",
+        "respondents": 1005,
+        "end_date": "2026-06-16",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22.4,
+                "H": 13.8,
+                "FrP": 30.2,
+                "Sp": 5.7,
+                "SV": 5.2,
+                "R": 7.4,
+                "V": 4.3,
+                "KrF": 2.9,
+                "MDG": 4.1,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 987,
+        "end_date": "2026-06-30",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 23.9,
+                "H": 14.3,
+                "FrP": 29.8,
+                "Sp": 4.7,
+                "SV": 5.1,
+                "R": 6.4,
+                "V": 3.5,
+                "KrF": 3.7,
+                "MDG": 5.2,
+                "OTH": 3.4
+            }
+        }
+    },
+    {
+        "Company": "InFact",
+        "respondents": 1172,
+        "end_date": "2026-06-30",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "Ap": 21.6,
+                "H": 14.3,
+                "FrP": 31.5,
+                "Sp": 4.6,
+                "SV": 5.1,
+                "R": 6.5,
+                "V": 5.1,
+                "KrF": 4,
+                "MDG": 5.3,
+                "OTH": 2.1
+            }
+        }
+    },
+    {
+        "Company": "Norfakta",
+        "respondents": 1003,
+        "end_date": "2026-07-08",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22.4,
+                "H": 15.7,
+                "FrP": 28.4,
+                "Sp": 5.5,
+                "SV": 5.2,
+                "R": 8.1,
+                "V": 3.8,
+                "KrF": 4.2,
+                "MDG": 4.1,
+                "OTH": 2.6
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1001,
+        "end_date": "2026-08-01",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 21.7,
+                "H": 14.8,
+                "FrP": 31.2,
+                "Sp": 4.9,
+                "SV": 4.7,
+                "R": 8.8,
+                "V": 3.5,
+                "KrF": 3.1,
+                "MDG": 4,
+                "OTH": 3.2
+            }
+        }
+    },
+    {
+        "Company": "InFact",
+        "respondents": 1132,
+        "end_date": "2026-08-04",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "Ap": 24.5,
+                "H": 13.4,
+                "FrP": 32,
+                "Sp": 5,
+                "SV": 3.4,
+                "R": 7.8,
+                "V": 2.7,
+                "KrF": 4.5,
+                "MDG": 4.3,
+                "OTH": 2.4
+            }
+        }
+    },
+    {
+        "Company": "Norfakta",
+        "respondents": 1004,
+        "end_date": "2026-08-05",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 25.2,
+                "H": 15.8,
+                "FrP": 28.9,
+                "Sp": 4.3,
+                "SV": 5.6,
+                "R": 6.4,
+                "V": 4,
+                "KrF": 3.4,
+                "MDG": 3.8,
+                "OTH": 2.6
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 988,
+        "end_date": "2026-08-07",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22.8,
+                "H": 15.1,
+                "FrP": 29.7,
+                "Sp": 5.5,
+                "SV": 8,
+                "R": 6.4,
+                "V": 3.1,
+                "KrF": 2.6,
+                "MDG": 3.5,
+                "OTH": 3.4
+            }
+        }
+    },
+    {
+        "Company": "Respons Analyse",
+        "respondents": 1000,
+        "end_date": "2026-08-10",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22.5,
+                "H": 16.2,
+                "FrP": 29.6,
+                "Sp": 5.8,
+                "SV": 4.4,
+                "R": 8.1,
+                "V": 3.4,
+                "KrF": 3.7,
+                "MDG": 4.4,
+                "OTH": 1.9
+            }
+        }
+    },
+    {
+        "Company": "Norstat",
+        "respondents": 1001,
+        "end_date": "2026-08-11",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22.5,
+                "H": 14.7,
+                "FrP": 30.6,
+                "Sp": 5.2,
+                "SV": 4.3,
+                "R": 7.9,
+                "V": 3.9,
+                "KrF": 4.2,
+                "MDG": 3.9,
+                "OTH": 2.7
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1000,
+        "end_date": "2026-08-16",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 20.5,
+                "H": 15.3,
+                "FrP": 29.1,
+                "Sp": 5.7,
+                "SV": 5.2,
+                "R": 7.9,
+                "V": 2.8,
+                "KrF": 4,
+                "MDG": 5.4,
+                "OTH": 4.1
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1000,
+        "end_date": "2026-08-29",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22.8,
+                "H": 14.9,
+                "FrP": 31,
+                "Sp": 4.6,
+                "SV": 4.3,
+                "R": 7.8,
+                "V": 3.4,
+                "KrF": 3.5,
+                "MDG": 4.7,
+                "OTH": 2.9
+            }
+        }
+    },
+    {
+        "Company": "InFact",
+        "respondents": 1000,
+        "end_date": "2026-09-02",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22,
+                "H": 13.7,
+                "FrP": 31.4,
+                "Sp": 5.1,
+                "SV": 5.9,
+                "R": 7.1,
+                "V": 4,
+                "KrF": 4.3,
+                "MDG": 4.8,
+                "OTH": 1.6
+            }
+        }
+    },
+    {
+        "Company": "Norfakta",
+        "respondents": 1003,
+        "end_date": "2026-09-02",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 24,
+                "H": 13.2,
+                "FrP": 33.4,
+                "Sp": 4.4,
+                "SV": 4.8,
+                "R": 6.9,
+                "V": 3.4,
+                "KrF": 3.6,
+                "MDG": 4.2,
+                "OTH": 2.1
+            }
+        }
+    },
+    {
+        "Company": "Norstat",
+        "respondents": 1001,
+        "end_date": "2026-09-05",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22,
+                "H": 15.7,
+                "FrP": 30.2,
+                "Sp": 6,
+                "SV": 4.4,
+                "R": 7.6,
+                "V": 2.8,
+                "KrF": 3.9,
+                "MDG": 4.7,
+                "OTH": 2.8
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 985,
+        "end_date": "2026-09-08",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 25.6,
+                "H": 15.2,
+                "FrP": 29.2,
+                "Sp": 4.6,
+                "SV": 5.3,
+                "R": 6.6,
+                "V": 3,
+                "KrF": 3.5,
+                "MDG": 4.3,
+                "OTH": 2.7
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1000,
+        "end_date": "2026-09-12",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 20.6,
+                "H": 14.3,
+                "FrP": 32.5,
+                "Sp": 4.5,
+                "SV": 5,
+                "R": 7.9,
+                "V": 3.4,
+                "KrF": 4.2,
+                "MDG": 3.7,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Respons Analyse",
+        "respondents": 1003,
+        "end_date": "2026-09-14",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 24.3,
+                "H": 16,
+                "FrP": 30.4,
+                "Sp": 4.5,
+                "SV": 5.9,
+                "R": 6.4,
+                "V": 3.6,
+                "KrF": 4.2,
+                "MDG": 4.1,
+                "OTH": 0.8
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1001,
+        "end_date": "2026-09-27",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22.4,
+                "H": 13.7,
+                "FrP": 32.6,
+                "Sp": 5.8,
+                "SV": 4.4,
+                "R": 8,
+                "V": 2.5,
+                "KrF": 3.1,
+                "MDG": 4.4,
+                "OTH": 3.1
+            }
+        }
+    },
+    {
+        "Company": "InFact",
+        "respondents": 2907,
+        "end_date": "2026-10-01",
+        "margin_of_error": 1.8,
+        "regions": {
+            "National": {
+                "Ap": 21.5,
+                "H": 11.9,
+                "FrP": 35.1,
+                "Sp": 5.4,
+                "SV": 3.6,
+                "R": 8.4,
+                "V": 2.7,
+                "KrF": 4.2,
+                "MDG": 4.9,
+                "OTH": 2.2
+            }
+        }
+    },
+    {
+        "Company": "Norfakta",
+        "respondents": 1000,
+        "end_date": "2026-10-07",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 21.2,
+                "H": 12.8,
+                "FrP": 33.2,
+                "Sp": 6.2,
+                "SV": 5.5,
+                "R": 6.2,
+                "V": 3.3,
+                "KrF": 4,
+                "MDG": 4.5,
+                "OTH": 3.1
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 983,
+        "end_date": "2026-10-07",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 21.4,
+                "H": 14.3,
+                "FrP": 31.9,
+                "Sp": 5.4,
+                "SV": 5.6,
+                "R": 7,
+                "V": 4.7,
+                "KrF": 3.8,
+                "MDG": 3.7,
+                "OTH": 2.3
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1000,
+        "end_date": "2026-10-10",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22.3,
+                "H": 12.8,
+                "FrP": 32.7,
+                "Sp": 5.3,
+                "SV": 4.2,
+                "R": 9.2,
+                "V": 3,
+                "KrF": 3.5,
+                "MDG": 3.4,
+                "OTH": 3.6
+            }
+        }
+    },
+    {
+        "Company": "Respons Analyse",
+        "respondents": 1000,
+        "end_date": "2026-10-12",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 21,
+                "H": 14.4,
+                "FrP": 33.9,
+                "Sp": 4.9,
+                "SV": 4.3,
+                "R": 7.9,
+                "V": 3.9,
+                "KrF": 4.1,
+                "MDG": 4.1,
+                "OTH": 1.5
+            }
+        }
+    },
+    {
+        "Company": "Norstat",
+        "respondents": 1000,
+        "end_date": "2026-10-21",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22.5,
+                "H": 13.1,
+                "FrP": 31.6,
+                "Sp": 5.1,
+                "SV": 5.1,
+                "R": 8.8,
+                "V": 3.7,
+                "KrF": 3.1,
+                "MDG": 4.2,
+                "OTH": 2.6
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1000,
+        "end_date": "2026-10-23",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 20.6,
+                "H": 12.5,
+                "FrP": 37.6,
+                "Sp": 5.7,
+                "SV": 4.2,
+                "R": 6.7,
+                "V": 3.3,
+                "KrF": 3.3,
+                "MDG": 4.3,
+                "OTH": 1.8
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 983,
+        "end_date": "2026-10-30",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 22.9,
+                "H": 13.1,
+                "FrP": 32.2,
+                "Sp": 5.4,
+                "SV": 5.7,
+                "R": 8.1,
+                "V": 4,
+                "KrF": 2.7,
+                "MDG": 4.1,
+                "OTH": 1.7
+            }
+        }
+    },
+    {
+        "Company": "InFact",
+        "respondents": 1181,
+        "end_date": "2026-11-02",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "Ap": 21.7,
+                "H": 11.7,
+                "FrP": 34.2,
+                "Sp": 4.8,
+                "SV": 5.7,
+                "R": 9.1,
+                "V": 3.5,
+                "KrF": 3.8,
+                "MDG": 3.8,
+                "OTH": 1.7
+            }
+        }
+    },
+    {
+        "Company": "Norfakta",
+        "respondents": 1001,
+        "end_date": "2026-11-04",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 19.5,
+                "H": 15.1,
+                "FrP": 32.9,
+                "Sp": 5.3,
+                "SV": 5.3,
+                "R": 7.9,
+                "V": 3.5,
+                "KrF": 4,
+                "MDG": 4.2,
+                "OTH": 2.3
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1000,
+        "end_date": "2026-11-07",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 19.4,
+                "H": 15.6,
+                "FrP": 31,
+                "Sp": 4.8,
+                "SV": 4.8,
+                "R": 10,
+                "V": 3.1,
+                "KrF": 4.5,
+                "MDG": 5.1,
+                "OTH": 1.8
+            }
+        }
+    },
+    {
+        "Company": "Respons Analyse",
+        "respondents": 1001,
+        "end_date": "2026-11-09",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 23.1,
+                "H": 14.1,
+                "FrP": 31.7,
+                "Sp": 4.6,
+                "SV": 5.5,
+                "R": 7.3,
+                "V": 3.5,
+                "KrF": 4,
+                "MDG": 4.4,
+                "OTH": 1.9
+            }
+        }
+    },
+    {
+        "Company": "Norstat",
+        "respondents": 1001,
+        "end_date": "2026-11-17",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 21.1,
+                "H": 12.8,
+                "FrP": 33,
+                "Sp": 4.8,
+                "SV": 5.8,
+                "R": 8.2,
+                "V": 4.2,
+                "KrF": 4.1,
+                "MDG": 3.7,
+                "OTH": 2.3
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 982,
+        "end_date": "2026-11-30",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 24.1,
+                "H": 14.8,
+                "FrP": 31.2,
+                "Sp": 5.7,
+                "SV": 4.4,
+                "R": 7.1,
+                "V": 2.9,
+                "KrF": 3.2,
+                "MDG": 5.2,
+                "OTH": 1.5
+            }
+        }
+    },
+    {
+        "Company": "InFact",
+        "respondents": 1131,
+        "end_date": "2026-12-01",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "Ap": 20.6,
+                "H": 13.4,
+                "FrP": 34,
+                "Sp": 5.2,
+                "SV": 5.3,
+                "R": 7.1,
+                "V": 2.5,
+                "KrF": 3.6,
+                "MDG": 5.9,
+                "OTH": 2.3
+            }
+        }
+    },
+    {
+        "Company": "Norfakta",
+        "respondents": 1003,
+        "end_date": "2026-12-02",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 23.5,
+                "H": 13.8,
+                "FrP": 32.9,
+                "Sp": 5.6,
+                "SV": 4.1,
+                "R": 6.4,
+                "V": 4.1,
+                "KrF": 2.8,
+                "MDG": 3.8,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Opinion",
+        "respondents": 1000,
+        "end_date": "2026-12-06",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 21.5,
+                "H": 14,
+                "FrP": 30.4,
+                "Sp": 5.5,
+                "SV": 4.5,
+                "R": 9.1,
+                "V": 3.2,
+                "KrF": 3.2,
+                "MDG": 5.1,
+                "OTH": 3.6
+            }
+        }
+    },
+    {
+        "Company": "Respons Analyse",
+        "respondents": 1001,
+        "end_date": "2026-12-07",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 21.8,
+                "H": 15,
+                "FrP": 31.9,
+                "Sp": 5.3,
+                "SV": 6.1,
+                "R": 7.7,
+                "V": 3,
+                "KrF": 3.3,
+                "MDG": 4.5,
+                "OTH": 1.5
+            }
+        }
+    },
+    {
+        "Company": "Norstat",
+        "respondents": 1000,
+        "end_date": "2026-12-15",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Ap": 19.7,
+                "H": 12.1,
+                "FrP": 35.1,
+                "Sp": 5.7,
+                "SV": 6.1,
+                "R": 7.2,
+                "V": 2.3,
+                "KrF": 4,
+                "MDG": 4.9,
+                "OTH": 3
+            }
+        }
+    }
+]

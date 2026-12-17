@@ -310,8 +310,24 @@
                 "GBC": 9,
                 "OBC": 7,
                 "OTH": 1
+            },
+            "Metro Vancouver": {
+                "BCNDP": 49,
+                "BCC": 37,
+                "GBC": 8
+            },
+            "Vancouver Island": {
+                "BCNDP": 43,
+                "BCC": 27,
+                "GBC": 16
+            },
+            "Rest of BC": {
+                "BCC": 48,
+                "BCNDP": 36,
+                "GBC": 8
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Mainstreet Research",
@@ -369,8 +385,24 @@
                 "GBC": 13,
                 "OBC": 6,
                 "OTH": 2
+            },
+            "Metro Vancouver": {
+                "BCNDP": 43,
+                "BCC": 33,
+                "GBC": 17
+            },
+            "Vancouver Island": {
+                "BCNDP": 49,
+                "BCC": 28,
+                "GBC": 15
+            },
+            "Rest of BC": {
+                "BCC": 46,
+                "BCNDP": 39,
+                "GBC": 6
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "One Persuasion",
@@ -399,8 +431,24 @@
                 "GBC": 11,
                 "OBC": 5,
                 "OTH": 2
+            },
+            "Metro Vancouver": {
+                "BCNDP": 45,
+                "BCC": 38,
+                "GBC": 13
+            },
+            "Vancouver Island": {
+                "BCNDP": 47,
+                "BCC": 30,
+                "GBC": 15
+            },
+            "Rest of BC": {
+                "BCC": 48,
+                "BCNDP": 35,
+                "GBC": 7
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Innovative Research",
@@ -456,8 +504,24 @@
                 "GBC": 10,
                 "OBC": 3,
                 "OTH": 4
+            },
+            "Metro Vancouver": {
+                "BCNDP": 49,
+                "BCC": 38,
+                "GBC": 8
+            },
+            "Vancouver Island": {
+                "BCNDP": 40,
+                "BCC": 36,
+                "GBC": 14
+            },
+            "Rest of BC": {
+                "BCC": 47,
+                "BCNDP": 35,
+                "GBC": 10
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Mainstreet Research",
@@ -623,8 +687,24 @@
                 "OBC": 2,
                 "CEN": 4,
                 "OTH": 4
+            },
+            "Metro Vancouver": {
+                "BCNDP": 47,
+                "BCC": 34,
+                "GBC": 10
+            },
+            "Vancouver Island": {
+                "BCNDP": 44,
+                "BCC": 30,
+                "GBC": 11
+            },
+            "Rest of BC": {
+                "BCNDP": 41,
+                "BCC": 41,
+                "GBC": 10
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Angus Reid",
@@ -667,8 +747,23 @@
                 "OBC": 4,
                 "CEN": 4,
                 "OTH": 3
+            },
+            "Metro Vancouver": {
+                "BCNDP": 43,
+                "BCC": 34,
+                "GBC": 13
+            },
+            "Vancouver Island": {
+                "BCNDP": 45,
+                "BCC": 32
+            },
+            "Rest of BC": {
+                "BCC": 43,
+                "BCNDP": 35,
+                "GBC": 8
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Angus Reid",
@@ -699,8 +794,24 @@
                 "OBC": 3,
                 "CEN": 4,
                 "OTH": 3
+            },
+            "Metro Vancouver": {
+                "BCNDP": 40,
+                "BCC": 37,
+                "GBC": 13
+            },
+            "Vancouver Island": {
+                "BCNDP": 47,
+                "BCC": 28,
+                "GBC": 15
+            },
+            "Rest of BC": {
+                "BCC": 51,
+                "BCNDP": 32,
+                "GBC": 5
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Innovative Research",
@@ -731,8 +842,24 @@
                 "OBC": 5,
                 "CEN": 5,
                 "OTH": 2
+            },
+            "Metro Vancouver": {
+                "BCNDP": 39,
+                "BCC": 37,
+                "GBC": 12
+            },
+            "Vancouver Island": {
+                "BCNDP": 37,
+                "BCC": 37,
+                "GBC": 16
+            },
+            "Rest of BC": {
+                "BCC": 44,
+                "BCNDP": 31,
+                "GBC": 12
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Ipsos",
@@ -747,8 +874,24 @@
                 "OBC": 3,
                 "CEN": 3,
                 "OTH": 2
+            },
+            "Metro Vancouver": {
+                "BCNDP": 43,
+                "BCC": 41,
+                "GBC": 10
+            },
+            "Vancouver Island": {
+                "BCNDP": 48,
+                "BCC": 30,
+                "GBC": 9
+            },
+            "Rest of BC": {
+                "BCC": 49,
+                "BCNDP": 31,
+                "GBC": 13
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Pollara",
@@ -824,8 +967,24 @@
                 "OBC": 4,
                 "CEN": 3,
                 "OTH": 4
+            },
+            "Metro Vancouver": {
+                "BCC": 40,
+                "BCNDP": 38,
+                "GBC": 12
+            },
+            "Vancouver Island": {
+                "BCNDP": 44,
+                "BCC": 32,
+                "GBC": 12
+            },
+            "Rest of BC": {
+                "BCC": 54,
+                "BCNDP": 30,
+                "GBC": 4
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Pallas Data",
@@ -840,8 +999,24 @@
                 "OBC": 5,
                 "CEN": 2,
                 "OTH": 1
+            },
+            "Metro Vancouver": {
+                "BCNDP": 41,
+                "BCC": 41,
+                "GBC": 11
+            },
+            "Vancouver Island": {
+                "BCC": 35,
+                "BCNDP": 33,
+                "GBC": 18
+            },
+            "Rest of BC": {
+                "BCC": 51,
+                "BCNDP": 37,
+                "GBC": 9
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Research Co.",
@@ -872,8 +1047,24 @@
                 "OBC": 4,
                 "CEN": 2,
                 "OTH": 2
+            },
+            "Metro Vancouver": {
+                "BCC": 42,
+                "BCNDP": 39,
+                "GBC": 12
+            },
+            "Vancouver Island": {
+                "BCNDP": 47,
+                "BCC": 27,
+                "GBC": 13
+            },
+            "Rest of BC": {
+                "BCC": 53,
+                "BCNDP": 32,
+                "GBC": 8
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Léger",
@@ -888,8 +1079,24 @@
                 "OBC": 4,
                 "CEN": 3,
                 "OTH": 2
+            },
+            "Metro Vancouver": {
+                "BCNDP": 42,
+                "BCC": 41,
+                "GBC": 8
+            },
+            "Vancouver Island": {
+                "BCNDP": 44,
+                "BCC": 39,
+                "GBC": 8
+            },
+            "Rest of BC": {
+                "BCC": 45,
+                "BCNDP": 33,
+                "GBC": 12
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Pollara",
@@ -983,8 +1190,24 @@
                 "OBC": 4,
                 "CEN": 3,
                 "OTH": 1
+            },
+            "Metro Vancouver": {
+                "BCC": 44,
+                "BCNDP": 37,
+                "GBC": 11
+            },
+            "Vancouver Island": {
+                "BCNDP": 39,
+                "BCC": 35,
+                "GBC": 18
+            },
+            "Rest of BC": {
+                "BCC": 45,
+                "BCNDP": 34,
+                "GBC": 12
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Pallas Data",
@@ -1029,8 +1252,24 @@
                 "OBC": 2,
                 "CEN": 1,
                 "OTH": 1
+            },
+            "Metro Vancouver": {
+                "BCC": 44,
+                "BCNDP": 40,
+                "GBC": 13
+            },
+            "Vancouver Island": {
+                "BCNDP": 46,
+                "BCC": 32,
+                "GBC": 18
+            },
+            "Rest of BC": {
+                "BCC": 53,
+                "BCNDP": 31,
+                "GBC": 12
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Léger",
@@ -1045,8 +1284,24 @@
                 "OBC": 2,
                 "CEN": 1,
                 "OTH": 1
+            },
+            "Metro Vancouver": {
+                "BCC": 44,
+                "BCNDP": 40,
+                "GBC": 12
+            },
+            "Vancouver Island": {
+                "BCNDP": 40,
+                "BCC": 39,
+                "GBC": 17
+            },
+            "Rest of BC": {
+                "BCC": 46,
+                "BCNDP": 36,
+                "GBC": 13
             }
-        }
+        },
+        "regional_source": "338Canada"
     },
     {
         "Company": "Forum Research",
