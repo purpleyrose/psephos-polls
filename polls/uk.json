@@ -12017,6 +12017,23 @@
         }
     },
     {
+        "Company": "Survation",
+        "respondents": 1002,
+        "end_date": "2026-12-11",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Scotland": {
+                "Reform UK": 18,
+                "Conservative": 12,
+                "Labour": 19,
+                "Liberal Democrats": 8,
+                "Green": 6,
+                "SNP": 32,
+                "Independent": 4
+            }
+        }
+    },
+    {
         "Company": "YouGov",
         "respondents": 2262,
         "end_date": "2026-12-14",

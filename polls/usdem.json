@@ -2117,6 +2117,24 @@
         }
     },
     {
+        "Company": "PennLive/Bravo Group",
+        "respondents": 312,
+        "end_date": "2026-11-12",
+        "margin_of_error": 5.5,
+        "regions": {
+            "Pennsylvania": {
+                "Kamala Harris": 16,
+                "Gavin Newsom": 8,
+                "Pete Buttigieg": 15,
+                "Mark Kelly": 7,
+                "Josh Shapiro": 34,
+                "JB Pritzker": 4,
+                "Cory Booker": 3,
+                "Other": 15
+            }
+        }
+    },
+    {
         "Company": "Strength in Numbers/Verasight",
         "respondents": 726,
         "end_date": "2026-11-13",

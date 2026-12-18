@@ -3703,5 +3703,62 @@
                 "SSW": 0
             }
         }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 2,
+        "end_date": "2026-12-14",
+        "margin_of_error": 69.3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19,
+                "SPD": 15.5,
+                "Grüne": 13.5,
+                "AfD": 29,
+                "Linke": 10,
+                "BSW": 3.5,
+                "FDP": 3.5,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1833,
+        "end_date": "2026-12-14",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 14,
+                "Grüne": 15,
+                "AfD": 28,
+                "Linke": 9,
+                "BSW": 4,
+                "FDP": 5,
+                "Other": 6,
+                "SSW": 0
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2501,
+        "end_date": "2026-12-14",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 19,
+                "SPD": 14,
+                "Grüne": 16,
+                "AfD": 29,
+                "Linke": 11,
+                "BSW": 0,
+                "FDP": 3,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
     }
 ]

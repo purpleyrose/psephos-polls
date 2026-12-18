@@ -7847,6 +7847,18 @@
         }
     },
     {
+        "Company": "Ifop",
+        "respondents": 1694,
+        "end_date": "2026-12-09",
+        "margin_of_error": 2.4,
+        "regions": {
+            "Runoff": {
+                "David Lisnard": 50,
+                "Marine Le Pen": 50
+            }
+        }
+    },
+    {
         "Company": "Elabe",
         "respondents": 1420,
         "end_date": "2026-12-11",
@@ -7945,6 +7957,18 @@
         }
     },
     {
+        "Company": "Elabe",
+        "respondents": 1694,
+        "end_date": "2026-12-11",
+        "margin_of_error": 2.4,
+        "regions": {
+            "Runoff": {
+                "David Lisnard": 50.5,
+                "Marine Le Pen": 49.5
+            }
+        }
+    },
+    {
         "Company": "Opinionway",
         "respondents": 1032,
         "end_date": "2026-12-15",
@@ -7975,6 +7999,145 @@
             "Runoff": {
                 "David Lisnard": 51,
                 "Marine Le Pen": 49
+            }
+        }
+    },
+    {
+        "Company": "Yougov",
+        "respondents": 1045,
+        "end_date": "2026-12-15",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 13,
+                "Fabien Roussel": 2,
+                "Natacha Polony": 1,
+                "Marine Tondelier": 2,
+                "Raphaël Glucksmann": 12,
+                "Gabriel Attal": 3,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 6,
+                "David Lisnard": 14,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 32,
+                "Éric Zemmour": 4
+            }
+        }
+    },
+    {
+        "Company": "Yougov",
+        "respondents": 1045,
+        "end_date": "2026-12-15",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 2,
+                "Jean-Luc Mélenchon": 14,
+                "Fabien Roussel": 3,
+                "Marine Tondelier": 2,
+                "Raphaël Glucksmann": 12,
+                "Dominique de Villepin": 4,
+                "Édouard Philippe": 7,
+                "David Lisnard": 17,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 33,
+                "Éric Zemmour": 4
+            }
+        }
+    },
+    {
+        "Company": "Yougov",
+        "respondents": 1045,
+        "end_date": "2026-12-15",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 16,
+                "Fabien Roussel": 3,
+                "Raphaël Glucksmann": 14,
+                "Dominique de Villepin": 5,
+                "David Lisnard": 20,
+                "Nicolas Dupont-Aignan": 3,
+                "Marine Le Pen": 35,
+                "Éric Zemmour": 4
+            }
+        }
+    },
+    {
+        "Company": "Yougov",
+        "respondents": 1045,
+        "end_date": "2026-12-15",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 2,
+                "Jean-Luc Mélenchon": 16,
+                "Fabien Roussel": 3,
+                "Raphaël Glucksmann": 15,
+                "Dominique de Villepin": 5,
+                "Édouard Philippe": 12,
+                "Nicolas Dupont-Aignan": 4,
+                "Marine Le Pen": 39,
+                "Éric Zemmour": 5
+            }
+        }
+    },
+    {
+        "Company": "Yougov",
+        "respondents": 1045,
+        "end_date": "2026-12-15",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 15,
+                "Fabien Roussel": 3,
+                "Marine Tondelier": 3,
+                "Raphaël Glucksmann": 12,
+                "Gabriel Attal": 5,
+                "Dominique de Villepin": 3,
+                "David Lisnard": 18,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 34,
+                "Éric Zemmour": 4
+            }
+        }
+    },
+    {
+        "Company": "Yougov",
+        "respondents": 1045,
+        "end_date": "2026-12-15",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 2,
+                "Jean-Luc Mélenchon": 15,
+                "Fabien Roussel": 3,
+                "Marine Tondelier": 2,
+                "Raphaël Glucksmann": 12,
+                "Gabriel Attal": 4,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 5,
+                "David Lisnard": 15,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 3,
+                "Marine Le Pen": 31,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "YouGov",
+        "respondents": 1045,
+        "end_date": "2026-12-15",
+        "margin_of_error": 3,
+        "regions": {
+            "Runoff": {
+                "David Lisnard": 47,
+                "Marine Le Pen": 53
             }
         }
     },
@@ -8054,6 +8217,18 @@
                 "Nicolas Dupont-Aignan": 2,
                 "Marine Le Pen": 33,
                 "Éric Zemmour": 2.5
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1694,
+        "end_date": "2026-12-16",
+        "margin_of_error": 2.4,
+        "regions": {
+            "Runoff": {
+                "David Lisnard": 49,
+                "Marine Le Pen": 51
             }
         }
     }

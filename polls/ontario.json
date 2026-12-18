@@ -2113,7 +2113,44 @@
                 "OLP": 26,
                 "GPO": 5,
                 "OTH": 2
+            },
+            "Toronto": {
+                "PC": 34,
+                "ONDP": 30,
+                "OLP": 27,
+                "GPO": 6
+            },
+            "GTHA": {
+                "PC": 48,
+                "OLP": 25,
+                "ONDP": 20,
+                "GPO": 6
+            },
+            "Central": {
+                "PC": 44,
+                "ONDP": 30,
+                "OLP": 22,
+                "GPO": 4
+            },
+            "Southwestern": {
+                "PC": 41,
+                "ONDP": 30,
+                "OLP": 21,
+                "GPO": 5
+            },
+            "Eastern": {
+                "PC": 36,
+                "OLP": 34,
+                "ONDP": 23,
+                "GPO": 3
+            },
+            "Northern": {
+                "PC": 46,
+                "OLP": 25,
+                "ONDP": 20,
+                "GPO": 4
             }
-        }
+        },
+        "regional_source": "338Canada"
     }
 ]

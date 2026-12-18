@@ -1600,6 +1600,21 @@
         }
     },
     {
+        "Company": "Rosetta Stone Communications",
+        "respondents": 600,
+        "end_date": "2026-11-08",
+        "margin_of_error": 4,
+        "regions": {
+            "Georgia": {
+                "JD Vance": 25.7,
+                "Marco Rubio": 24.8,
+                "Donald Trump Jr.": 1.5,
+                "Ron DeSantis": 5.1,
+                "Other": 2.5
+            }
+        }
+    },
+    {
         "Company": "Rasmussen Reports",
         "respondents": 384,
         "end_date": "2026-11-09",
@@ -1699,6 +1714,21 @@
                 "Ted Cruz": 4,
                 "Nikki Haley": 1,
                 "Other": 9
+            }
+        }
+    },
+    {
+        "Company": "PennLive/Bravo Group",
+        "respondents": 275,
+        "end_date": "2026-11-12",
+        "margin_of_error": 5.9,
+        "regions": {
+            "Pennsylvania": {
+                "JD Vance": 27,
+                "Marco Rubio": 31,
+                "Donald Trump Jr.": 10,
+                "Ron DeSantis": 10,
+                "Other": 17
             }
         }
     },
@@ -1985,6 +2015,21 @@
                 "Robert F. Kennedy Jr.": 2,
                 "Ted Cruz": 2,
                 "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "Rosetta Stone Communications",
+        "respondents": 600,
+        "end_date": "2026-12-15",
+        "margin_of_error": 4,
+        "regions": {
+            "Georgia": {
+                "JD Vance": 13,
+                "Marco Rubio": 41.1,
+                "Donald Trump Jr.": 1,
+                "Ron DeSantis": 14.8,
+                "Other": 13.1
             }
         }
     }
