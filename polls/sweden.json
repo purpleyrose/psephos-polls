@@ -321,5 +321,62 @@
                 "OTH": 1.3
             }
         }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 1726,
+        "end_date": "2026-12-14",
+        "margin_of_error": 2.4,
+        "regions": {
+            "National": {
+                "S": 27,
+                "M": 24,
+                "SD": 19,
+                "V": 8,
+                "C": 4,
+                "KD": 5,
+                "MP": 8,
+                "L": 3,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Demoskop",
+        "respondents": 2261,
+        "end_date": "2026-12-15",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "S": 25.9,
+                "M": 27,
+                "SD": 17.1,
+                "V": 8.3,
+                "C": 3.5,
+                "KD": 5.8,
+                "MP": 8.2,
+                "L": 2.6,
+                "OTH": 1.6
+            }
+        }
+    },
+    {
+        "Company": "Sentio",
+        "respondents": 1000,
+        "end_date": "2026-12-16",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "S": 26.6,
+                "M": 22.1,
+                "SD": 19.6,
+                "V": 9.1,
+                "C": 3.3,
+                "KD": 5.5,
+                "MP": 8.9,
+                "L": 3.6,
+                "OTH": 1.3
+            }
+        }
     }
 ]

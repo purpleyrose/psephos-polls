@@ -10285,5 +10285,22 @@
             }
         },
         "regional_source": "338Canada"
+    },
+    {
+        "Company": "Angus Reid",
+        "respondents": 3377,
+        "end_date": "2026-12-14",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "Liberal": 41,
+                "Conservative": 33,
+                "NDP": 13,
+                "Bloc": 7,
+                "Green": 3,
+                "PPC": 1,
+                "Other": 3
+            }
+        }
     }
 ]
