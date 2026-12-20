@@ -1,0 +1,157 @@
+[
+    {
+        "Company": "Wahlkreisprognose",
+        "respondents": 879,
+        "end_date": "2022-11-05",
+        "margin_of_error": 3.3,
+        "regions": {
+            "National": {
+                "SPD": 42,
+                "CDU": 26.5,
+                "AfD": 14,
+                "Grüne": 4.5,
+                "FDP": 4.5,
+                "Linke": 2,
+                "OTH": 6.5
+            }
+        }
+    },
+    {
+        "Company": "Wahlkreisprognose",
+        "respondents": 853,
+        "end_date": "2023-01-19",
+        "margin_of_error": 3.4,
+        "regions": {
+            "National": {
+                "SPD": 42.5,
+                "CDU": 27.5,
+                "AfD": 12,
+                "Grüne": 5,
+                "FDP": 4.5,
+                "Linke": 1.5,
+                "OTH": 7
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1176,
+        "end_date": "2023-03-20",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "SPD": 38,
+                "CDU": 28,
+                "AfD": 10,
+                "Grüne": 8,
+                "FDP": 5,
+                "Linke": 3,
+                "OTH": 8
+            }
+        }
+    },
+    {
+        "Company": "Wahlkreisprognose",
+        "respondents": 783,
+        "end_date": "2023-08-08",
+        "margin_of_error": 3.5,
+        "regions": {
+            "National": {
+                "SPD": 35,
+                "CDU": 23,
+                "AfD": 23,
+                "Grüne": 4.5,
+                "FDP": 5,
+                "Linke": 1,
+                "OTH": 8.5
+            }
+        }
+    },
+    {
+        "Company": "Wahlkreisprognose",
+        "respondents": 1080,
+        "end_date": "2024-05-02",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "SPD": 36,
+                "CDU": 28.5,
+                "AfD": 8.5,
+                "Grüne": 5,
+                "FDP": 3.5,
+                "Linke": 2,
+                "BSW": 9,
+                "OTH": 7.5
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1558,
+        "end_date": "2024-09-23",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "SPD": 29,
+                "CDU": 31,
+                "AfD": 14,
+                "Grüne": 5,
+                "BSW": 10,
+                "OTH": 11
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1132,
+        "end_date": "2025-03-28",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "SPD": 30,
+                "CDU": 27,
+                "AfD": 17,
+                "Grüne": 6,
+                "FDP": 3,
+                "Linke": 8,
+                "BSW": 4,
+                "OTH": 5
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1150,
+        "end_date": "2025-11-26",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "SPD": 27,
+                "CDU": 25,
+                "AfD": 23,
+                "Grüne": 7,
+                "Linke": 7,
+                "BSW": 3,
+                "OTH": 8
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1269,
+        "end_date": "2026-11-01",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "SPD": 33,
+                "CDU": 20,
+                "AfD": 21,
+                "Grüne": 9,
+                "FDP": 3,
+                "Linke": 6,
+                "BSW": 3,
+                "OTH": 5
+            }
+        }
+    }
+]

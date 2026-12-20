@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "generated": "2026-12-19T15:02:29Z",
+    "generated": "2026-12-20T15:18:08Z",
     "files": {
         "byelections/canada.json": {
             "sha256": "150572dc582ae897ad09d4e0fce144d73be1d9228506c748660a00b61975343b",
@@ -15,6 +15,11 @@
             "sha256": "e33af21100334dff1942600dd7198415b350cbd41de88ac70b2971d5062324af",
             "updated": "2026-12-17T15:52:29Z",
             "polls": 66
+        },
+        "polls/bremen.json": {
+            "sha256": "76847c50db59587869e38eac4c607e405e50b45b734e1733d2f8062e40f4bc92",
+            "updated": "2026-12-20T15:18:08Z",
+            "polls": 3
         },
         "polls/canada.json": {
             "sha256": "7699d39179b2e3fef16c447107af67138a31198088b60e682679822f85557d12",
@@ -37,19 +42,24 @@
             "polls": 24
         },
         "polls/frpres.json": {
-            "sha256": "f57a7ea0febf7e1e32486a736ab9855222ddc8c52be8fc826e5906eccd107048",
-            "updated": "2026-12-18T15:50:34Z",
-            "polls": 440
+            "sha256": "363c0d69e86a7f76d9bb2201bb70c4e1a9572d5d3ee2f9d7c4235b4b8cf84a1f",
+            "updated": "2026-12-20T15:18:08Z",
+            "polls": 478
         },
         "polls/germany.json": {
             "sha256": "0cda13d13aac340246176a2d31aa8fe848b6bd7cfaf6c963bd96376d028f025f",
             "updated": "2026-12-18T15:50:34Z",
             "polls": 198
         },
+        "polls/italy.json": {
+            "sha256": "b33ba0639e840553d9154848ffe68544c1e3ee1fc4099a11f545e721031f02cb",
+            "updated": "2026-12-20T15:18:08Z",
+            "polls": 75
+        },
         "polls/manitoba.json": {
-            "sha256": "de8143cdf034955f3d5ec8b1eabfefb96a80d17b952b6bf65d2ea0780d73aa34",
-            "updated": "2026-11-27T01:10:04Z",
-            "polls": 14
+            "sha256": "49577639c65efad1171edb308743f25ee27b370f8828e71de5d4766ada8b1469",
+            "updated": "2026-12-20T15:18:08Z",
+            "polls": 16
         },
         "polls/newbrunswick.json": {
             "sha256": "b0d92ff7d1801f6d2185ff9719349d4bd5120c4b6af0aadc7e9bf2f57731a3a6",
@@ -61,15 +71,25 @@
             "updated": "2026-11-26T23:57:46Z",
             "polls": 3
         },
+        "polls/niedersachsen.json": {
+            "sha256": "7622bec4f4062871cbeb4507c994a34d587088418b3fd0d7e19e18ca54d668b7",
+            "updated": "2026-12-20T15:18:08Z",
+            "polls": 14
+        },
         "polls/norway.json": {
             "sha256": "d10a89ebd26dd3c2909f65ccc8f333e91a90577912bdb43078bd8cde9572b8d1",
             "updated": "2026-12-17T15:52:29Z",
             "polls": 78
         },
         "polls/novascotia.json": {
-            "sha256": "49dddb2a9b570d605ee37352ab701f0b433721d100d320a8e4a537367d907780",
-            "updated": "2026-11-26T23:57:46Z",
-            "polls": 13
+            "sha256": "192a5496289ddc00507c470bd2cab55e8b9ca04d8232311a76dec57a5b0d820d",
+            "updated": "2026-12-20T15:18:08Z",
+            "polls": 14
+        },
+        "polls/nrw.json": {
+            "sha256": "b963cc24dfb88c10708ebba9465934eaed7f4ce66eaee3c7d56d84390ea7f9d6",
+            "updated": "2026-12-20T15:18:08Z",
+            "polls": 29
         },
         "polls/ontario.json": {
             "sha256": "e4a8dede6ee07a324796b4395e23979184342b08f7daa1cba74033829c88868c",
@@ -91,10 +111,20 @@
             "updated": "2026-12-16T19:30:16Z",
             "polls": 5
         },
+        "polls/saarland.json": {
+            "sha256": "111f19f6f1c046f87842cb87d3de959cab51a9d0f9e8cb6bad6f7953bc729f67",
+            "updated": "2026-12-20T15:18:08Z",
+            "polls": 9
+        },
         "polls/saskatchewan.json": {
             "sha256": "2677815f1fb201239cb874cc76779a320aee8079c41ad224fef8905f474232d4",
             "updated": "2026-11-26T23:57:46Z",
             "polls": 5
+        },
+        "polls/schleswigholstein.json": {
+            "sha256": "74f0044ce46463da43f32e4842129d9caed7f7a44020912b7e932aa5b4da7e94",
+            "updated": "2026-12-20T15:18:08Z",
+            "polls": 8
         },
         "polls/sweden.json": {
             "sha256": "5898ec95e61ee2814fe62e1c4a72cb966a1ad433b83bdc66c6e09dc4ccfe025c",

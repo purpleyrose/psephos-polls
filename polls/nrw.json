@@ -1,0 +1,500 @@
+[
+    {
+        "Company": "Forsa",
+        "respondents": 1008,
+        "end_date": "2022-05-16",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU": 36,
+                "SPD": 25,
+                "Grüne": 21,
+                "FDP": 5,
+                "AfD": 5,
+                "Linke": 2,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "Wahlkreisprognose",
+        "respondents": 1040,
+        "end_date": "2022-06-30",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "CDU": 37,
+                "SPD": 27.5,
+                "Grüne": 15.5,
+                "FDP": 6,
+                "AfD": 6,
+                "Linke": 2,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1000,
+        "end_date": "2022-08-22",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU": 36,
+                "SPD": 22,
+                "Grüne": 21,
+                "FDP": 7,
+                "AfD": 5,
+                "Linke": 3,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 1511,
+        "end_date": "2022-09-26",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "CDU": 36,
+                "SPD": 21,
+                "Grüne": 20,
+                "FDP": 5,
+                "AfD": 9,
+                "Linke": 3,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1185,
+        "end_date": "2022-10-20",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "CDU": 32,
+                "SPD": 23,
+                "Grüne": 22,
+                "FDP": 5,
+                "AfD": 9,
+                "OTH": 9
+            }
+        }
+    },
+    {
+        "Company": "Wahlkreisprognose",
+        "respondents": 1400,
+        "end_date": "2022-11-11",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "CDU": 31,
+                "SPD": 24.5,
+                "Grüne": 19,
+                "FDP": 5.5,
+                "AfD": 12.5,
+                "Linke": 1.5,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 1006,
+        "end_date": "2023-01-31",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU": 36,
+                "SPD": 22,
+                "Grüne": 18,
+                "FDP": 5,
+                "AfD": 8,
+                "Linke": 3,
+                "OTH": 8
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 1005,
+        "end_date": "2023-03-28",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU": 38,
+                "SPD": 20,
+                "Grüne": 17,
+                "FDP": 5,
+                "AfD": 8,
+                "Linke": 4,
+                "OTH": 8
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1000,
+        "end_date": "2023-05-02",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU": 36,
+                "SPD": 22,
+                "Grüne": 17,
+                "FDP": 7,
+                "AfD": 9,
+                "Linke": 3,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 1506,
+        "end_date": "2023-06-07",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "CDU": 37,
+                "SPD": 21,
+                "Grüne": 14,
+                "FDP": 5,
+                "AfD": 13,
+                "Linke": 3,
+                "OTH": 7
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1159,
+        "end_date": "2023-06-15",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "CDU": 32,
+                "SPD": 22,
+                "Grüne": 16,
+                "FDP": 6,
+                "AfD": 15,
+                "Linke": 3,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "Wahlkreisprognose",
+        "respondents": 1100,
+        "end_date": "2023-09-02",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "CDU": 33.5,
+                "SPD": 19.5,
+                "Grüne": 16.5,
+                "FDP": 4.5,
+                "AfD": 18,
+                "Linke": 2,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1161,
+        "end_date": "2023-11-02",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "CDU": 35,
+                "SPD": 18,
+                "Grüne": 18,
+                "FDP": 5,
+                "AfD": 14,
+                "OTH": 10
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 1502,
+        "end_date": "2024-03-14",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "CDU": 37,
+                "SPD": 16,
+                "Grüne": 16,
+                "FDP": 4,
+                "AfD": 13,
+                "Linke": 2,
+                "BSW": 4,
+                "OTH": 8
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1181,
+        "end_date": "2024-04-25",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "CDU": 38,
+                "SPD": 19,
+                "Grüne": 17,
+                "FDP": 5,
+                "AfD": 11,
+                "BSW": 4,
+                "OTH": 8
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 1060,
+        "end_date": "2024-08-01",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "CDU": 40,
+                "SPD": 16,
+                "Grüne": 14,
+                "FDP": 5,
+                "AfD": 12,
+                "Linke": 1,
+                "BSW": 4,
+                "OTH": 8
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1167,
+        "end_date": "2024-10-10",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "CDU": 40,
+                "SPD": 18,
+                "Grüne": 14,
+                "FDP": 3,
+                "AfD": 13,
+                "BSW": 4,
+                "OTH": 8
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 1508,
+        "end_date": "2024-12-04",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "CDU": 41,
+                "SPD": 16,
+                "Grüne": 14,
+                "FDP": 3,
+                "AfD": 13,
+                "Linke": 2,
+                "BSW": 3,
+                "OTH": 8
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1165,
+        "end_date": "2025-06-26",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "CDU": 39,
+                "SPD": 16,
+                "Grüne": 15,
+                "FDP": 3,
+                "AfD": 14,
+                "Linke": 7,
+                "BSW": 3,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 1507,
+        "end_date": "2025-07-02",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "CDU": 38,
+                "SPD": 17,
+                "Grüne": 13,
+                "FDP": 3,
+                "AfD": 16,
+                "Linke": 7,
+                "BSW": 2,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1000,
+        "end_date": "2025-08-19",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU": 35,
+                "SPD": 18,
+                "Grüne": 13,
+                "FDP": 4,
+                "AfD": 16,
+                "Linke": 8,
+                "BSW": 3,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1000,
+        "end_date": "2025-11-18",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU": 36,
+                "SPD": 19,
+                "Grüne": 12,
+                "FDP": 5,
+                "AfD": 16,
+                "Linke": 7,
+                "OTH": 5
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1164,
+        "end_date": "2026-01-29",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "CDU": 35,
+                "SPD": 20,
+                "Grüne": 13,
+                "FDP": 4,
+                "AfD": 15,
+                "Linke": 6,
+                "OTH": 7
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 1531,
+        "end_date": "2026-04-14",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "CDU": 32,
+                "SPD": 14,
+                "Grüne": 17,
+                "FDP": 3,
+                "AfD": 20,
+                "Linke": 6,
+                "OTH": 8
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1000,
+        "end_date": "2026-05-05",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU": 34,
+                "SPD": 18,
+                "Grüne": 15,
+                "FDP": 4,
+                "AfD": 17,
+                "Linke": 9,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1139,
+        "end_date": "2026-06-25",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "CDU": 32,
+                "SPD": 17,
+                "Grüne": 15,
+                "FDP": 5,
+                "AfD": 17,
+                "Linke": 6,
+                "OTH": 8
+            }
+        }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 1030,
+        "end_date": "2026-09-18",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU": 29,
+                "SPD": 14,
+                "Grüne": 18,
+                "FDP": 3,
+                "AfD": 22,
+                "Linke": 8,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1000,
+        "end_date": "2026-10-13",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "CDU": 26,
+                "SPD": 18,
+                "Grüne": 16,
+                "FDP": 4,
+                "AfD": 21,
+                "Linke": 10,
+                "OTH": 5
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1173,
+        "end_date": "2026-11-12",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "CDU": 30,
+                "SPD": 16,
+                "Grüne": 17,
+                "FDP": 3,
+                "AfD": 18,
+                "Linke": 7,
+                "BSW": 3,
+                "OTH": 6
+            }
+        }
+    }
+]

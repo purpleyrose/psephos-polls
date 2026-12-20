@@ -1222,6 +1222,26 @@
         }
     },
     {
+        "Company": "Verian",
+        "respondents": 938,
+        "end_date": "2025-11-20",
+        "margin_of_error": 3.2,
+        "regions": {
+            "National": {
+                "Fabien Roussel": 3,
+                "Jean-Luc Mélenchon": 11.5,
+                "Raphaël Glucksmann": 11.5,
+                "Marine Tondelier": 5,
+                "Édouard Philippe": 17,
+                "Bruno Retailleau": 7.5,
+                "Nicolas Dupont-Aignan": 2,
+                "Jordan Bardella": 35.5,
+                "Éric Zemmour": 4,
+                "Teddy Riner": 3
+            }
+        }
+    },
+    {
         "Company": "Ifop",
         "respondents": 1137,
         "end_date": "2026-02-06",
@@ -6534,6 +6554,33 @@
         }
     },
     {
+        "Company": "Cluster17",
+        "respondents": 1242,
+        "end_date": "2026-11-10",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0.5,
+                "Jean-Luc Mélenchon": 19,
+                "Fabien Roussel": 1.5,
+                "Natacha Polony": 3,
+                "François Ruffin": 2,
+                "Marine Tondelier": 1,
+                "Raphaël Glucksmann": 8,
+                "Gabriel Attal": 2,
+                "Teddy Riner": 2,
+                "Édouard Philippe": 8,
+                "Dominique de Villepin": 1,
+                "David Lisnard": 8,
+                "Bruno Retailleau": 5,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 27,
+                "François Asselineau": 1,
+                "Éric Zemmour": 2
+            }
+        }
+    },
+    {
         "Company": "OpinionWay",
         "respondents": 964,
         "end_date": "2026-11-12",
@@ -6576,6 +6623,30 @@
                 "Nicolas Dupont-Aignan": 2,
                 "Marine Le Pen": 32,
                 "Éric Zemmour": 2
+            }
+        }
+    },
+    {
+        "Company": "OpinionWay",
+        "respondents": 964,
+        "end_date": "2026-11-12",
+        "margin_of_error": 3.2,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 16,
+                "Fabien Roussel": 2,
+                "Karim Bouamrane": 0,
+                "Marine Tondelier": 3,
+                "Raphaël Glucksmann": 10,
+                "Gabriel Attal": 3,
+                "Teddy Riner": 4,
+                "Édouard Philippe": 12,
+                "David Lisnard": 9,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 31,
+                "Éric Zemmour": 3
             }
         }
     },
@@ -6697,6 +6768,30 @@
                 "Marine Tondelier": 3,
                 "Raphaël Glucksmann": 10.5,
                 "Gabriel Attal": 4,
+                "Édouard Philippe": 9.5,
+                "David Lisnard": 8,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 31,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Elabe",
+        "respondents": 1391,
+        "end_date": "2026-11-13",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0.5,
+                "Jean-Luc Mélenchon": 17,
+                "Fabien Roussel": 1.5,
+                "Natacha Polony": 1.5,
+                "Marine Tondelier": 3,
+                "Raphaël Glucksmann": 10.5,
+                "Gabriel Attal": 4,
+                "Teddy Riner": 4.5,
                 "Édouard Philippe": 9.5,
                 "David Lisnard": 8,
                 "Bruno Retailleau": 4,
@@ -6835,6 +6930,31 @@
         }
     },
     {
+        "Company": "Ifop",
+        "respondents": 1690,
+        "end_date": "2026-11-16",
+        "margin_of_error": 2.4,
+        "regions": {
+            "National": {
+                "Jean-Luc Mélenchon": 17,
+                "Fabien Roussel": 1.5,
+                "Natacha Polony": 1,
+                "François Ruffin": 2,
+                "Marine Tondelier": 2,
+                "Raphaël Glucksmann": 8,
+                "Gabriel Attal": 4.5,
+                "Teddy Riner": 4,
+                "Édouard Philippe": 10,
+                "Dominique de Villepin": 1.5,
+                "David Lisnard": 8,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 1.5,
+                "Marine Le Pen": 32,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
         "Company": "YouGov",
         "respondents": 952,
         "end_date": "2026-11-17",
@@ -6952,6 +7072,30 @@
         }
     },
     {
+        "Company": "YouGov",
+        "respondents": 952,
+        "end_date": "2026-11-17",
+        "margin_of_error": 3.2,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 17,
+                "Fabien Roussel": 2,
+                "Marine Tondelier": 5,
+                "Raphaël Glucksmann": 9,
+                "Gabriel Attal": 4,
+                "Teddy Riner": 3,
+                "Édouard Philippe": 7,
+                "Dominique de Villepin": 2,
+                "David Lisnard": 9,
+                "Bruno Retailleau": 6,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 32,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
         "Company": "Harris Interactive",
         "respondents": 2088,
         "end_date": "2026-11-19",
@@ -7026,6 +7170,75 @@
             "Runoff": {
                 "Jean-Luc Mélenchon": 35,
                 "Marine Le Pen": 65
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2088,
+        "end_date": "2026-11-19",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 18,
+                "Fabien Roussel": 1,
+                "Marine Tondelier": 1,
+                "Raphaël Glucksmann": 11,
+                "Gabriel Attal": 4,
+                "Teddy Riner": 4,
+                "Édouard Philippe": 9,
+                "Dominique de Villepin": 1,
+                "David Lisnard": 11,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 31,
+                "Éric Zemmour": 4
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2088,
+        "end_date": "2026-11-19",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 19,
+                "Fabien Roussel": 1,
+                "Marine Tondelier": 1,
+                "Raphaël Glucksmann": 11,
+                "Teddy Riner": 4,
+                "Édouard Philippe": 10,
+                "Dominique de Villepin": 2,
+                "David Lisnard": 11,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 31,
+                "Éric Zemmour": 4
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2088,
+        "end_date": "2026-11-19",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 19,
+                "Fabien Roussel": 1,
+                "Marine Tondelier": 2,
+                "Raphaël Glucksmann": 11,
+                "Gabriel Attal": 7,
+                "Teddy Riner": 5,
+                "David Lisnard": 12,
+                "Bruno Retailleau": 5,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 30,
+                "Éric Zemmour": 4
             }
         }
     },
@@ -7194,6 +7407,81 @@
         }
     },
     {
+        "Company": "OpinionWay",
+        "respondents": 912,
+        "end_date": "2026-11-26",
+        "margin_of_error": 3.2,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 16,
+                "Fabien Roussel": 2,
+                "Marine Tondelier": 2,
+                "Raphaël Glucksmann": 10,
+                "Gabriel Attal": 5,
+                "Teddy Riner": 2,
+                "Édouard Philippe": 7,
+                "Dominique de Villepin": 3,
+                "David Lisnard": 11,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 33,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "OpinionWay",
+        "respondents": 912,
+        "end_date": "2026-11-26",
+        "margin_of_error": 3.2,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 16,
+                "Fabien Roussel": 2,
+                "Karim Bouamrane": 0,
+                "Marine Tondelier": 1,
+                "Raphaël Glucksmann": 10,
+                "Gabriel Attal": 4,
+                "Teddy Riner": 2,
+                "Édouard Philippe": 8,
+                "Dominique de Villepin": 2,
+                "David Lisnard": 12,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 33,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Cluster17",
+        "respondents": 1534,
+        "end_date": "2026-11-26",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0.5,
+                "Jean-Luc Mélenchon": 20,
+                "Fabien Roussel": 2,
+                "Natacha Polony": 2,
+                "Marine Tondelier": 2,
+                "Raphaël Glucksmann": 9,
+                "Gabriel Attal": 2,
+                "Teddy Riner": 2,
+                "Édouard Philippe": 8,
+                "Dominique de Villepin": 3,
+                "David Lisnard": 10,
+                "Bruno Retailleau": 5,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 28.5,
+                "François Asselineau": 1.5,
+                "Éric Zemmour": 2
+            }
+        }
+    },
+    {
         "Company": "Ifop",
         "respondents": 1690,
         "end_date": "2026-11-30",
@@ -7343,6 +7631,32 @@
             "Runoff": {
                 "David Lisnard": 47,
                 "Marine Le Pen": 53
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1690,
+        "end_date": "2026-11-30",
+        "margin_of_error": 2.4,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0.5,
+                "Jean-Luc Mélenchon": 17,
+                "Fabien Roussel": 1.5,
+                "Natacha Polony": 1,
+                "Karim Bouamrane": 0,
+                "Marine Tondelier": 2,
+                "Raphaël Glucksmann": 8,
+                "Gabriel Attal": 3,
+                "Teddy Riner": 1.5,
+                "Édouard Philippe": 8,
+                "Dominique de Villepin": 2,
+                "David Lisnard": 15,
+                "Bruno Retailleau": 3,
+                "Nicolas Dupont-Aignan": 1.5,
+                "Marine Le Pen": 34,
+                "Éric Zemmour": 2
             }
         }
     },
@@ -7545,6 +7859,317 @@
             "Runoff": {
                 "David Lisnard": 53,
                 "Marine Le Pen": 47
+            }
+        }
+    },
+    {
+        "Company": "Odoxa",
+        "respondents": 1302,
+        "end_date": "2026-12-03",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0.5,
+                "Jean-Luc Mélenchon": 19.5,
+                "Fabien Roussel": 1,
+                "Marine Tondelier": 2,
+                "Raphaël Glucksmann": 11.5,
+                "Teddy Riner": 3,
+                "Édouard Philippe": 9,
+                "David Lisnard": 17.5,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 30.5,
+                "Éric Zemmour": 3.5
+            }
+        }
+    },
+    {
+        "Company": "Odoxa",
+        "respondents": 1302,
+        "end_date": "2026-12-03",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 21,
+                "Fabien Roussel": 1,
+                "Marine Tondelier": 1.5,
+                "Raphaël Glucksmann": 13,
+                "Teddy Riner": 3,
+                "Édouard Philippe": 15.5,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 37,
+                "Éric Zemmour": 5
+            }
+        }
+    },
+    {
+        "Company": "Odoxa",
+        "respondents": 1302,
+        "end_date": "2026-12-03",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 21,
+                "Fabien Roussel": 1,
+                "Marine Tondelier": 1.5,
+                "Raphaël Glucksmann": 14,
+                "Teddy Riner": 3.5,
+                "David Lisnard": 20,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 31.5,
+                "Éric Zemmour": 4.5
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2103,
+        "end_date": "2026-12-03",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 17,
+                "Fabien Roussel": 1,
+                "Marine Tondelier": 1,
+                "Raphaël Glucksmann": 9,
+                "Gabriel Attal": 5,
+                "Teddy Riner": 1,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 6,
+                "David Lisnard": 16,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 31,
+                "Éric Zemmour": 5
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2103,
+        "end_date": "2026-12-03",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 17,
+                "Fabien Roussel": 1,
+                "Raphaël Glucksmann": 10,
+                "Gabriel Attal": 5,
+                "Teddy Riner": 1,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 6,
+                "David Lisnard": 16,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 31,
+                "Éric Zemmour": 5
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2103,
+        "end_date": "2026-12-03",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 18,
+                "Fabien Roussel": 1,
+                "Marine Tondelier": 1,
+                "Raphaël Glucksmann": 10,
+                "Teddy Riner": 1,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 8,
+                "David Lisnard": 18,
+                "Bruno Retailleau": 3,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 32,
+                "Éric Zemmour": 4
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2103,
+        "end_date": "2026-12-03",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 18,
+                "Fabien Roussel": 2,
+                "Raphaël Glucksmann": 10,
+                "Teddy Riner": 1,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 8,
+                "David Lisnard": 16,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 32,
+                "Éric Zemmour": 4
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2103,
+        "end_date": "2026-12-03",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 17,
+                "Fabien Roussel": 2,
+                "Marine Tondelier": 1,
+                "Raphaël Glucksmann": 11,
+                "Gabriel Attal": 6,
+                "Teddy Riner": 1,
+                "Dominique de Villepin": 2,
+                "David Lisnard": 16,
+                "Bruno Retailleau": 5,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 33,
+                "Éric Zemmour": 4
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2103,
+        "end_date": "2026-12-03",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 18,
+                "Fabien Roussel": 2,
+                "Raphaël Glucksmann": 11,
+                "Gabriel Attal": 6,
+                "Teddy Riner": 1,
+                "Dominique de Villepin": 2,
+                "David Lisnard": 17,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 33,
+                "Éric Zemmour": 4
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 12490,
+        "end_date": "2026-12-03",
+        "margin_of_error": 1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0.5,
+                "Jean-Luc Mélenchon": 17.5,
+                "Fabien Roussel": 2,
+                "Natacha Polony": 1,
+                "Marine Tondelier": 2.5,
+                "Raphaël Glucksmann": 11,
+                "Gabriel Attal": 3,
+                "Teddy Riner": 1.5,
+                "Dominique de Villepin": 2.5,
+                "Édouard Philippe": 7.5,
+                "David Lisnard": 13.5,
+                "Bruno Retailleau": 3,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 29.5,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 12490,
+        "end_date": "2026-12-03",
+        "margin_of_error": 1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0.5,
+                "Jean-Luc Mélenchon": 17.5,
+                "Fabien Roussel": 2,
+                "Marine Tondelier": 3,
+                "Raphaël Glucksmann": 12,
+                "Teddy Riner": 2,
+                "Dominique de Villepin": 3,
+                "Édouard Philippe": 9.5,
+                "David Lisnard": 15.5,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 30,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 12490,
+        "end_date": "2026-12-03",
+        "margin_of_error": 1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0.5,
+                "Jean-Luc Mélenchon": 17.5,
+                "Fabien Roussel": 2,
+                "Marine Tondelier": 3,
+                "Raphaël Glucksmann": 13,
+                "Gabriel Attal": 6,
+                "Teddy Riner": 2,
+                "Dominique de Villepin": 3.5,
+                "David Lisnard": 17,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 30.5,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 12490,
+        "end_date": "2026-12-03",
+        "margin_of_error": 1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0.5,
+                "Jean-Luc Mélenchon": 17.5,
+                "Fabien Roussel": 2,
+                "Marine Tondelier": 3,
+                "Raphaël Glucksmann": 13,
+                "Teddy Riner": 2.5,
+                "Dominique de Villepin": 3.5,
+                "Édouard Philippe": 12,
+                "Bruno Retailleau": 7,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 33.5,
+                "Éric Zemmour": 3.5
+            }
+        }
+    },
+    {
+        "Company": "Ipsos",
+        "respondents": 12490,
+        "end_date": "2026-12-03",
+        "margin_of_error": 1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0.5,
+                "Jean-Luc Mélenchon": 17.5,
+                "Fabien Roussel": 2,
+                "Marine Tondelier": 3,
+                "Raphaël Glucksmann": 14,
+                "Gabriel Attal": 7.5,
+                "Teddy Riner": 3,
+                "Dominique de Villepin": 4,
+                "Bruno Retailleau": 9,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 34,
+                "Éric Zemmour": 3.5
             }
         }
     },
@@ -7859,6 +8484,99 @@
         }
     },
     {
+        "Company": "Opinionway",
+        "respondents": 945,
+        "end_date": "2026-12-09",
+        "margin_of_error": 3.2,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 18,
+                "Fabien Roussel": 1,
+                "Marine Tondelier": 1,
+                "Raphaël Glucksmann": 12,
+                "Gabriel Attal": 2,
+                "Teddy Riner": 1,
+                "Dominique de Villepin": 1,
+                "Édouard Philippe": 7,
+                "David Lisnard": 16,
+                "Bruno Retailleau": 3,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 34,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Opinionway",
+        "respondents": 945,
+        "end_date": "2026-12-09",
+        "margin_of_error": 3.2,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 17,
+                "Fabien Roussel": 1,
+                "Marine Tondelier": 1,
+                "Raphaël Glucksmann": 12,
+                "Teddy Riner": 1,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 9,
+                "David Lisnard": 16,
+                "Bruno Retailleau": 3,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 34,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Opinionway",
+        "respondents": 945,
+        "end_date": "2026-12-09",
+        "margin_of_error": 3.2,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 18,
+                "Fabien Roussel": 2,
+                "Raphaël Glucksmann": 12,
+                "Teddy Riner": 1,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 8,
+                "David Lisnard": 18,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 35,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1884,
+        "end_date": "2026-12-09",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0,
+                "Jean-Luc Mélenchon": 18,
+                "Fabien Roussel": 2,
+                "Natacha Polony": 1,
+                "Marine Tondelier": 1.5,
+                "Raphaël Glucksmann": 10,
+                "Gabriel Attal": 3,
+                "Teddy Riner": 1.5,
+                "Dominique de Villepin": 1.5,
+                "Édouard Philippe": 7,
+                "David Lisnard": 17,
+                "Bruno Retailleau": 2,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 31,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
         "Company": "Elabe",
         "respondents": 1420,
         "end_date": "2026-12-11",
@@ -7965,6 +8683,31 @@
             "Runoff": {
                 "David Lisnard": 50.5,
                 "Marine Le Pen": 49.5
+            }
+        }
+    },
+    {
+        "Company": "Elabe",
+        "respondents": 1420,
+        "end_date": "2026-12-11",
+        "margin_of_error": 2.6,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 17,
+                "Fabien Roussel": 1.5,
+                "Natacha Polony": 1.5,
+                "Marine Tondelier": 1.5,
+                "Raphaël Glucksmann": 11.5,
+                "Gabriel Attal": 3,
+                "Teddy Riner": 1.5,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 6.5,
+                "David Lisnard": 14.5,
+                "Bruno Retailleau": 2.5,
+                "Nicolas Dupont-Aignan": 3,
+                "Marine Le Pen": 30,
+                "Éric Zemmour": 3
             }
         }
     },
@@ -8142,6 +8885,54 @@
         }
     },
     {
+        "Company": "Opinionway",
+        "respondents": 1032,
+        "end_date": "2026-12-15",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0,
+                "Jean-Luc Mélenchon": 19,
+                "Fabien Roussel": 1,
+                "Raphaël Glucksmann": 12,
+                "Gabriel Attal": 2,
+                "Teddy Riner": 1,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 7,
+                "David Lisnard": 18,
+                "Bruno Retailleau": 3,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 32,
+                "Éric Zemmour": 2
+            }
+        }
+    },
+    {
+        "Company": "Yougov",
+        "respondents": 1045,
+        "end_date": "2026-12-15",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 13,
+                "Fabien Roussel": 2,
+                "Natacha Polony": 1,
+                "Marine Tondelier": 2,
+                "Raphaël Glucksmann": 12,
+                "Gabriel Attal": 3,
+                "Teddy Riner": 1,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 6,
+                "David Lisnard": 14,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 2,
+                "Marine Le Pen": 32,
+                "Éric Zemmour": 4
+            }
+        }
+    },
+    {
         "Company": "Ifop",
         "respondents": 1605,
         "end_date": "2026-12-16",
@@ -8229,6 +9020,97 @@
             "Runoff": {
                 "David Lisnard": 49,
                 "Marine Le Pen": 51
+            }
+        }
+    },
+    {
+        "Company": "Ifop",
+        "respondents": 1605,
+        "end_date": "2026-12-16",
+        "margin_of_error": 2.4,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 0.5,
+                "Jean-Luc Mélenchon": 19,
+                "Fabien Roussel": 2,
+                "Natacha Polony": 1,
+                "Raphaël Glucksmann": 11.5,
+                "Gabriel Attal": 3,
+                "Teddy Riner": 1,
+                "Dominique de Villepin": 1.5,
+                "Édouard Philippe": 6,
+                "David Lisnard": 17,
+                "Bruno Retailleau": 2.5,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 31.5,
+                "Éric Zemmour": 2.5
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2059,
+        "end_date": "2026-12-17",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 19,
+                "Fabien Roussel": 1,
+                "Raphaël Glucksmann": 10,
+                "Gabriel Attal": 5,
+                "Teddy Riner": 1,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 6,
+                "David Lisnard": 17,
+                "Bruno Retailleau": 3,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 31,
+                "Éric Zemmour": 3
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2059,
+        "end_date": "2026-12-17",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 19,
+                "Fabien Roussel": 2,
+                "Raphaël Glucksmann": 10,
+                "Teddy Riner": 1,
+                "Dominique de Villepin": 2,
+                "Édouard Philippe": 8,
+                "David Lisnard": 18,
+                "Bruno Retailleau": 3,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 31,
+                "Éric Zemmour": 4
+            }
+        }
+    },
+    {
+        "Company": "Harris Interactive",
+        "respondents": 2059,
+        "end_date": "2026-12-17",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "Nathalie Arthaud": 1,
+                "Jean-Luc Mélenchon": 18,
+                "Fabien Roussel": 2,
+                "Raphaël Glucksmann": 11,
+                "Gabriel Attal": 6,
+                "Teddy Riner": 1,
+                "Dominique de Villepin": 2,
+                "David Lisnard": 18,
+                "Bruno Retailleau": 4,
+                "Nicolas Dupont-Aignan": 1,
+                "Marine Le Pen": 32,
+                "Éric Zemmour": 4
             }
         }
     }

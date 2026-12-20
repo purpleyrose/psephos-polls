@@ -193,5 +193,20 @@
                 "OTH": 4
             }
         }
+    },
+    {
+        "Company": "Abacus Data",
+        "respondents": 601,
+        "end_date": "2026-12-15",
+        "margin_of_error": 4,
+        "regions": {
+            "Provincial": {
+                "PC": 39,
+                "LIB": 20,
+                "NDP": 34,
+                "GRN": 2,
+                "OTH": 4
+            }
+        }
     }
 ]

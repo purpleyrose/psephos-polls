@@ -1,0 +1,243 @@
+[
+    {
+        "Company": "Forsa",
+        "respondents": 2007,
+        "end_date": "2023-02-08",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "SPD": 33,
+                "CDU": 26,
+                "Grüne": 17,
+                "FDP": 5,
+                "AfD": 10,
+                "Linke": 3,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "Allensbach",
+        "respondents": 1101,
+        "end_date": "2023-06-30",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "SPD": 32,
+                "CDU": 29,
+                "Grüne": 13,
+                "FDP": 5,
+                "AfD": 14,
+                "Linke": 3,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1000,
+        "end_date": "2023-10-16",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "SPD": 27,
+                "CDU": 29,
+                "Grüne": 13,
+                "FDP": 4,
+                "AfD": 17,
+                "Linke": 3,
+                "OTH": 7
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1178,
+        "end_date": "2023-11-11",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "SPD": 26,
+                "CDU": 28,
+                "Grüne": 13,
+                "FDP": 5,
+                "AfD": 18,
+                "OTH": 10
+            }
+        }
+    },
+    {
+        "Company": "Allensbach",
+        "respondents": 1070,
+        "end_date": "2024-01-12",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "SPD": 29,
+                "CDU": 30,
+                "Grüne": 11,
+                "FDP": 4,
+                "AfD": 21,
+                "Linke": 2,
+                "OTH": 3
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1159,
+        "end_date": "2024-11-06",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "SPD": 25,
+                "CDU": 32,
+                "Grüne": 12,
+                "AfD": 15,
+                "BSW": 4,
+                "OTH": 12
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1000,
+        "end_date": "2024-11-11",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "SPD": 26,
+                "CDU": 31,
+                "Grüne": 10,
+                "FDP": 4,
+                "AfD": 15,
+                "Linke": 2,
+                "BSW": 6,
+                "OTH": 5
+            }
+        }
+    },
+    {
+        "Company": "Allensbach",
+        "respondents": 1007,
+        "end_date": "2024-11-29",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "SPD": 27,
+                "CDU": 33,
+                "Grüne": 10,
+                "FDP": 4,
+                "AfD": 16,
+                "BSW": 4,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1000,
+        "end_date": "2025-02-17",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "SPD": 25,
+                "CDU": 30,
+                "Grüne": 10,
+                "FDP": 5,
+                "AfD": 16,
+                "Linke": 5,
+                "BSW": 5,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1156,
+        "end_date": "2025-11-17",
+        "margin_of_error": 2.9,
+        "regions": {
+            "National": {
+                "SPD": 26,
+                "CDU": 26,
+                "Grüne": 12,
+                "FDP": 3,
+                "AfD": 20,
+                "Linke": 6,
+                "BSW": 3,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "Allensbach",
+        "respondents": 1064,
+        "end_date": "2026-01-29",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "SPD": 26,
+                "CDU": 27,
+                "Grüne": 10,
+                "FDP": 3,
+                "AfD": 21,
+                "Linke": 7,
+                "OTH": 6
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1000,
+        "end_date": "2026-04-21",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "SPD": 25,
+                "CDU": 25,
+                "Grüne": 12,
+                "FDP": 4,
+                "AfD": 20,
+                "Linke": 7,
+                "BSW": 3,
+                "OTH": 4
+            }
+        }
+    },
+    {
+        "Company": "INSA",
+        "respondents": 1000,
+        "end_date": "2026-09-08",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "SPD": 26,
+                "CDU": 22,
+                "Grüne": 15,
+                "FDP": 5,
+                "AfD": 21,
+                "Linke": 6,
+                "BSW": 3,
+                "OTH": 2
+            }
+        }
+    },
+    {
+        "Company": "Infratest dimap",
+        "respondents": 1000,
+        "end_date": "2026-11-17",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "SPD": 27,
+                "CDU": 21,
+                "Grüne": 15,
+                "FDP": 4,
+                "AfD": 21,
+                "Linke": 5,
+                "OTH": 7
+            }
+        }
+    }
+]
