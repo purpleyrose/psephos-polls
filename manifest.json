@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "generated": "2026-12-20T15:18:08Z",
+    "generated": "2026-12-21T19:09:32Z",
     "files": {
         "byelections/canada.json": {
             "sha256": "150572dc582ae897ad09d4e0fce144d73be1d9228506c748660a00b61975343b",
@@ -22,14 +22,14 @@
             "polls": 3
         },
         "polls/canada.json": {
-            "sha256": "7699d39179b2e3fef16c447107af67138a31198088b60e682679822f85557d12",
-            "updated": "2026-12-19T15:02:29Z",
-            "polls": 270
+            "sha256": "9959e291554c435479e3a8fd712b53180a74d75f1dfc6e1988aa103179311334",
+            "updated": "2026-12-21T19:09:32Z",
+            "polls": 272
         },
         "polls/denmark.json": {
-            "sha256": "d91be2c42a0c587c6ae7c56b26434ed1d8dbddd18aa906510fb21b02dc669447",
-            "updated": "2026-12-17T15:52:29Z",
-            "polls": 46
+            "sha256": "c779719d5e96715d06fee0fa1ec323710f8d8d3f29c7535712cf899e1e995d4a",
+            "updated": "2026-12-21T19:09:32Z",
+            "polls": 48
         },
         "polls/finland.json": {
             "sha256": "5302f4da061b72f9476b083689517a7f3ffa7672f490eb81bc957598d4380d68",
