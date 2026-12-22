@@ -2009,5 +2009,32 @@
                 "Other": 7.4
             }
         }
+    },
+    {
+        "Company": "SWG",
+        "respondents": 1200,
+        "end_date": "2026-12-21",
+        "margin_of_error": 2.8,
+        "regions": {
+            "Coalitions": {
+                "CSX": 44.6,
+                "CDX": 43.6
+            },
+            "National": {
+                "FdI": 28.4,
+                "PD": 20,
+                "M5S": 13.4,
+                "Lega": 5.9,
+                "FI": 6.9,
+                "A": 3.7,
+                "IV": 2.2,
+                "AVS": 6,
+                "+E": 1.2,
+                "NM": 1.4,
+                "ScN": 1,
+                "FN": 5.8,
+                "Other": 4.1
+            }
+        }
     }
 ]
