@@ -2036,5 +2036,30 @@
                 "Other": 4.1
             }
         }
+    },
+    {
+        "Company": "Quorum",
+        "respondents": 1610,
+        "end_date": "2026-12-21",
+        "margin_of_error": 2.4,
+        "regions": {
+            "Coalitions": {
+                "CSX": 44.8,
+                "CDX": 40.9
+            },
+            "National": {
+                "FdI": 27.4,
+                "PD": 19.9,
+                "M5S": 13.7,
+                "Lega": 5.3,
+                "FI": 6.8,
+                "A": 3.2,
+                "IV": 2.6,
+                "AVS": 6.8,
+                "PLD": 1.1,
+                "FN": 5.8,
+                "Other": 8.3
+            }
+        }
     }
 ]

@@ -3779,5 +3779,24 @@
                 "SSW": 0
             }
         }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 2502,
+        "end_date": "2026-12-21",
+        "margin_of_error": 2,
+        "regions": {
+            "National": {
+                "CDU/CSU": 20,
+                "SPD": 15,
+                "Grüne": 16,
+                "AfD": 28,
+                "Linke": 10,
+                "BSW": 0,
+                "FDP": 3,
+                "Other": 8,
+                "SSW": 0
+            }
+        }
     }
 ]

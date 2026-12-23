@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "generated": "2026-12-22T16:55:13Z",
+    "generated": "2026-12-23T16:43:14Z",
     "files": {
         "byelections/canada.json": {
             "sha256": "150572dc582ae897ad09d4e0fce144d73be1d9228506c748660a00b61975343b",
@@ -47,19 +47,24 @@
             "polls": 478
         },
         "polls/germany.json": {
-            "sha256": "1d1da3feeba3766ec1aca160e8f60a78ccdf8c5ed95364af4af5c27fc9be95f7",
-            "updated": "2026-12-22T16:55:13Z",
-            "polls": 199
+            "sha256": "ce590d7897fea8363f04fd37c4047cfd397c36eef243c68d3d173ba8a315783c",
+            "updated": "2026-12-23T16:43:14Z",
+            "polls": 200
         },
         "polls/italy.json": {
-            "sha256": "e31ee44a0689ad38d89b30d019f54a159d953c78bbdd4785920c453f68f14766",
-            "updated": "2026-12-22T16:55:13Z",
-            "polls": 76
+            "sha256": "804868d75b55f3d98e07d853ab733e5bc2761cd36ec20b8a89866ff85f5ad509",
+            "updated": "2026-12-23T16:43:14Z",
+            "polls": 77
         },
         "polls/manitoba.json": {
             "sha256": "49577639c65efad1171edb308743f25ee27b370f8828e71de5d4766ada8b1469",
             "updated": "2026-12-20T15:18:08Z",
             "polls": 16
+        },
+        "polls/netherlands.json": {
+            "sha256": "2a9a2c9fc3c20292aff12c1a23871397b4473dea9e3da74c40ed38f8b70a2e13",
+            "updated": "2026-12-23T16:43:14Z",
+            "polls": 20
         },
         "polls/newbrunswick.json": {
             "sha256": "b0d92ff7d1801f6d2185ff9719349d4bd5120c4b6af0aadc7e9bf2f57731a3a6",

@@ -1,0 +1,507 @@
+[
+    {
+        "Company": "Verian",
+        "respondents": 1550,
+        "end_date": "2025-11-24",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "D66": 20.3,
+                "PVV": 14.3,
+                "VVD": 12.8,
+                "PRO": 10.5,
+                "CDA": 13.3,
+                "JA21": 6,
+                "FvD": 6.7,
+                "BBB": 2,
+                "DENK": 2.3,
+                "SGP": 2.6,
+                "PvdD": 2,
+                "CU": 1.9,
+                "SP": 2.3,
+                "50PLUS": 2,
+                "Volt": 0.9
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1269,
+        "end_date": "2026-01-26",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "D66": 17,
+                "PVV": 11.7,
+                "VVD": 14.7,
+                "PRO": 13.7,
+                "CDA": 11,
+                "JA21": 7.8,
+                "FvD": 6.9,
+                "BBB": 1.2,
+                "DENK": 2.6,
+                "SGP": 1.9,
+                "PvdD": 2.3,
+                "CU": 2.5,
+                "SP": 2.3,
+                "50PLUS": 3.1,
+                "Volt": 1.4
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1319,
+        "end_date": "2026-02-23",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "D66": 13.8,
+                "PVV": 13.6,
+                "VVD": 14.6,
+                "PRO": 14.5,
+                "CDA": 8.9,
+                "JA21": 8.1,
+                "FvD": 6.8,
+                "BBB": 2.1,
+                "DENK": 2.2,
+                "SGP": 2.3,
+                "PvdD": 2.8,
+                "CU": 2.4,
+                "SP": 3.5,
+                "50PLUS": 2.9,
+                "Volt": 1.5
+            }
+        }
+    },
+    {
+        "Company": "Ipsos I&O",
+        "respondents": 1802,
+        "end_date": "2026-03-09",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "D66": 15.2,
+                "PVV": 12.1,
+                "VVD": 13.6,
+                "PRO": 15.9,
+                "CDA": 9.9,
+                "JA21": 9.5,
+                "FvD": 6.8,
+                "BBB": 0.9,
+                "DENK": 1.8,
+                "SGP": 2.5,
+                "PvdD": 2.6,
+                "CU": 2.6,
+                "SP": 3,
+                "50PLUS": 2.4,
+                "Volt": 1.1
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1282,
+        "end_date": "2026-03-30",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "D66": 13,
+                "PVV": 11.5,
+                "VVD": 12,
+                "PRO": 15.3,
+                "CDA": 11.3,
+                "JA21": 9.8,
+                "FvD": 8.1,
+                "BBB": 1.2,
+                "DENK": 2.1,
+                "SGP": 2.4,
+                "PvdD": 3,
+                "CU": 3.1,
+                "SP": 2.7,
+                "50PLUS": 2.6,
+                "Volt": 1.6
+            }
+        }
+    },
+    {
+        "Company": "Ipsos I&O",
+        "respondents": 1680,
+        "end_date": "2026-04-13",
+        "margin_of_error": 2.4,
+        "regions": {
+            "National": {
+                "D66": 12.6,
+                "PVV": 12.1,
+                "VVD": 13.2,
+                "PRO": 16.7,
+                "CDA": 9.1,
+                "JA21": 8.5,
+                "FvD": 8.5,
+                "BBB": 1.4,
+                "DENK": 1.6,
+                "SGP": 2.7,
+                "PvdD": 2.9,
+                "CU": 2.6,
+                "SP": 3.4,
+                "50PLUS": 3.1,
+                "Volt": 1.7
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1241,
+        "end_date": "2026-04-27",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "D66": 11.2,
+                "PVV": 13,
+                "VVD": 12.9,
+                "PRO": 15.9,
+                "CDA": 10.5,
+                "JA21": 8.3,
+                "FvD": 7.9,
+                "BBB": 1.3,
+                "DENK": 2.6,
+                "SGP": 2.5,
+                "PvdD": 2.9,
+                "CU": 3,
+                "SP": 3,
+                "50PLUS": 3.1,
+                "Volt": 2
+            }
+        }
+    },
+    {
+        "Company": "Ipsos I&O",
+        "respondents": 1560,
+        "end_date": "2026-05-11",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "D66": 12.9,
+                "PVV": 12.6,
+                "VVD": 13.5,
+                "PRO": 15.4,
+                "CDA": 9.8,
+                "JA21": 8.5,
+                "FvD": 7.2,
+                "BBB": 0.8,
+                "DENK": 2.6,
+                "SGP": 2.4,
+                "PvdD": 3.7,
+                "CU": 2.7,
+                "SP": 3.1,
+                "50PLUS": 3,
+                "Volt": 1.6
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1232,
+        "end_date": "2026-05-25",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "D66": 11.1,
+                "PVV": 13.5,
+                "VVD": 14.8,
+                "PRO": 16.3,
+                "CDA": 10.3,
+                "JA21": 7.7,
+                "FvD": 6.5,
+                "BBB": 1.3,
+                "DENK": 2.7,
+                "SGP": 2.7,
+                "PvdD": 3.3,
+                "CU": 2.1,
+                "SP": 2.9,
+                "50PLUS": 2.9,
+                "Volt": 1.9
+            }
+        }
+    },
+    {
+        "Company": "Ipsos I&O",
+        "respondents": 1529,
+        "end_date": "2026-06-15",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "D66": 13,
+                "PVV": 10.2,
+                "VVD": 13.3,
+                "PRO": 16.5,
+                "CDA": 9.3,
+                "JA21": 9.4,
+                "FvD": 8.5,
+                "BBB": 1.3,
+                "DENK": 2.1,
+                "SGP": 2.5,
+                "PvdD": 3.6,
+                "CU": 2.3,
+                "SP": 3.5,
+                "50PLUS": 2.9,
+                "Volt": 1.6
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1251,
+        "end_date": "2026-06-29",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "D66": 10.9,
+                "PVV": 12.9,
+                "VVD": 13.1,
+                "PRO": 17.1,
+                "CDA": 10.1,
+                "JA21": 8.4,
+                "FvD": 8.2,
+                "BBB": 1.3,
+                "DENK": 1.9,
+                "SGP": 2.1,
+                "PvdD": 3.3,
+                "CU": 2.7,
+                "SP": 2.7,
+                "50PLUS": 3.3,
+                "Volt": 2
+            }
+        }
+    },
+    {
+        "Company": "Ipsos I&O",
+        "respondents": 1628,
+        "end_date": "2026-07-13",
+        "margin_of_error": 2.4,
+        "regions": {
+            "National": {
+                "D66": 14.9,
+                "PVV": 11.3,
+                "VVD": 12.7,
+                "PRO": 15.4,
+                "CDA": 8.8,
+                "JA21": 9.8,
+                "FvD": 7.9,
+                "BBB": 1.2,
+                "DENK": 2.4,
+                "SGP": 2.4,
+                "PvdD": 3.4,
+                "CU": 2.3,
+                "SP": 2.5,
+                "50PLUS": 3.3,
+                "Volt": 1.3,
+                "OTH": 0.4
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1284,
+        "end_date": "2026-08-24",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "D66": 11.3,
+                "PVV": 10.8,
+                "VVD": 12.5,
+                "PRO": 16.6,
+                "CDA": 10,
+                "JA21": 9.1,
+                "FvD": 8.8,
+                "BBB": 1.4,
+                "DENK": 1.9,
+                "SGP": 2.7,
+                "PvdD": 3,
+                "CU": 2.7,
+                "SP": 3.3,
+                "50PLUS": 3.4,
+                "Volt": 2.5
+            }
+        }
+    },
+    {
+        "Company": "Ipsos I&O",
+        "respondents": 1649,
+        "end_date": "2026-09-02",
+        "margin_of_error": 2.4,
+        "regions": {
+            "National": {
+                "D66": 13.2,
+                "PVV": 11.1,
+                "VVD": 12.7,
+                "PRO": 16.6,
+                "CDA": 9.2,
+                "JA21": 9.4,
+                "FvD": 7.9,
+                "BBB": 1.5,
+                "DENK": 1.5,
+                "SGP": 2.6,
+                "PvdD": 3.6,
+                "CU": 2.5,
+                "SP": 3.6,
+                "50PLUS": 2.8,
+                "Volt": 1.6,
+                "OTH": 0.2
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1255,
+        "end_date": "2026-09-28",
+        "margin_of_error": 2.8,
+        "regions": {
+            "National": {
+                "D66": 11.3,
+                "PVV": 12.8,
+                "VVD": 11.5,
+                "PRO": 17.8,
+                "CDA": 9.2,
+                "JA21": 9.6,
+                "FvD": 6.9,
+                "BBB": 1.3,
+                "DENK": 2.3,
+                "SGP": 2.6,
+                "PvdD": 2.9,
+                "CU": 3,
+                "SP": 3,
+                "50PLUS": 3.7,
+                "Volt": 2.3
+            }
+        }
+    },
+    {
+        "Company": "Ipsos I&O",
+        "respondents": 1697,
+        "end_date": "2026-10-14",
+        "margin_of_error": 2.4,
+        "regions": {
+            "National": {
+                "D66": 10.1,
+                "PVV": 11.7,
+                "VVD": 9.9,
+                "PRO": 18.3,
+                "CDA": 8.3,
+                "JA21": 12,
+                "FvD": 7.1,
+                "BBB": 1.4,
+                "DENK": 1.9,
+                "SGP": 2.6,
+                "PvdD": 4.4,
+                "CU": 3.2,
+                "SP": 3.5,
+                "50PLUS": 3.4,
+                "Volt": 1.9,
+                "OTH": 0.2
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1286,
+        "end_date": "2026-10-26",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "D66": 9.4,
+                "PVV": 13.4,
+                "VVD": 10.3,
+                "PRO": 18,
+                "CDA": 9.3,
+                "JA21": 10.4,
+                "FvD": 8.8,
+                "BBB": 0.9,
+                "DENK": 1.2,
+                "SGP": 2.3,
+                "PvdD": 3,
+                "CU": 3.1,
+                "SP": 3.2,
+                "50PLUS": 3.8,
+                "Volt": 2.8
+            }
+        }
+    },
+    {
+        "Company": "Ipsos I&O",
+        "respondents": 1890,
+        "end_date": "2026-11-18",
+        "margin_of_error": 2.3,
+        "regions": {
+            "National": {
+                "D66": 10.3,
+                "PVV": 12.5,
+                "VVD": 8.4,
+                "PRO": 18.3,
+                "CDA": 9.5,
+                "JA21": 12.6,
+                "FvD": 7.3,
+                "BBB": 1.5,
+                "DENK": 1.9,
+                "SGP": 2.8,
+                "PvdD": 3.2,
+                "CU": 2.6,
+                "SP": 3.2,
+                "50PLUS": 3.4,
+                "Volt": 2.4,
+                "OTH": 0
+            }
+        }
+    },
+    {
+        "Company": "Verian",
+        "respondents": 1281,
+        "end_date": "2026-11-23",
+        "margin_of_error": 2.7,
+        "regions": {
+            "National": {
+                "D66": 9.6,
+                "PVV": 13.3,
+                "VVD": 9.1,
+                "PRO": 18.8,
+                "CDA": 9,
+                "JA21": 10.4,
+                "FvD": 7.2,
+                "BBB": 1.4,
+                "DENK": 1.8,
+                "SGP": 2.8,
+                "PvdD": 3,
+                "CU": 2.9,
+                "SP": 3.1,
+                "50PLUS": 4.9,
+                "Volt": 2.4
+            }
+        }
+    },
+    {
+        "Company": "Ipsos I&O",
+        "respondents": 2077,
+        "end_date": "2026-12-16",
+        "margin_of_error": 2.2,
+        "regions": {
+            "National": {
+                "D66": 10.1,
+                "PVV": 12.2,
+                "VVD": 9.3,
+                "PRO": 17.7,
+                "CDA": 8.2,
+                "JA21": 10.4,
+                "FvD": 6.3,
+                "BBB": 1.3,
+                "DENK": 1.6,
+                "SGP": 2.5,
+                "PvdD": 3.3,
+                "CU": 3.2,
+                "SP": 3.1,
+                "50PLUS": 3.4,
+                "Volt": 2.1,
+                "OTH": 3.8
+            }
+        }
+    }
+]
