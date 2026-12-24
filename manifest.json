@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "generated": "2026-12-23T16:43:14Z",
+    "generated": "2026-12-24T16:38:22Z",
     "files": {
         "byelections/canada.json": {
             "sha256": "150572dc582ae897ad09d4e0fce144d73be1d9228506c748660a00b61975343b",
@@ -52,9 +52,9 @@
             "polls": 200
         },
         "polls/italy.json": {
-            "sha256": "804868d75b55f3d98e07d853ab733e5bc2761cd36ec20b8a89866ff85f5ad509",
-            "updated": "2026-12-23T16:43:14Z",
-            "polls": 77
+            "sha256": "5ceb5f6e9b21b9947ba2862b7de41d7e2dc304d1f02121d0d2a2355aee5de897",
+            "updated": "2026-12-24T16:38:22Z",
+            "polls": 78
         },
         "polls/manitoba.json": {
             "sha256": "49577639c65efad1171edb308743f25ee27b370f8828e71de5d4766ada8b1469",
@@ -142,9 +142,9 @@
             "polls": 34
         },
         "polls/uk.json": {
-            "sha256": "d0e9a3a01cec3a94f09242fbae263c11863abb2c24c09a513e8b6d3b124cec43",
-            "updated": "2026-12-22T16:55:13Z",
-            "polls": 682
+            "sha256": "b7345f438bc665d24cfc8d8a2ed28ebb4959f4328c795ad5cf1a73779f7f4cea",
+            "updated": "2026-12-24T16:38:22Z",
+            "polls": 684
         },
         "polls/usdem.json": {
             "sha256": "ab19617168449e880c52649b5f0a39c0dfa0595ba522fe8b44ec72661e245ae1",

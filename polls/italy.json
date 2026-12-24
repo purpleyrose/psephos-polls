@@ -2061,5 +2061,31 @@
                 "Other": 8.3
             }
         }
+    },
+    {
+        "Company": "Termometro Politico",
+        "respondents": 3900,
+        "end_date": "2026-12-24",
+        "margin_of_error": 1.6,
+        "regions": {
+            "Coalitions": {
+                "CSX": 44.8,
+                "CDX": 43.2
+            },
+            "National": {
+                "FdI": 27.8,
+                "PD": 20,
+                "M5S": 12.4,
+                "Lega": 5.4,
+                "FI": 7,
+                "A": 3,
+                "IV": 2.3,
+                "AVS": 6.1,
+                "+E": 1.5,
+                "NM": 1.2,
+                "FN": 5.5,
+                "Other": 7.8
+            }
+        }
     }
 ]

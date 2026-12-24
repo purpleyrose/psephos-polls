@@ -12106,6 +12106,24 @@
         }
     },
     {
+        "Company": "More in Common",
+        "respondents": 2150,
+        "end_date": "2026-12-21",
+        "margin_of_error": 2.1,
+        "regions": {
+            "National": {
+                "Reform UK": 20,
+                "Conservative": 24,
+                "Labour": 29,
+                "Liberal Democrats": 10,
+                "Green": 8,
+                "SNP": 3,
+                "Plaid Cymru": 1,
+                "Independent": 6
+            }
+        }
+    },
+    {
         "Company": "Survation",
         "respondents": 2006,
         "end_date": "2026-12-22",
@@ -12117,6 +12135,24 @@
                 "Labour": 29,
                 "Liberal Democrats": 10,
                 "Green": 8,
+                "SNP": 3,
+                "Plaid Cymru": 1,
+                "Independent": 6
+            }
+        }
+    },
+    {
+        "Company": "Find Out Now",
+        "respondents": 3017,
+        "end_date": "2026-12-23",
+        "margin_of_error": 1.8,
+        "regions": {
+            "National": {
+                "Reform UK": 22,
+                "Conservative": 21,
+                "Labour": 27,
+                "Liberal Democrats": 10,
+                "Green": 11,
                 "SNP": 3,
                 "Plaid Cymru": 1,
                 "Independent": 6
