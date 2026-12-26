@@ -10342,6 +10342,23 @@
         "regional_source": "338Canada"
     },
     {
+        "Company": "Nanos",
+        "respondents": 1036,
+        "end_date": "2026-12-18",
+        "margin_of_error": 3,
+        "regions": {
+            "National": {
+                "Liberal": 42.1,
+                "Conservative": 31.3,
+                "NDP": 13.2,
+                "Bloc": 7.3,
+                "Green": 3.3,
+                "PPC": 2.7,
+                "Other": 0
+            }
+        }
+    },
+    {
         "Company": "Liaison Strategies",
         "respondents": 1000,
         "end_date": "2026-12-19",
@@ -10410,6 +10427,23 @@
                 "Green": 3,
                 "PPC": 1,
                 "Other": 1
+            }
+        }
+    },
+    {
+        "Company": "EKOS",
+        "respondents": 1610,
+        "end_date": "2026-12-21",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "Liberal": 41.1,
+                "Conservative": 28,
+                "NDP": 17.1,
+                "Bloc": 5.1,
+                "Green": 3.4,
+                "PPC": 2,
+                "Other": 3.2
             }
         }
     }
