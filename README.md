@@ -8,6 +8,8 @@ Action. Everything here comes from public pages:
 - **Regional numbers:** [338Canada](https://338canada.com)'s public poll
   pages, where a poll's own release has them. Polls whose regional numbers
   are for subscribers (Nanos) have province- or country-wide numbers only.
+- **Election results:** each Canadian province's official results, as polls
+  by "General Election". The averages start from the latest one.
 
 ## Files
 
@@ -18,4 +20,4 @@ Action. Everything here comes from public pages:
 | `byelections/canada.json` | Federal by-elections: ridings, dates, candidates and results. |
 
 Nothing entered by hand is ever published here: the feed is rebuilt only
-from its own previous files and the public pages.
+from its own previous files, the public pages and the official results.

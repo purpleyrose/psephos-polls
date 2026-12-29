@@ -1,5 +1,37 @@
 [
     {
+        "Company": "General Election",
+        "respondents": 2104311,
+        "end_date": "2024-10-19",
+        "margin_of_error": 0.1,
+        "regions": {
+            "Metro Vancouver": {
+                "BCNDP": 49.98,
+                "BCC": 42.29,
+                "GBC": 5.75,
+                "OTH": 1.98
+            },
+            "Rest of BC": {
+                "BCNDP": 36.2,
+                "BCC": 51.5,
+                "GBC": 5.28,
+                "OTH": 7.02
+            },
+            "Vancouver Island": {
+                "BCNDP": 46.03,
+                "BCC": 33.97,
+                "GBC": 18.4,
+                "OTH": 1.6
+            },
+            "Provincial": {
+                "BCNDP": 44.88,
+                "BCC": 43.42,
+                "GBC": 8.24,
+                "OTH": 3.46
+            }
+        }
+    },
+    {
         "Company": "Léger",
         "respondents": 1001,
         "end_date": "2025-01-26",
@@ -1345,6 +1377,46 @@
                 "OBC": 2,
                 "CEN": 2,
                 "OTH": 1
+            }
+        }
+    },
+    {
+        "Company": "General Election",
+        "respondents": 1944989,
+        "end_date": "2026-10-24",
+        "margin_of_error": 0.1,
+        "regions": {
+            "Metro Vancouver": {
+                "BCNDP": 38.65,
+                "BCC": 47.84,
+                "GBC": 9.98,
+                "OBC": 1.02,
+                "CEN": 2.11,
+                "OTH": 0.41
+            },
+            "Rest of BC": {
+                "BCNDP": 33.46,
+                "BCC": 55.38,
+                "GBC": 6.41,
+                "OBC": 3.08,
+                "CEN": 0.95,
+                "OTH": 0.72
+            },
+            "Vancouver Island": {
+                "BCNDP": 41.11,
+                "BCC": 36.3,
+                "GBC": 20.71,
+                "OBC": 0.14,
+                "CEN": 1.52,
+                "OTH": 0.21
+            },
+            "Provincial": {
+                "BCNDP": 37.58,
+                "BCC": 47.71,
+                "GBC": 11.15,
+                "OBC": 1.46,
+                "CEN": 1.63,
+                "OTH": 0.47
             }
         }
     }

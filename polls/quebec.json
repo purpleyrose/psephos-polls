@@ -1,5 +1,20 @@
 [
     {
+        "Company": "General Election",
+        "respondents": 1,
+        "end_date": "2026-10-05",
+        "margin_of_error": 0.1,
+        "regions": {
+            "Provincial": {
+                "PQ": 28.02,
+                "PLQ": 24.23,
+                "PCQ": 20.66,
+                "CAQ": 13.35,
+                "QS": 12.42
+            }
+        }
+    },
+    {
         "Company": "Léger",
         "respondents": 1014,
         "end_date": "2026-10-12",

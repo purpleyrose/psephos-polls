@@ -1879,6 +1879,23 @@
         }
     },
     {
+        "Company": "I&I/TIPP",
+        "respondents": 531,
+        "end_date": "2026-11-25",
+        "margin_of_error": 4.3,
+        "regions": {
+            "National": {
+                "JD Vance": 26,
+                "Marco Rubio": 23,
+                "Donald Trump Jr.": 20,
+                "Ron DeSantis": 10,
+                "Robert F. Kennedy Jr.": 2,
+                "Ted Cruz": 2,
+                "Other": 9
+            }
+        }
+    },
+    {
         "Company": "Honan Strategy Group",
         "respondents": 263,
         "end_date": "2026-11-29",
@@ -2030,6 +2047,22 @@
                 "Donald Trump Jr.": 1,
                 "Ron DeSantis": 14.8,
                 "Other": 13.1
+            }
+        }
+    },
+    {
+        "Company": "Wall Street Journal/J.L. Partners",
+        "respondents": 502,
+        "end_date": "2026-12-21",
+        "margin_of_error": 4.4,
+        "regions": {
+            "National": {
+                "JD Vance": 37,
+                "Marco Rubio": 26,
+                "Ron DeSantis": 7,
+                "Robert F. Kennedy Jr.": 7,
+                "Ted Cruz": 3,
+                "Other": 13
             }
         }
     }

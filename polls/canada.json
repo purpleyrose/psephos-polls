@@ -10446,5 +10446,22 @@
                 "Other": 3.2
             }
         }
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-12-26",
+        "margin_of_error": 3.1,
+        "regions": {
+            "National": {
+                "Liberal": 42,
+                "Conservative": 35,
+                "NDP": 13,
+                "Bloc": 5,
+                "Green": 2,
+                "PPC": 2,
+                "Other": 1
+            }
+        }
     }
 ]

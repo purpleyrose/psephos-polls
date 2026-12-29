@@ -1,5 +1,37 @@
 [
     {
+        "Company": "General Election",
+        "respondents": 485834,
+        "end_date": "2023-10-03",
+        "margin_of_error": 0.1,
+        "regions": {
+            "Winnipeg": {
+                "NDP": 51.74,
+                "PC": 32.38,
+                "LIB": 14.58,
+                "KP": 0,
+                "GRN": 0.67,
+                "OTH": 0.63
+            },
+            "Rest of Manitoba": {
+                "NDP": 36.4,
+                "PC": 56.17,
+                "LIB": 4.66,
+                "KP": 1.93,
+                "GRN": 0.85,
+                "OTH": 0
+            },
+            "Provincial": {
+                "NDP": 45.63,
+                "PC": 41.86,
+                "LIB": 10.63,
+                "KP": 0.77,
+                "GRN": 0.74,
+                "OTH": 0.38
+            }
+        }
+    },
+    {
         "Company": "Probe Research",
         "respondents": 1000,
         "end_date": "2023-12-01",

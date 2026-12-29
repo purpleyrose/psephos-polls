@@ -1,5 +1,19 @@
 [
     {
+        "Company": "General Election",
+        "respondents": 199560,
+        "end_date": "2025-10-14",
+        "margin_of_error": 0.1,
+        "regions": {
+            "Provincial": {
+                "PC": 44.37,
+                "LIB": 43.43,
+                "NDP": 8.31,
+                "OTH": 3.89
+            }
+        }
+    },
+    {
         "Company": "Angus Reid",
         "respondents": 179,
         "end_date": "2025-12-01",

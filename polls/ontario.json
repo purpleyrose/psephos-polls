@@ -1,5 +1,20 @@
 [
     {
+        "Company": "General Election",
+        "respondents": 5023587,
+        "end_date": "2025-02-27",
+        "margin_of_error": 0.1,
+        "regions": {
+            "Provincial": {
+                "PC": 42.97,
+                "OLP": 29.95,
+                "ONDP": 18.5,
+                "GPO": 4.83,
+                "IND": 3.7
+            }
+        }
+    },
+    {
         "Company": "Campaign Research",
         "respondents": 1672,
         "end_date": "2025-03-26",
@@ -1152,6 +1167,20 @@
         "regional_source": "338Canada"
     },
     {
+        "Company": "Innovative Research",
+        "respondents": 616,
+        "end_date": "2026-03-29",
+        "margin_of_error": 3.9,
+        "regions": {
+            "Provincial": {
+                "PC": 48,
+                "ONDP": 16,
+                "OLP": 30,
+                "GPO": 5
+            }
+        }
+    },
+    {
         "Company": "Abacus Data",
         "respondents": 2185,
         "end_date": "2026-04-06",
@@ -1730,6 +1759,45 @@
         "regional_source": "338Canada"
     },
     {
+        "Company": "Abacus Data",
+        "respondents": 1000,
+        "end_date": "2026-07-26",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 40,
+                "ONDP": 21,
+                "OLP": 32,
+                "GPO": 3
+            },
+            "Toronto": {
+                "PC": 38,
+                "OLP": 35,
+                "ONDP": 19,
+                "GPO": 6
+            },
+            "GTHA": {
+                "PC": 40,
+                "OLP": 34,
+                "ONDP": 21,
+                "GPO": 2
+            },
+            "Southwestern": {
+                "PC": 41,
+                "OLP": 30,
+                "ONDP": 24,
+                "GPO": 4
+            },
+            "Eastern": {
+                "PC": 40,
+                "OLP": 37,
+                "ONDP": 18,
+                "GPO": 3
+            }
+        },
+        "regional_source": "338Canada"
+    },
+    {
         "Company": "Pallas Data",
         "respondents": 1105,
         "end_date": "2026-08-09",
@@ -2152,5 +2220,19 @@
             }
         },
         "regional_source": "338Canada"
+    },
+    {
+        "Company": "Liaison Strategies",
+        "respondents": 1000,
+        "end_date": "2026-12-12",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Provincial": {
+                "PC": 42,
+                "ONDP": 26,
+                "OLP": 26,
+                "GPO": 5
+            }
+        }
     }
 ]

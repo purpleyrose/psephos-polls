@@ -1,5 +1,41 @@
 [
     {
+        "Company": "General Election",
+        "respondents": 354122,
+        "end_date": "2024-11-26",
+        "margin_of_error": 0.1,
+        "regions": {
+            "Halifax": {
+                "PC": 41.26,
+                "LIB": 23.52,
+                "NDP": 33.92,
+                "GRN": 1,
+                "OTH": 0.31
+            },
+            "Mainland": {
+                "PC": 62.01,
+                "LIB": 21.29,
+                "NDP": 13.52,
+                "GRN": 0.83,
+                "OTH": 2.35
+            },
+            "Cape Breton": {
+                "PC": 57.63,
+                "LIB": 25.49,
+                "NDP": 16.3,
+                "GRN": 0.38,
+                "OTH": 0.2
+            },
+            "Provincial": {
+                "PC": 52.82,
+                "LIB": 22.83,
+                "NDP": 22.33,
+                "GRN": 0.83,
+                "OTH": 1.19
+            }
+        }
+    },
+    {
         "Company": "Abacus Data",
         "respondents": 600,
         "end_date": "2025-03-20",

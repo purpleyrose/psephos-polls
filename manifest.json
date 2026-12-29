@@ -1,20 +1,20 @@
 {
     "format": 1,
-    "generated": "2026-12-28T20:08:46Z",
+    "generated": "2026-12-29T17:22:39Z",
     "files": {
         "byelections/canada.json": {
             "sha256": "150572dc582ae897ad09d4e0fce144d73be1d9228506c748660a00b61975343b",
             "updated": "2026-12-07T22:59:01Z"
         },
         "polls/alberta.json": {
-            "sha256": "3a7b5130fce01a27b0a9c6f8ae5a063d548d996738a2d239c07cfe2f1783484d",
-            "updated": "2026-11-26T23:57:46Z",
-            "polls": 46
+            "sha256": "76412029234cfbb2a56eae604583839002ffd835337044e69815dd7fd4797120",
+            "updated": "2026-12-29T17:22:39Z",
+            "polls": 47
         },
         "polls/bc.json": {
-            "sha256": "e33af21100334dff1942600dd7198415b350cbd41de88ac70b2971d5062324af",
-            "updated": "2026-12-17T15:52:29Z",
-            "polls": 66
+            "sha256": "99cb424ab0e806808c538574f1cd705acbfa6a5c4fc1c2d4b193d2372befa478",
+            "updated": "2026-12-29T17:22:39Z",
+            "polls": 68
         },
         "polls/bremen.json": {
             "sha256": "76847c50db59587869e38eac4c607e405e50b45b734e1733d2f8062e40f4bc92",
@@ -22,9 +22,9 @@
             "polls": 3
         },
         "polls/canada.json": {
-            "sha256": "6364d5541755cadbfd28183e70aec32e13241b99ca524ac3a2629ad3112a07e9",
-            "updated": "2026-12-26T15:45:03Z",
-            "polls": 274
+            "sha256": "2b32e9b059e3d38c2e226daa99aa025a03fcb5f02787b91921a8af3bcd69e090",
+            "updated": "2026-12-29T17:22:39Z",
+            "polls": 275
         },
         "polls/denmark.json": {
             "sha256": "c779719d5e96715d06fee0fa1ec323710f8d8d3f29c7535712cf899e1e995d4a",
@@ -57,9 +57,9 @@
             "polls": 78
         },
         "polls/manitoba.json": {
-            "sha256": "49577639c65efad1171edb308743f25ee27b370f8828e71de5d4766ada8b1469",
-            "updated": "2026-12-20T15:18:08Z",
-            "polls": 16
+            "sha256": "782da72db5592a7aea087c545bd83b13db7db179d925e965e147fd97cef8a497",
+            "updated": "2026-12-29T17:22:39Z",
+            "polls": 17
         },
         "polls/netherlands.json": {
             "sha256": "2a9a2c9fc3c20292aff12c1a23871397b4473dea9e3da74c40ed38f8b70a2e13",
@@ -67,14 +67,14 @@
             "polls": 20
         },
         "polls/newbrunswick.json": {
-            "sha256": "b0d92ff7d1801f6d2185ff9719349d4bd5120c4b6af0aadc7e9bf2f57731a3a6",
-            "updated": "2026-11-26T23:57:46Z",
-            "polls": 8
+            "sha256": "8513e8fa30fff5952aa5995302a870fd59931fedb25e7cbce838d7c53e8b4783",
+            "updated": "2026-12-29T17:22:39Z",
+            "polls": 9
         },
         "polls/newfoundland.json": {
-            "sha256": "9e6e293b1eb99c9932559b22b396ae798932a119667c0e53369b37a3fb3d16c6",
-            "updated": "2026-11-26T23:57:46Z",
-            "polls": 3
+            "sha256": "df25cb09940dcf516323daa1f9f32f836aed22351dca633c8f0e2aec1f46531b",
+            "updated": "2026-12-29T17:22:39Z",
+            "polls": 4
         },
         "polls/niedersachsen.json": {
             "sha256": "7622bec4f4062871cbeb4507c994a34d587088418b3fd0d7e19e18ca54d668b7",
@@ -87,24 +87,24 @@
             "polls": 78
         },
         "polls/novascotia.json": {
-            "sha256": "192a5496289ddc00507c470bd2cab55e8b9ca04d8232311a76dec57a5b0d820d",
-            "updated": "2026-12-20T15:18:08Z",
-            "polls": 14
+            "sha256": "4c2a544933c18916a895a1c3eb56441078b95a5df7887c3133032e4679c92b4d",
+            "updated": "2026-12-29T17:22:39Z",
+            "polls": 15
         },
         "polls/nrw.json": {
-            "sha256": "b963cc24dfb88c10708ebba9465934eaed7f4ce66eaee3c7d56d84390ea7f9d6",
-            "updated": "2026-12-20T15:18:08Z",
-            "polls": 29
+            "sha256": "431c2937732251f1fd6d323e488b71cf16db5e46bdc51a05dcf928662bfb8b80",
+            "updated": "2026-12-29T17:22:39Z",
+            "polls": 30
         },
         "polls/ontario.json": {
-            "sha256": "e4a8dede6ee07a324796b4395e23979184342b08f7daa1cba74033829c88868c",
-            "updated": "2026-12-18T15:50:34Z",
-            "polls": 54
+            "sha256": "bdffa315189e460c3cbe1df1a38d8f75234838471e30299454241d97104e0dc2",
+            "updated": "2026-12-29T17:22:39Z",
+            "polls": 58
         },
         "polls/pei.json": {
-            "sha256": "d38e87d11a02b5dd8614ce1cb5bf2fe085be35867a1156e0c63a9f0ef76127de",
-            "updated": "2026-11-26T23:57:46Z",
-            "polls": 12
+            "sha256": "efa298445f06eca0045aab885fd1ce6694b10cae8ecc5d8b4073f8c43124c49c",
+            "updated": "2026-12-29T17:22:39Z",
+            "polls": 13
         },
         "polls/qcref.json": {
             "sha256": "95867ce939d81e79adda7a695ca9aecb9cbafd66a45ee6b44cba0352051c0784",
@@ -112,9 +112,9 @@
             "polls": 55
         },
         "polls/quebec.json": {
-            "sha256": "bcf8c1ca48baeb87ece67b3d0bfafb6e6b0830767200bb902b56a6416b8be10d",
-            "updated": "2026-12-16T19:30:16Z",
-            "polls": 5
+            "sha256": "ed0127e7fba67d8ea2a6c58ff0fa7887726299cf312f1521e942f73483506337",
+            "updated": "2026-12-29T17:22:39Z",
+            "polls": 6
         },
         "polls/saarland.json": {
             "sha256": "111f19f6f1c046f87842cb87d3de959cab51a9d0f9e8cb6bad6f7953bc729f67",
@@ -122,9 +122,9 @@
             "polls": 9
         },
         "polls/saskatchewan.json": {
-            "sha256": "2677815f1fb201239cb874cc76779a320aee8079c41ad224fef8905f474232d4",
-            "updated": "2026-11-26T23:57:46Z",
-            "polls": 5
+            "sha256": "8081463f812f49995e5adf2bf77aad3917318e673da666a8b64fd9e22b8d72a6",
+            "updated": "2026-12-29T17:22:39Z",
+            "polls": 6
         },
         "polls/schleswigholstein.json": {
             "sha256": "74f0044ce46463da43f32e4842129d9caed7f7a44020912b7e932aa5b4da7e94",
@@ -147,14 +147,14 @@
             "polls": 684
         },
         "polls/usdem.json": {
-            "sha256": "ab19617168449e880c52649b5f0a39c0dfa0595ba522fe8b44ec72661e245ae1",
-            "updated": "2026-12-18T15:50:34Z",
-            "polls": 132
+            "sha256": "7c5da9958415b949015e03952f09fe65693b771de8175dd6be26853d32a113f8",
+            "updated": "2026-12-29T17:22:39Z",
+            "polls": 133
         },
         "polls/usgop.json": {
-            "sha256": "bd210aa5ac4f4d5dd36c126def44dc97f5384f94fccc456ee4205b1f4ee97df1",
-            "updated": "2026-12-18T15:50:34Z",
-            "polls": 127
+            "sha256": "1180bdba8572f8b97d7ed2ddb9d0e19d8a7bc1f5a1698757e3c572d5044667a9",
+            "updated": "2026-12-29T17:22:39Z",
+            "polls": 129
         },
         "polls/usgov.json": {
             "sha256": "75ee18d254a72de9d34b8076aa03692d9f197995e7cbfe146a1358b86c695e00",
@@ -178,6 +178,6 @@
         }
     },
     "errors": {
-        "bc": "couldn't find the poll table on the page; its layout may have changed"
+        "bc": "Wikipedia's page has no poll table the app can read (it may not have one yet, or its layout changed)"
     }
 }

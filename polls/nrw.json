@@ -496,5 +496,22 @@
                 "OTH": 6
             }
         }
+    },
+    {
+        "Company": "Forsa",
+        "respondents": 1505,
+        "end_date": "2026-12-16",
+        "margin_of_error": 2.5,
+        "regions": {
+            "National": {
+                "CDU": 28,
+                "SPD": 15,
+                "Grüne": 18,
+                "FDP": 3,
+                "AfD": 23,
+                "Linke": 7,
+                "OTH": 6
+            }
+        }
     }
 ]

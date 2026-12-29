@@ -1,5 +1,20 @@
 [
     {
+        "Company": "General Election",
+        "respondents": 74792,
+        "end_date": "2023-04-03",
+        "margin_of_error": 0.1,
+        "regions": {
+            "Provincial": {
+                "PC": 55.93,
+                "GRN": 21.57,
+                "LIB": 17.22,
+                "NDP": 4.49,
+                "OTH": 0.8
+            }
+        }
+    },
+    {
         "Company": "Narrative Research",
         "respondents": 300,
         "end_date": "2023-05-13",

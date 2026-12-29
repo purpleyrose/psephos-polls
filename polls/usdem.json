@@ -2312,6 +2312,27 @@
         }
     },
     {
+        "Company": "I&I/TIPP",
+        "respondents": 633,
+        "end_date": "2026-11-25",
+        "margin_of_error": 3.9,
+        "regions": {
+            "National": {
+                "Kamala Harris": 23,
+                "Gavin Newsom": 12,
+                "Pete Buttigieg": 11,
+                "Alexandria Ocasio-Cortez": 9,
+                "Jon Ossoff": 8,
+                "Mark Kelly": 7,
+                "Josh Shapiro": 4,
+                "JB Pritzker": 3,
+                "Andy Beshear": 3,
+                "Cory Booker": 4,
+                "Other": 6
+            }
+        }
+    },
+    {
         "Company": "Honan Strategy Group",
         "respondents": 530,
         "end_date": "2026-11-29",

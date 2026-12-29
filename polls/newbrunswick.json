@@ -1,5 +1,21 @@
 [
     {
+        "Company": "General Election",
+        "respondents": 374661,
+        "end_date": "2024-10-21",
+        "margin_of_error": 0.1,
+        "regions": {
+            "Provincial": {
+                "LIB": 48.26,
+                "PC": 35.05,
+                "GRN": 13.76,
+                "NDP": 1.26,
+                "LBT": 0.46,
+                "OTH": 1.21
+            }
+        }
+    },
+    {
         "Company": "Abacus Data",
         "respondents": 600,
         "end_date": "2025-10-30",

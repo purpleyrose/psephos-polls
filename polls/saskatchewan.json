@@ -1,5 +1,49 @@
 [
     {
+        "Company": "General Election",
+        "respondents": 466930,
+        "end_date": "2024-10-28",
+        "margin_of_error": 0.1,
+        "regions": {
+            "Regina": {
+                "SKP": 36.88,
+                "NDP": 57.33,
+                "SUP": 1.14,
+                "GRN": 1.96,
+                "PC": 2.13,
+                "BUF": 0.1,
+                "OTH": 0.48
+            },
+            "Saskatoon": {
+                "SKP": 40.69,
+                "NDP": 56.05,
+                "SUP": 0.87,
+                "GRN": 2.17,
+                "PC": 0,
+                "BUF": 0.14,
+                "OTH": 0.07
+            },
+            "Rest of Saskatchewan": {
+                "SKP": 62.84,
+                "NDP": 27.4,
+                "SUP": 6.14,
+                "GRN": 1.41,
+                "PC": 0.92,
+                "BUF": 1.16,
+                "OTH": 0.13
+            },
+            "Provincial": {
+                "SKP": 52.26,
+                "NDP": 40.34,
+                "SUP": 3.86,
+                "GRN": 1.7,
+                "PC": 0.94,
+                "BUF": 0.7,
+                "OTH": 0.19
+            }
+        }
+    },
+    {
         "Company": "Angus Reid",
         "respondents": 296,
         "end_date": "2025-09-05",
