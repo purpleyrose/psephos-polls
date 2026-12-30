@@ -12088,6 +12088,23 @@
         }
     },
     {
+        "Company": "Find Out Now",
+        "respondents": 1002,
+        "end_date": "2026-12-17",
+        "margin_of_error": 3.1,
+        "regions": {
+            "Scotland": {
+                "Reform UK": 19,
+                "Conservative": 12,
+                "Labour": 20,
+                "Liberal Democrats": 7,
+                "Green": 7,
+                "SNP": 30,
+                "Independent": 5
+            }
+        }
+    },
+    {
         "Company": "YouGov",
         "respondents": 2081,
         "end_date": "2026-12-21",
