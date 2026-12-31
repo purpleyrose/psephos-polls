@@ -10461,7 +10461,45 @@
                 "Green": 2,
                 "PPC": 2,
                 "Other": 1
+            },
+            "Atlantic": {
+                "Liberal": 47,
+                "Conservative": 37,
+                "NDP": 13,
+                "Green": 1
+            },
+            "Quebec": {
+                "Liberal": 43,
+                "Conservative": 21,
+                "NDP": 10,
+                "Green": 2,
+                "Bloc": 22
+            },
+            "Ontario": {
+                "Liberal": 46,
+                "Conservative": 36,
+                "NDP": 13,
+                "Green": 2
+            },
+            "Prairies": {
+                "Liberal": 34,
+                "Conservative": 44,
+                "NDP": 15,
+                "Green": 3
+            },
+            "Alberta": {
+                "Liberal": 33,
+                "Conservative": 53,
+                "NDP": 9,
+                "Green": 1
+            },
+            "British Columbia": {
+                "Liberal": 38,
+                "Conservative": 34,
+                "NDP": 22,
+                "Green": 2
             }
-        }
+        },
+        "regional_source": "338Canada"
     }
 ]

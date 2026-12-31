@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "generated": "2026-12-30T17:07:12Z",
+    "generated": "2026-12-31T17:19:07Z",
     "files": {
         "byelections/canada.json": {
             "sha256": "150572dc582ae897ad09d4e0fce144d73be1d9228506c748660a00b61975343b",
@@ -22,8 +22,8 @@
             "polls": 3
         },
         "polls/canada.json": {
-            "sha256": "2b32e9b059e3d38c2e226daa99aa025a03fcb5f02787b91921a8af3bcd69e090",
-            "updated": "2026-12-29T17:22:39Z",
+            "sha256": "4d2c1db56095f00cac675f0c63665594dacbb7cc1b4f3fff6e1b7b2d956c23b8",
+            "updated": "2026-12-31T17:19:07Z",
             "polls": 275
         },
         "polls/denmark.json": {
@@ -142,19 +142,19 @@
             "polls": 34
         },
         "polls/uk.json": {
-            "sha256": "5b313d96055af61a85a59fd59257ac030cf3777ebf1758477cca10f90c9c694c",
-            "updated": "2026-12-30T17:07:12Z",
-            "polls": 685
+            "sha256": "28a5408a0036145db80ede6922f2df9655908c837a93c27f6735c1d364214650",
+            "updated": "2026-12-31T17:19:07Z",
+            "polls": 686
         },
         "polls/usdem.json": {
-            "sha256": "7c5da9958415b949015e03952f09fe65693b771de8175dd6be26853d32a113f8",
-            "updated": "2026-12-29T17:22:39Z",
-            "polls": 133
+            "sha256": "ec120ae68527c751a8e2d98d04831bdc7bd38e9ebe5813cb799180995f94c7dd",
+            "updated": "2026-12-31T17:19:07Z",
+            "polls": 136
         },
         "polls/usgop.json": {
-            "sha256": "1180bdba8572f8b97d7ed2ddb9d0e19d8a7bc1f5a1698757e3c572d5044667a9",
-            "updated": "2026-12-29T17:22:39Z",
-            "polls": 129
+            "sha256": "6d89d824900ef9909efa91f1419745250c16bfee9a2cd62926af1b70a25ef28d",
+            "updated": "2026-12-31T17:19:07Z",
+            "polls": 132
         },
         "polls/usgov.json": {
             "sha256": "75ee18d254a72de9d34b8076aa03692d9f197995e7cbfe146a1358b86c695e00",

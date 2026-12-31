@@ -2003,6 +2003,51 @@
         }
     },
     {
+        "Company": "Impact Research/ Guardrails Alliance",
+        "respondents": 293,
+        "end_date": "2026-12-10",
+        "margin_of_error": 5.7,
+        "regions": {
+            "Michigan": {
+                "JD Vance": 24,
+                "Marco Rubio": 34,
+                "Donald Trump Jr.": 4,
+                "Ron DeSantis": 13,
+                "Other": 11
+            }
+        }
+    },
+    {
+        "Company": "Impact Research/ Guardrails Alliance",
+        "respondents": 293,
+        "end_date": "2026-12-10",
+        "margin_of_error": 5.7,
+        "regions": {
+            "Nevada": {
+                "JD Vance": 25,
+                "Marco Rubio": 42,
+                "Ron DeSantis": 7,
+                "Other": 13
+            }
+        }
+    },
+    {
+        "Company": "Impact Research/ Guardrails Alliance",
+        "respondents": 368,
+        "end_date": "2026-12-10",
+        "margin_of_error": 5.1,
+        "regions": {
+            "South Carolina": {
+                "JD Vance": 18,
+                "Marco Rubio": 44,
+                "Donald Trump Jr.": 2,
+                "Ron DeSantis": 13,
+                "Nikki Haley": 3,
+                "Other": 6
+            }
+        }
+    },
+    {
         "Company": "Clarity Campaign Labs",
         "respondents": 428,
         "end_date": "2026-12-11",

@@ -2448,6 +2448,58 @@
         }
     },
     {
+        "Company": "Impact Research/ Guardrails Alliance",
+        "respondents": 343,
+        "end_date": "2026-12-10",
+        "margin_of_error": 5.3,
+        "regions": {
+            "Michigan": {
+                "Kamala Harris": 9,
+                "Gavin Newsom": 6,
+                "Pete Buttigieg": 16,
+                "Mark Kelly": 6,
+                "Cory Booker": 2,
+                "Other": 17
+            }
+        }
+    },
+    {
+        "Company": "Impact Research/ Guardrails Alliance",
+        "respondents": 295,
+        "end_date": "2026-12-10",
+        "margin_of_error": 5.7,
+        "regions": {
+            "Nevada": {
+                "Kamala Harris": 15,
+                "Gavin Newsom": 11,
+                "Pete Buttigieg": 15,
+                "Jon Ossoff": 10,
+                "Mark Kelly": 10,
+                "Josh Shapiro": 4,
+                "JB Pritzker": 3,
+                "Other": 10
+            }
+        }
+    },
+    {
+        "Company": "Impact Research/ Guardrails Alliance",
+        "respondents": 237,
+        "end_date": "2026-12-10",
+        "margin_of_error": 6.4,
+        "regions": {
+            "South Carolina": {
+                "Kamala Harris": 14,
+                "Gavin Newsom": 8,
+                "Pete Buttigieg": 10,
+                "Jon Ossoff": 11,
+                "Mark Kelly": 6,
+                "Andy Beshear": 4,
+                "Cory Booker": 4,
+                "Other": 8
+            }
+        }
+    },
+    {
         "Company": "Echelon Insights",
         "respondents": 514,
         "end_date": "2026-12-14",
