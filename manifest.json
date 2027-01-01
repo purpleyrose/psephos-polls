@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "generated": "2026-12-31T17:19:07Z",
+    "generated": "2027-01-01T17:34:06Z",
     "files": {
         "byelections/canada.json": {
             "sha256": "150572dc582ae897ad09d4e0fce144d73be1d9228506c748660a00b61975343b",
@@ -52,9 +52,9 @@
             "polls": 200
         },
         "polls/italy.json": {
-            "sha256": "5ceb5f6e9b21b9947ba2862b7de41d7e2dc304d1f02121d0d2a2355aee5de897",
-            "updated": "2026-12-24T16:38:22Z",
-            "polls": 78
+            "sha256": "eeddf5ccd70e4b122fb24aec688f255ef2c7a4108c4d16af6ea056a0776276cd",
+            "updated": "2027-01-01T17:34:06Z",
+            "polls": 80
         },
         "polls/manitoba.json": {
             "sha256": "782da72db5592a7aea087c545bd83b13db7db179d925e965e147fd97cef8a497",
